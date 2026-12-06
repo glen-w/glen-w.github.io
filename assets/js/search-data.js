@@ -4264,7 +4264,7 @@ ninja.data = [{
               window.location.href = "/projects/academia_obscura/";
             },},{id: "projects-bbnj-clearing-house-prototype",
           title: 'BBNJ Clearing-House prototype',
-          description: "An open-source working sketch of basic Cl-HM functions for the High Seas Treaty — independent of the Secretariat and COP1.",
+          description: "An open-source working sketch of basic Cl-HM functions for the High Seas Treaty.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/bbnj-chm-proto/";
             },},{id: "projects-crossword",
