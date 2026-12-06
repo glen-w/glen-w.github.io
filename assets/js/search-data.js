@@ -4262,9 +4262,9 @@ ninja.data = [{
           description: "Academia Obscura — the hidden silly side of higher education. Blog, book (Unbound), and ongoing cabinet of academic curiosities by Glen Wright.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/academia_obscura/";
-            },},{id: "projects-bbnj-chm-prototype",
-          title: 'BBNJ CHM Prototype',
-          description: "A working prototype of a Clearing-House Mechanism for the High Seas Treaty",
+            },},{id: "projects-bbnj-clearing-house-prototype",
+          title: 'BBNJ Clearing-House prototype',
+          description: "An open-source working sketch of basic Cl-HM functions for the High Seas Treaty — independent of the Secretariat and COP1.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/bbnj-chm-proto/";
             },},{id: "projects-crossword",
