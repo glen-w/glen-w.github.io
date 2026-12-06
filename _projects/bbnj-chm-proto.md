@@ -1,25 +1,14 @@
 ---
-layout: page
-title: BBNJ CHM Prototype
-description: A working prototype of a Clearing-House Mechanism for the High Seas Treaty
-img: /assets/img/projects/thumbs/bbnj_chm.png
+layout: chm_landing
+title: BBNJ Clearing-House prototype
+description: An open-source working sketch of basic Cl-HM functions for the High Seas Treaty — independent of the Secretariat and COP1.
 importance: 1
 category: ongoing
 github: https://github.com/glen-w/BBNJ-CHM-proto
 ---
 
-<div align="center">
-  <img src="/assets/img/projects/thumbs/bbnj_chm.png" alt="BBNJ emblem" width="160"/>
-</div>
+The **BBNJ Agreement** (High Seas Treaty) needs a **Clearing-House Mechanism** where Parties share notices, assessments, capacity needs and area-based proposals — not only static documents, but records that move through stages with receipts, publication and audit.
 
-**The UN Agreement on Marine Biodiversity Beyond National Jurisdiction (BBNJ)** (better known as the High Seas Treaty) aims to better conserve and sustainably use the roughly two-thirds of the ocean that belongs to no one state. It entered into force in January 2026, more than 100 states have ratified it, and the first Conference of the Parties will take place in January 2027.
+This prototype shows what that desk could look like for **basic functions** across marine genetic resources (MGR), environmental impact assessment (EIA), capacity-building and transfer of marine technology (CBTMT), and a thin area-based tools (ABMT) path. It is an **independent demonstration** built for webinars and technical partners: not the official DOALOS/COP1 system, MIT-licensed, and without prejudice to how States choose to implement the Agreement.
 
-**The Clearing-House Mechanism** is the Treaty's open-access platform for sharing information. It's where notifications about marine genetic resources (MGRs), environmental impact assessments (EIA), capacity-building requests and proposals for marine protected areas (MPAs) are supposed to land.
-
-So far the official Clearing-House Mechanism is mostly a noticeboard of documents, meetings and contacts. But the Agreement also needs a desk where things are submitted, reviewed, published, notified and audited.
-
-This prototype provides an example of how this could work.
-
-Intake can be a form or a spreadsheet. Identifiers are issued in order. Roles are enforced. Confidentiality settings follow every list and export. There's no public host; you run it yourself. It's MIT-licensed and without prejudice to COP1.
-
-The prototype is [open source on GitHub](https://github.com/glen-w/BBNJ-CHM-proto), so you can try it out for yourself. If you need help setting it up or want a live walk-through, [get in touch](/contact/).
+The **live hosted desk is by request** (HTTP Basic). You can take the screenshot tour below, clone the MIT-licensed repo and run it locally, or book a walkthrough. Credentials for the evaluation sandbox are sent by email for now.

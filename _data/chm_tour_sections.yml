@@ -1,0 +1,27 @@
+- title: A working desk, not a brochure
+  body: Parties submit structured records; an authorised publisher releases them; subscribers get alerts; every step is auditable. The prototype is a design contrast to the interim DOALOS informational pages — not a critique, and not the official COP1 system.
+  image: /assets/img/projects/bbnj-chm/home-public.jpg
+  alt: Clearing House home — public welcome, get started, and workflow counts
+
+- title: Capacity-building needs and offers
+  body: CBTMT lives on the same rails as the other journeys. Needs and offers sit side by side; a shared-theme rule can suggest matches, and a Secretariat facilitation note can sit beside the rule without minting a new identifier.
+  image: /assets/img/projects/bbnj-chm/cbtmt-needs-offers.jpg
+  alt: CBTMT journey — needs and offers side by side
+
+- title: Identifiers in order
+  body: Receipt first; Art 12 B-SBI at a valid MGR pre-collection receipt (before publish); public record id at first publish. Those identifiers are never swapped. Pack status (draft / pending / published) is per pack so stages can coexist on one record.
+  image: /assets/img/projects/bbnj-chm/mgr-record-detail.jpg
+  alt: MGR record — identifiers, stage rail, and Art 12.2 notification content
+
+- title: Literature beside the journeys
+  body: A Zotero snapshot of BBNJ literature sits next to the four journeys. Papers link out; a paper shows on a record only when journey and place match. It is a snapshot, not a live library sync.
+  image: /assets/img/projects/bbnj-chm/research-ask.jpg
+  alt: Library — Ask the corpus (Agreement only) beside the place network, with cited local assist
+
+- title: Area-based tools, honestly thin
+  body: ABMT is a proposal stub so the rails can be walked without pretending COP1 has settled the instrument. Illustrative overlays (for example an ISA Clarion-Clipperton Zone snapshot) are labelled as assist, not as official GIS.
+  image: /assets/img/projects/bbnj-chm/abmt-assist-overlays.jpg
+  alt: ABMT CCZ stub — identifiers, status, and illustrative ISA Clarion-Clipperton Zone overlay
+
+- title: What this adds beside the interim pages
+  body: "Intake is forms plus offline Excel with an error workbook, not only documents. Confidentiality tiers (public / restricted / confidential) apply on every read path. Roles are enforced on the server. Notify is an in-app bell and digest (no e-mail yet). Audit is append-only transitions plus a refusal log."

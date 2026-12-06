@@ -2103,6 +2103,75 @@ figure.cover {
   }
 }
 
+.chm-landing {
+  &__welcome {
+    max-width: 42rem;
+    margin-bottom: 2.5rem;
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+
+  &__cards {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  &__cards-heading {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--global-text-color-light);
+  }
+
+  &__card-cta {
+    margin: 0.75rem 0 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--global-theme-color);
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  &__card .card-title {
+    font-size: 1.1rem;
+  }
+
+  &__tour {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--global-divider-color);
+    max-width: 46rem;
+  }
+
+  &__tour-lede {
+    margin-bottom: 2rem;
+    color: var(--global-text-color-light);
+    line-height: 1.6;
+  }
+
+  &__tour-section {
+    margin-bottom: 2.75rem;
+
+    h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      line-height: 1.65;
+      margin-bottom: 1rem;
+    }
+
+    figure {
+      margin: 0;
+    }
+  }
+}
+
 // Dark theme overrides for H2 and H3 headings
 html[data-theme="dark"] {
   h2.category {

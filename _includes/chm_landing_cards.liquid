@@ -1,0 +1,44 @@
+<section class="chm-landing__cards" aria-labelledby="chm-landing-choose">
+  <h2 id="chm-landing-choose" class="chm-landing__cards-heading">Choose a path</h2>
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+    {% for card in site.data.chm_landing_cards %}
+      <div class="col">
+        <div class="card h-100 hoverable chm-landing__card">
+          <a
+            class="project-card-link chm-landing__card-link"
+            href="{{ card.href }}"
+            {% if card.external %}
+              target="_blank" rel="noopener noreferrer"
+            {% endif %}
+          >
+            {% if card.image %}
+              <div class="project-thumb-frame">
+                {%
+                  include figure.liquid
+                  loading="lazy"
+                  path=card.image
+                  sizes="(min-width: 768px) 320px, 100vw"
+                  alt=""
+                  class="card-img-top project-thumb-img"
+                %}
+              </div>
+            {% endif %}
+            <div class="card-body">
+              <h3 class="card-title h5">{{ card.title }}</h3>
+              <p class="card-text">{{ card.description }}</p>
+              <p class="chm-landing__card-cta">
+                {% if card.external %}
+                  <span class="chm-landing__card-cta-label">Open</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                {% else %}
+                  <span class="chm-landing__card-cta-label">Continue</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                {% endif %}
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>

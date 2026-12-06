@@ -1,0 +1,22 @@
+<section class="chm-landing__tour" id="chm-tour" aria-labelledby="chm-tour-heading">
+  <h2 id="chm-tour-heading" class="chm-landing__cards-heading">Take the tour</h2>
+  <p class="chm-landing__tour-lede">
+    Screenshots from the working desk. The live sandbox is behind a request — clone the repo to run it locally, or ask for credentials below.
+  </p>
+  {% for section in site.data.chm_tour_sections %}
+    <article class="chm-landing__tour-section">
+      <h3>{{ section.title }}</h3>
+      <p>{{ section.body }}</p>
+      {% if section.image %}
+        {%
+          include figure.liquid
+          loading="lazy"
+          path=section.image
+          sizes="(min-width: 768px) 720px, 95vw"
+          alt=section.alt
+          class="img-fluid rounded"
+        %}
+      {% endif %}
+    </article>
+  {% endfor %}
+</section>
