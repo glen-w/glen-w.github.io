@@ -2115,6 +2115,7 @@ figure.cover {
     margin-top: 2rem;
     padding-top: 2rem;
     border-top: 1px solid var(--global-divider-color);
+    scroll-margin-top: 5rem;
   }
 
   &__cards-heading {
@@ -2145,6 +2146,7 @@ figure.cover {
     padding-top: 2rem;
     border-top: 1px solid var(--global-divider-color);
     max-width: 46rem;
+    scroll-margin-top: 5rem;
   }
 
   &__tour-lede {
