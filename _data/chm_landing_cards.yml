@@ -1,23 +1,23 @@
 - title: Take the tour
-  description: Read how the desk maps onto basic Cl-HM functions — intake, identifiers, roles, notify and audit — with screenshots from the working prototype.
+  description: See how the desk handles intake, identifiers, roles and publication — with screenshots from the working prototype.
   image: /assets/img/projects/bbnj-chm/home-public.jpg
   href: "#chm-tour"
   external: false
 
 - title: Request sandbox access
-  description: Leave your name and email. You will receive HTTP Basic credentials and a desk URL by email (currently by hand, within a few days). Nothing is open on the public internet.
-  image: /assets/img/og-card.jpg
+  description: Leave your name and email. You will receive a link to try the hosted prototype.
+  image: /assets/img/projects/bbnj-chm/mgr-record-detail.jpg
   href: https://lists.glenwright.earth/subscription/form
   external: true
 
 - title: See the code
-  description: Open-source on GitHub under MIT — run locally with SQLite, seed data and passwordless evaluation logins, or adapt the flows for workshops.
+  description: MIT-licensed on GitHub. Run it locally with sample data, or adapt the flows for workshops.
   image: /assets/img/projects/thumbs/bbnj_chm.png
   href: https://github.com/glen-w/BBNJ-CHM-proto
   external: true
 
 - title: Book a meeting or demo
-  description: Schedule a 30-minute call for a live walkthrough, workshop context, or questions about the build and treaty basic functions.
-  image: /assets/img/og-card.jpg
+  description: Schedule a 30-minute call for a live walkthrough, workshop context, or questions about the build.
+  image: /assets/img/publication_preview/glen_wright_2026_putting_practice_demonstration_bbnj_clearing_house_mechanism.jpeg
   href: https://meet.glenwright.earth/u/book/meeting
   external: true

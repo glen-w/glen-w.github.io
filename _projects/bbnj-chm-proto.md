@@ -11,4 +11,4 @@ The **BBNJ Agreement** (High Seas Treaty) needs a **Clearing-House Mechanism** w
 
 This prototype shows what that desk could look like for **basic functions** across marine genetic resources (MGR), environmental impact assessment (EIA), capacity-building and transfer of marine technology (CBTMT), and a thin area-based tools (ABMT) path. It is an **independent demonstration** built for webinars and technical partners: not the official DOALOS/COP1 system, MIT-licensed, and without prejudice to how States choose to implement the Agreement.
 
-The **live hosted desk is by request** (HTTP Basic). You can take the screenshot tour below, clone the MIT-licensed repo and run it locally, or book a walkthrough. Credentials for the evaluation sandbox are sent by email for now.
+The hosted prototype is available on request. Take the tour below, try the code yourself, or book a walkthrough.
