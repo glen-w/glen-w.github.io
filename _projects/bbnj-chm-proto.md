@@ -1,7 +1,7 @@
 ---
 layout: chm_landing
 title: BBNJ Clearing-House prototype
-description: An open-source working sketch of basic Cl-HM functions for the High Seas Treaty — independent of the Secretariat and COP1.
+description: An open-source working sketch of basic Cl-HM functions for the High Seas Treaty.
 importance: 1
 category: ongoing
 github: https://github.com/glen-w/BBNJ-CHM-proto
@@ -9,6 +9,6 @@ github: https://github.com/glen-w/BBNJ-CHM-proto
 
 The **BBNJ Agreement** (High Seas Treaty) needs a **Clearing-House Mechanism** where Parties share notices, assessments, capacity needs and area-based proposals — not only static documents, but records that move through stages with receipts, publication and audit.
 
-This prototype shows what that desk could look like for **basic functions** across marine genetic resources (MGR), environmental impact assessment (EIA), capacity-building and transfer of marine technology (CBTMT), and a thin area-based tools (ABMT) path. It is an **independent demonstration** built for webinars and technical partners: not the official DOALOS/COP1 system, MIT-licensed, and without prejudice to how States choose to implement the Agreement.
+This prototype shows what that desk could look like for **basic functions** across marine genetic resources (MGR), environmental impact assessment (EIA), capacity-building and transfer of marine technology (CBTMT), and area-based tools (ABMT). It is an **independent demonstration** built for webinars and technical partners.
 
 The hosted prototype is available on request. Take the tour below, try the code yourself, or book a walkthrough.
