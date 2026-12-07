@@ -3,6 +3,7 @@
   image: /assets/img/projects/bbnj-chm/home-public.jpg
   href: /projects/bbnj-chm-proto-tour/
   external: false
+  video_preview: true
 
 - title: Request access to full demonstration site
   description: Leave your name and email. You will receive a link to try the hosted prototype.
@@ -12,6 +13,6 @@
 
 - title: Book a meeting or demo
   description: Schedule a 30-minute call for a live walkthrough, workshop context, or questions about the build.
-  image: /assets/img/publication_preview/glen_wright_2026_putting_practice_demonstration_bbnj_clearing_house_mechanism.jpeg
+  image: /assets/img/projects/bbnj-chm/home-welcome-still.jpg
   href: https://meet.glenwright.earth/u/book/meeting
   external: true

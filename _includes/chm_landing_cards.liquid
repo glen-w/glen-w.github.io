@@ -12,7 +12,7 @@
             {% endif %}
           >
             {% if card.image %}
-              <div class="project-thumb-frame">
+              <div class="project-thumb-frame{% if card.video_preview %} chm-landing__card-thumb--video{% endif %}">
                 {%
                   include figure.liquid
                   loading="lazy"
@@ -21,6 +21,11 @@
                   alt=""
                   class="card-img-top project-thumb-img"
                 %}
+                {% if card.video_preview %}
+                  <span class="chm-landing__card-play" aria-hidden="true">
+                    <i class="fa-solid fa-circle-play"></i>
+                  </span>
+                {% endif %}
               </div>
             {% endif %}
             <div class="card-body">
