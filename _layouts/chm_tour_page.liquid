@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="post chm-landing">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="post-description project-pitch">{{ page.description }}</p>
+    {% endif %}
+  </header>
+
+  <p class="chm-landing__back">
+    <a href="{{ '/projects/bbnj-chm-proto/' | relative_url }}">← BBNJ Clearing-House prototype</a>
+  </p>
+
+  {% include chm_tour.liquid heading=false %}
+</div>

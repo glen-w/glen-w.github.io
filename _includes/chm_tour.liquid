@@ -1,8 +1,10 @@
-<section class="chm-landing__tour" id="chm-tour" aria-labelledby="chm-tour-heading">
-  <h2 id="chm-tour-heading" class="chm-landing__cards-heading">Take the tour</h2>
-  <p class="chm-landing__tour-lede">
-    Screenshots from the working desk. Request access to try it hosted, or run it locally from the repository.
-  </p>
+<section class="chm-landing__tour" id="chm-tour"{% if include.heading != false %} aria-labelledby="chm-tour-heading"{% endif %}>
+  {% if include.heading != false %}
+    <h2 id="chm-tour-heading" class="chm-landing__cards-heading">Take the tour</h2>
+    <p class="chm-landing__tour-lede">
+      Screenshots from the working desk. Request access to try the full demonstration site, or explore the open-source repository.
+    </p>
+  {% endif %}
   {% for section in site.data.chm_tour_sections %}
     <article class="chm-landing__tour-section">
       <h3>{{ section.title }}</h3>

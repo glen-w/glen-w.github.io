@@ -2,11 +2,11 @@
   <h2 id="chm-landing-choose" class="chm-landing__cards-heading">Choose a path</h2>
   <div class="row">
     {% for card in site.data.chm_landing_cards %}
-      <div class="col-12 col-md-6 mb-4">
+      <div class="col-12 col-md-4 mb-4">
         <div class="card h-100 hoverable chm-landing__card">
           <a
             class="project-card-link chm-landing__card-link"
-            href="{{ card.href }}"
+            href="{% if card.external %}{{ card.href }}{% else %}{{ card.href | relative_url }}{% endif %}"
             {% if card.external %}
               target="_blank" rel="noopener noreferrer"
             {% endif %}

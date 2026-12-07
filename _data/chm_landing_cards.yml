@@ -1,19 +1,13 @@
 - title: Take the tour
   description: See how the desk handles intake, identifiers, roles and publication — with screenshots from the working prototype.
   image: /assets/img/projects/bbnj-chm/home-public.jpg
-  href: "#chm-tour"
+  href: /projects/bbnj-chm-proto-tour/
   external: false
 
-- title: Request sandbox access
+- title: Request access to full demonstration site
   description: Leave your name and email. You will receive a link to try the hosted prototype.
   image: /assets/img/projects/bbnj-chm/mgr-record-detail.jpg
   href: https://lists.glenwright.earth/subscription/form
-  external: true
-
-- title: See the code
-  description: MIT-licensed on GitHub. Run it locally with sample data, or adapt the flows for workshops.
-  image: /assets/img/projects/thumbs/bbnj_chm.png
-  href: https://github.com/glen-w/BBNJ-CHM-proto
   external: true
 
 - title: Book a meeting or demo

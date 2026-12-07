@@ -2105,10 +2105,23 @@ figure.cover {
 
 .chm-landing {
   &__welcome {
-    max-width: 42rem;
+    max-width: none;
     margin-bottom: 2.5rem;
     font-size: 1.05rem;
     line-height: 1.65;
+  }
+
+  &__back {
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
   }
 
   &__cards {
@@ -2142,10 +2155,10 @@ figure.cover {
   }
 
   &__tour {
-    margin-top: 3rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--global-divider-color);
-    max-width: 46rem;
+    margin-top: 1rem;
+    padding-top: 0;
+    border-top: 0;
+    max-width: none;
     scroll-margin-top: 5rem;
   }
 
