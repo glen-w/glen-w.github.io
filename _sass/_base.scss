@@ -2140,14 +2140,20 @@ figure.cover {
     color: var(--global-text-color-light);
   }
 
-  &__card-cta {
-    margin: 0.75rem 0 0;
-    font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--global-theme-color);
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
+  &__card-link {
+    text-decoration: none !important;
+    background-image: none !important;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: none !important;
+      background-image: none !important;
+      color: inherit;
+    }
+
+    &:hover .card-title {
+      color: var(--global-theme-color);
+    }
   }
 
   &__card .card-title {
