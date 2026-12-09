@@ -809,12 +809,12 @@ class ContentGenerator:
                 with open(path, 'rb') as handle:
                     digest = hashlib.md5(handle.read()).hexdigest()
             except OSError:
-                unique.append(stem)
+                unique.append(os.path.basename(path))
                 continue
             if digest in seen_hashes:
                 continue
             seen_hashes.add(digest)
-            unique.append(stem)
+            unique.append(os.path.basename(path))
         return unique
 
     def generate_content(self, entry: Dict[str, Any]) -> str:

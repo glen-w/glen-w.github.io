@@ -19,7 +19,7 @@ categories: ["Conferences", "Electricity", "National Electricity Market", "Total
 
 I have just arrived back in Canberra having attended the final day of the inaugural [Australian Energy Efficiency Summer Study](http://www.a2se.org.au/activities/events/summer-study), run by the [Australian Alliance to Save Energy](http://www.a2se.org.au/). I was invited to speak on behalf of the [Total Environment Centre](http://www.tec.org.au) in the session entitled _Watts in a NEM: Reforming the National Electricity Market for Energy Efficiency and Distributed Generation._
 
-My presentation, _[Systemic Biases in the NEM: Barriers to Demand Side Participation](/files/Glen%20Wright,%20Summer%20Study%20presentation.pdf)_, explored some of the barriers to greater demand side participation in Australia's National Electricity Market. These barriers are often identified and lamented, without deeper understanding of their genesis. The presentation also made some broad recommendations for reform.
+My presentation, _[Systemic Biases in the NEM: Barriers to Demand Side Participation](/assets/pdf/glen_wright_2012_systemic_biases_national_electricity_market_barriers_demand_side_participation_a.pdf)_, explored some of the barriers to greater demand side participation in Australia's National Electricity Market. These barriers are often identified and lamented, without deeper understanding of their genesis. The presentation also made some broad recommendations for reform.
 
 I was privileged to speak alongside experienced and interesting speakers, whose presentations have given me much food for thought.
 

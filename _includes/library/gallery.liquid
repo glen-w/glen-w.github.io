@@ -19,11 +19,7 @@
           {% assign image_lower = image | downcase %}
           {% unless image_lower contains 'thumbnail' %}
             {% comment %}Extract filename, handling both path and filename-only formats{% endcomment %}
-            {% assign gallery_filename = image | split: '/' | last %}
-            {% comment %}Try common image extensions if no extension present{% endcomment %}
-            {% unless gallery_filename contains '.' %}
-              {% assign gallery_filename = gallery_filename | append: '.jpg' %}
-            {% endunless %}
+            {% assign gallery_filename = image | resolve_publication_image %}
             {% assign gallery_url = gallery_filename | prepend: '/assets/img/publications/' | relative_url %}
             <div class="col-md-4 col-sm-6 mb-3">
               <img

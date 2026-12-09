@@ -26,11 +26,13 @@
   {% if preview_text contains '://' %}
     {% assign materials_preview_src = preview_text %}
   {% else %}
-    {% assign preview_file = preview_text | split: '/' | last %}
-    {% unless preview_file contains '.' %}
-      {% assign preview_file = preview_file | append: '.jpeg' %}
-    {% endunless %}
-    {% assign materials_preview_src = preview_file | prepend: '/assets/img/publication_preview/' | relative_url %}
+    {% assign preview_file = preview_text | resolve_publication_preview %}
+    {% capture in_preview %}{% file_exists assets/img/publication_preview/{{ preview_file }} %}{% endcapture %}
+    {% if in_preview == 'true' %}
+      {% assign materials_preview_src = preview_file | prepend: '/assets/img/publication_preview/' | relative_url %}
+    {% else %}
+      {% assign materials_preview_src = preview_file | prepend: '/assets/img/publications/' | relative_url %}
+    {% endif %}
   {% endif %}
 {% endif %}
 
