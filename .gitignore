@@ -148,10 +148,12 @@ _failures/
 _pages/failures.md
 assets/failures/
 
-# Collage — inbox + offcuts stay on disk; not published
+# Collage — inbox + offcuts + discs stay on disk; not published
 assets/img/collage/inbox/
 assets/img/collage/*inbox/
 assets/img/collage/offcuts/
+assets/img/collage/discs/
 _creative/collage/inbox/
 _creative/collage/*inbox/
 _creative/collage/offcuts/
+_creative/collage/discs/

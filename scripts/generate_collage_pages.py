@@ -23,13 +23,21 @@ BACKUP_DIR = Path(__file__).parent.parent / "backups" / "collage_md"
 IMAGE_EXTENSIONS = {'.jpg', '.jpeg', '.png', '.gif', '.webp', '.bmp'}
 
 
+ORDER_PREFIX = re.compile(r'^\d+[._\-\s]*')
+
+
+def strip_order_prefix(name):
+    """Drop leading NN_ / NN- / NN  so disk order does not become a website slug."""
+    return ORDER_PREFIX.sub('', name)
+
+
 def normalize_filename(filename):
     """
     Normalize filename: lowercase, spaces to underscores, remove special chars.
     Returns filename WITHOUT extension.
     """
     # Split filename and extension
-    base_name = Path(filename).stem
+    base_name = strip_order_prefix(Path(filename).stem)
     
     # Convert to lowercase
     normalized = base_name.lower()
@@ -54,7 +62,7 @@ def get_title_from_filename(filename):
     Convert filename (without extension) to title format.
     Replaces underscores with spaces and strips whitespace.
     """
-    base_name = Path(filename).stem
+    base_name = strip_order_prefix(Path(filename).stem)
     title = base_name.replace('_', ' ')
     return title.strip()
 
@@ -138,11 +146,17 @@ def process_collage_images(regenerate=False):
     existing_count = 0
     
     for subfolder in SOURCE_DIR.iterdir():
-        if not subfolder.is_dir():
+        if not subfolder.is_dir() or subfolder.name.startswith('.'):
+            continue
+        stripped_dir = strip_order_prefix(subfolder.name)
+        if stripped_dir.lower() in {'inbox', '*inbox', 'offcuts', 'discs'}:
             continue
         
-        series_name = subfolder.name
-        print(f"\nProcessing series: {series_name}")
+        series_name = normalize_filename(subfolder.name)
+        if not series_name:
+            print(f"  Skipping unnormalisable series folder: {subfolder.name}")
+            continue
+        print(f"\nProcessing series: {subfolder.name} -> {series_name}")
         
         # Process each image in the subfolder
         for image_file in subfolder.iterdir():
