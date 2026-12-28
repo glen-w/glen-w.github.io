@@ -1857,11 +1857,21 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/belles-parentheses/";
+            },},{id: "creative-coming-up-for-air",
+          title: 'coming up for air',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/coming-up-for-air/";
             },},{id: "creative-ignorance-is-bliss",
           title: 'ignorance is bliss',
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/ignorance-is-bliss/";
+            },},{id: "creative-disc-usa",
+          title: 'disc USA',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/disc-usa/";
             },},{id: "creative-escape",
           title: 'escape',
           description: "",
@@ -1902,11 +1912,21 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/better-late-than-never/";
+            },},{id: "creative-car",
+          title: 'car',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/car/";
             },},{id: "creative-commercial-refrigerator",
           title: 'commercial refrigerator',
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/commercial-refrigerator/";
+            },},{id: "creative-flames",
+          title: 'flames',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/flames/";
             },},{id: "creative-fog-lifting",
           title: 'fog lifting',
           description: "",
@@ -1982,6 +2002,11 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/downpour/";
+            },},{id: "creative-forest",
+          title: 'forest',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/forest/";
             },},{id: "creative-my-alibi",
           title: 'my alibi',
           description: "",
@@ -2007,6 +2032,11 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/stones-throw/";
+            },},{id: "creative-veil-of-dusk",
+          title: 'veil of dusk',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/veil-of-dusk/";
             },},{id: "creative-bad-idea",
           title: 'bad idea',
           description: "",
@@ -2227,6 +2257,21 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/seduits/";
+            },},{id: "creative-birds",
+          title: 'birds',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/birds/";
+            },},{id: "creative-mr-donothing",
+          title: 'mr donothing',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/mr-donothing/";
+            },},{id: "creative-you-overestimate",
+          title: 'you overestimate',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/you-overestimate/";
             },},{id: "creative-drugstore",
           title: 'drugstore',
           description: "",
@@ -2302,6 +2347,16 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/before-it-is-all-over/";
+            },},{id: "creative-bet-your-life",
+          title: 'bet your life',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/bet-your-life/";
+            },},{id: "creative-goodwill",
+          title: 'goodwill',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/goodwill/";
             },},{id: "creative-schrodingers-bullshitter",
           title: 'schrodingers bullshitter',
           description: "",
@@ -2317,6 +2372,16 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/take-a-look/";
+            },},{id: "creative-techno-utopia",
+          title: 'techno utopia',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/techno-utopia/";
+            },},{id: "creative-unhinged-people",
+          title: 'unhinged people',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/unhinged-people/";
             },},{id: "creative-feelings",
           title: 'feelings',
           description: "",
@@ -2342,11 +2407,26 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/slice-of-heaven/";
+            },},{id: "creative-can-39-t-be-bothered",
+          title: 'can&amp;#39;t be bothered',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/cant-be-bothered/";
             },},{id: "creative-climate-apocalypse-for-kids",
           title: 'climate apocalypse for kids',
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/climate-apocalypse-for-kids/";
+            },},{id: "creative-i-am-sorry",
+          title: 'i am sorry',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/i-am-sorry/";
+            },},{id: "creative-je-ne-mourrai-pas",
+          title: 'je ne mourrai pas',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/je-ne-mourrai-pas/";
             },},{id: "creative-purposes-are-bullshit",
           title: 'purposes are bullshit',
           description: "",

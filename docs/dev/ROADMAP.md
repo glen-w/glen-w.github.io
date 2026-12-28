@@ -72,7 +72,7 @@ After the now list, or whenever a slice is free.
 - [x] **Book-with-me CTA** — Cal.rs live at `meet.glenwright.earth`; services index CTA shipped. Optional homepage / about paste still open ([`booking-cta.md`](booking-cta.md)).
 - [ ] **Creative page as unexpected artist portfolio** — `/creative/` currently reads like a craft dump. Thicken it so the first impression is a portfolio, not a folder listing. Bundle:
   - Update collages (refresh the set; short alt/caption on image-heavy items).
-  - Build out the poetry collection (enough pieces that it feels like a body of work, not a stub).
+  - Build out the poetry collection (enough pieces that it feels like a body of work, not a stub). Poems section hidden **28 Dec** until that sitting.
   - Overall page weight and sequencing so craft sits inside an artist frame rather than the other way around.
 - [ ] Re-click-test `/library/` scroll progress after any library JS change (must not jump to 100% on load).
 
