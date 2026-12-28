@@ -4,7 +4,7 @@ title: "drugstore"
 img: assets/img/collage/pasted_pictures_i/drugstore.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

@@ -4,7 +4,7 @@ title: "normal oligarchs"
 img: assets/img/collage/good_news/normal_oligarchs.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

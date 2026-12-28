@@ -4,7 +4,7 @@ title: "four seasons in one day"
 img: assets/img/collage/musicbook/four_seasons_in_one_day.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

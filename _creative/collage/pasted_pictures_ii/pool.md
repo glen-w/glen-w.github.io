@@ -4,7 +4,7 @@ title: "pool"
 img: assets/img/collage/pasted_pictures_ii/pool.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

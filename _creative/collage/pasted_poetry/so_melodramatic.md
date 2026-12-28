@@ -4,7 +4,7 @@ title: "so melodramatic!"
 img: assets/img/collage/pasted_poetry/so_melodramatic.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

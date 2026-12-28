@@ -4,7 +4,7 @@ title: "seduits"
 img: assets/img/collage/one_pretends/seduits.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

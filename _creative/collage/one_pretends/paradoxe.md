@@ -4,7 +4,7 @@ title: "paradoxe"
 img: assets/img/collage/one_pretends/paradoxe.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

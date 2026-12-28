@@ -4,7 +4,7 @@ title: "getting shit done"
 img: assets/img/collage/tiny_collage/getting_shit_done.jpg
 description:
 category: collage
-importance: 2
+importance: 5
 ---
 
 {% if page.img %}

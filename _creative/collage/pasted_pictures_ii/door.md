@@ -4,7 +4,7 @@ title: "door"
 img: assets/img/collage/pasted_pictures_ii/door.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

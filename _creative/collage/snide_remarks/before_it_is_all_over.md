@@ -4,7 +4,7 @@ title: "before it is all over"
 img: assets/img/collage/snide_remarks/before_it_is_all_over.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

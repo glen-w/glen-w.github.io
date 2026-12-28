@@ -4,7 +4,7 @@ title: "money"
 img: assets/img/collage/pasted_pictures_i/money.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

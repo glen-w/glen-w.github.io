@@ -4,7 +4,7 @@ title: "purposes are bullshit"
 img: assets/img/collage/what_end/purposes_are_bullshit.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

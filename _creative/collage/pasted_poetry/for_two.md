@@ -4,7 +4,7 @@ title: "for two"
 img: assets/img/collage/pasted_poetry/for_two.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

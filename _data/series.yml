@@ -57,7 +57,7 @@ misc:
   name: misc
   layout: thumbnails
   priority: 100
-  show: more
+  show: false
 
 musicbook:
   name: musicbook
@@ -117,7 +117,19 @@ offcuts:
   name: offcuts
   layout: thumbnails
   priority: 100
-  show: true
+  show: false
+
+discs:
+  name: discs
+  layout: thumbnails
+  priority: 100
+  show: more
+
+passport:
+  name: passport
+  layout: grid
+  priority: 50
+  show: more
 
 # Poem length categories
 short:

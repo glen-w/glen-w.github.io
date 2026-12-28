@@ -4,7 +4,7 @@ title: "individuals suffer"
 img: assets/img/collage/individuals_suffer/individuals_suffer.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

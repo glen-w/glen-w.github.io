@@ -4,7 +4,7 @@ title: "escape"
 img: assets/img/collage/esc/escape.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

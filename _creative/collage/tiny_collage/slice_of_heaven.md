@@ -4,7 +4,7 @@ title: "slice of heaven"
 img: assets/img/collage/tiny_collage/slice_of_heaven.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

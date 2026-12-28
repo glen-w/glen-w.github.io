@@ -5,7 +5,7 @@ permalink: /creative/
 description:
 nav: true
 nav_order: 40
-display_categories: [collage, poems]
+display_categories: [collage]  # poems hidden until collection update (W1 2027)
 
 # Optional: toggle these
 enable_project_categories: true

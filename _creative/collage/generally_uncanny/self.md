@@ -4,7 +4,7 @@ title: "self"
 img: assets/img/collage/generally_uncanny/self.jpg
 description:
 category: collage
-importance: 2
+importance: 10
 ---
 
 {% if page.img %}

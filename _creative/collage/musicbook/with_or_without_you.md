@@ -4,7 +4,7 @@ title: "with or without you"
 img: assets/img/collage/musicbook/with_or_without_you.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

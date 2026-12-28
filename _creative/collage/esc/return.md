@@ -4,7 +4,7 @@ title: "return"
 img: assets/img/collage/esc/return.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

@@ -4,7 +4,7 @@ title: "generally uncanny"
 img: assets/img/collage/generally_uncanny/generally_uncanny.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

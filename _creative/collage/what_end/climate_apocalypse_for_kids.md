@@ -4,7 +4,7 @@ title: "climate apocalypse for kids"
 img: assets/img/collage/what_end/climate_apocalypse_for_kids.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

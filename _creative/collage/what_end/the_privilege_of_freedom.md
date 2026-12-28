@@ -4,7 +4,7 @@ title: "the privilege of freedom"
 img: assets/img/collage/what_end/the_privilege_of_freedom.jpg
 description:
 category: collage
-importance: 2
+importance: 9
 ---
 
 {% if page.img %}

@@ -4,7 +4,7 @@ title: "treat yourself"
 img: assets/img/collage/pasted_pictures_ii/treat_yourself.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

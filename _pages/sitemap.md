@@ -29,7 +29,6 @@ A short index of this site. Search engines can also use the [XML sitemap]({{ '/s
 - [code]({{ '/code/' | relative_url }})
 - [creative]({{ '/creative/' | relative_url }})
   - [collage]({{ '/creative/' | relative_url }}#collage)
-  - [poems]({{ '/creative/' | relative_url }}#poems)
 - [cv]({{ '/cv/' | relative_url }})
 
 ## More

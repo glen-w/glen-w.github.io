@@ -4,7 +4,7 @@ title: "devastatingly alone"
 img: assets/img/collage/good_news/devastatingly_alone.jpg
 description:
 category: collage
-importance: 2
+importance: 4
 ---
 
 {% if page.img %}

@@ -4,7 +4,7 @@ title: "fog lifting"
 img: assets/img/collage/generally_uncanny/fog_lifting.jpg
 description:
 category: collage
-importance: 2
+importance: 9
 ---
 
 {% if page.img %}

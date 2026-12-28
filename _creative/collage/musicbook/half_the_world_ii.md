@@ -4,7 +4,7 @@ title: "half the world II"
 img: assets/img/collage/musicbook/half_the_world_ii.jpg
 description:
 category: collage
-importance: 2
+importance: 5
 ---
 
 {% if page.img %}

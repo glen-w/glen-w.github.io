@@ -4,7 +4,7 @@ title: "ode"
 img: assets/img/collage/pasted_poetry/ode.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

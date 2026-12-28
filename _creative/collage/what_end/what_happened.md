@@ -4,7 +4,7 @@ title: "what happened"
 img: assets/img/collage/what_end/what_happened.jpg
 description:
 category: collage
-importance: 2
+importance: 5
 ---
 
 {% if page.img %}

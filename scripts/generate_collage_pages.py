@@ -13,7 +13,7 @@ from pathlib import Path
 
 
 # Configuration
-SOURCE_DIR = Path("/Users/89298/Documents/projects/collage/glen/")
+SOURCE_DIR = Path("/Users/89298/Documents/collage")
 TEMPLATE_PATH = Path(__file__).parent.parent / "templates" / "collage_template.md"
 OUTPUT_MD_DIR = Path(__file__).parent.parent / "_creative"
 OUTPUT_IMG_DIR = Path(__file__).parent.parent / "assets" / "img" / "collage"

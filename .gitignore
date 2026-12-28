@@ -147,3 +147,11 @@ docs/dev/lbl-listmonk-relay.local.md
 _failures/
 _pages/failures.md
 assets/failures/
+
+# Collage — inbox + offcuts stay on disk; not published
+assets/img/collage/inbox/
+assets/img/collage/*inbox/
+assets/img/collage/offcuts/
+_creative/collage/inbox/
+_creative/collage/*inbox/
+_creative/collage/offcuts/

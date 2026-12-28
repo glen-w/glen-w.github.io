@@ -4,7 +4,7 @@ title: "belles parentheses"
 img: assets/img/collage/belles_parentheses/belles_parentheses.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

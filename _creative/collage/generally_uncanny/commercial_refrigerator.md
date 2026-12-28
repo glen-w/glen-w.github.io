@@ -4,7 +4,7 @@ title: "commercial refrigerator"
 img: assets/img/collage/generally_uncanny/commercial_refrigerator.jpg
 description:
 category: collage
-importance: 2
+importance: 8
 ---
 
 {% if page.img %}

@@ -4,7 +4,7 @@ title: "tanks"
 img: assets/img/collage/generally_uncanny/tanks.jpg
 description:
 category: collage
-importance: 2
+importance: 11
 ---
 
 {% if page.img %}

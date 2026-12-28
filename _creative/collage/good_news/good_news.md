@@ -4,7 +4,7 @@ title: "good news"
 img: assets/img/collage/good_news/good_news.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

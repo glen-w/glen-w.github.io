@@ -4,7 +4,7 @@ title: "schrodingers bullshitter"
 img: assets/img/collage/snide_remarks/schrodingers_bullshitter.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

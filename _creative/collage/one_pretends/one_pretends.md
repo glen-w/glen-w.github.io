@@ -4,7 +4,7 @@ title: "one pretends"
 img: assets/img/collage/one_pretends/one_pretends.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

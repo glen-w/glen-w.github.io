@@ -4,7 +4,7 @@ title: "hallucinant"
 img: assets/img/collage/tiny_collage/hallucinant.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

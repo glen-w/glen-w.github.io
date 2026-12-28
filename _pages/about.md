@@ -49,7 +49,7 @@ Some special interests include:
 - Being an under-the-radar computer nerd and avid AI amateur: tinkering with Raspberry Pis, building artisanal vibe-coded tools and automations, and fine-tuning large language models on a hand-crafted home server.
 - A borderline obsession with basketball (I decided to follow a random sport/team for a year just to see what all the fuss was about and fell down a rabbit hole). I am writing a book tentatively titled [_Hoops: An Uncommon Guide to the Game of Basketball_](/projects/hoops).
 - [Collage](/creative/#collage), the original cut-and-paste, which may or may not be art.
-- [Poetry](/creative/#poems) (having realised that poems are just word collages and that my near-daily journalling could be shorter and prettier).
+- Poetry (having realised that poems are just word collages and that my near-daily journalling could be shorter and prettier).
 - Neuroscience, psychology, pharmacology, neuropsychopharmacology.
 - Being two short steps away from an anti-capitalist rant at any given moment. While I keep an open mind (strong opinions, lightly held), I'm increasingly convinced we'll need some mix of wealth taxes, universal basic income, job guarantees, and post-growth economic policies.
 

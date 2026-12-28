@@ -4,7 +4,7 @@ title: "thoughts"
 img: assets/img/collage/pasted_pictures_i/thoughts.jpg
 description:
 category: collage
-importance: 2
+importance: 5
 ---
 
 {% if page.img %}

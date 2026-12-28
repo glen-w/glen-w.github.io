@@ -4,7 +4,7 @@ title: "fight"
 img: assets/img/collage/pasted_pictures_i/fight.jpg
 description:
 category: collage
-importance: 2
+importance: 3
 ---
 
 {% if page.img %}

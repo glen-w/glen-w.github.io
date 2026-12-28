@@ -4,7 +4,7 @@ title: "take a look"
 img: assets/img/collage/snide_remarks/take_a_look.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

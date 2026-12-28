@@ -4,7 +4,7 @@ title: "flamingo I"
 img: assets/img/collage/flamingos/flamingo_i.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

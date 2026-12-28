@@ -4,7 +4,7 @@ title: "what end"
 img: assets/img/collage/what_end/what_end.jpg
 description:
 category: collage
-importance: 2
+importance: 1
 ---
 
 {% if page.img %}

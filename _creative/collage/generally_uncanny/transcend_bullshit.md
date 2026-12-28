@@ -4,7 +4,7 @@ title: "transcend bullshit"
 img: assets/img/collage/generally_uncanny/transcend_bullshit.jpg
 description:
 category: collage
-importance: 2
+importance: 12
 ---
 
 {% if page.img %}
