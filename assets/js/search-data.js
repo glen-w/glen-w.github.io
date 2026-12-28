@@ -1867,11 +1867,6 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/ignorance-is-bliss/";
-            },},{id: "creative-disc-usa",
-          title: 'disc USA',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/disc-usa/";
             },},{id: "creative-escape",
           title: 'escape',
           description: "",
