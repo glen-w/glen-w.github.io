@@ -40,10 +40,11 @@ jobs:
           npm install -g purgecss
           purgecss -c purgecss.config.js
       - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v2.1.0
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           fail: true
-          # --root-dir requires lychee >= 0.18; relative paths need >= 0.22 (action default is 0.17).
+          # v2.9.0 finds the lychee binary inside the 0.24 nested release archive.
+          # --root-dir requires lychee >= 0.18; relative paths need >= 0.22.
           lycheeVersion: v0.24.2
           # Offline check of built HTML; root-dir resolves site-absolute paths.
           args: >-
