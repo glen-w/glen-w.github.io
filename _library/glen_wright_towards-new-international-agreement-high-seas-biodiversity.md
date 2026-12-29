@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Towards a New International Agreement on High Seas Biodiversity
-date: '2014-01-01'
+date: '2014-11-01'
 entry_type: Workshop
 year: '2014'
 bibtex_key: wrightNewInternationalAgreement2014

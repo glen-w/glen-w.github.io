@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: High seas governance and fisheries management
-date: '2018-01-01'
+date: '2018-05-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: HighSeasGovernance2018

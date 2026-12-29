@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Area-based management tools
-date: '2018-01-01'
+date: '2018-05-01'
 entry_type: Training
 year: '2018'
 bibtex_key: wrightAreabasedManagementTools2018

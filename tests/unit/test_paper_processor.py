@@ -300,3 +300,22 @@ class TestPaperProcessor:
             merged[0]['fields'],
         )
         assert 'month = {jul}' in synced or 'month = jul' in synced
+
+    def test_full_write_restores_month_after_clean(self, processor):
+        """Full (non-incremental) writes must keep Zotero months after clean flattening."""
+        export = """@techreport{RBEHub_REN21_Denmark,
+\ttitle = {Case study},
+\tmonth = jul,
+\tyear = {2026}
+}
+"""
+        chrono = processor._export_chronology_by_key(export)
+        cleaned = processor.bibtex_processor.clean_malformed_entries(export)
+        entries = processor.bibtex_processor.parse_bibtex_entries(cleaned)
+        processor._apply_export_chronology(entries, chrono)
+        written = []
+        for entry in entries:
+            updated = processor._update_entry_content(entry['content'], entry['fields'])
+            updated = processor._sync_chronology_fields(updated, entry['fields'])
+            written.append(processor.formatter.format_entry_from_content(updated))
+        assert any('month = {jul}' in block or 'month = jul' in block for block in written)

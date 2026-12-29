@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'The Future of Energy: New Technologies and Human Development'
-date: '2024-01-01'
+date: '2024-04-01'
 entry_type: Webinar
 year: '2024'
 bibtex_key: wrightFutureEnergyNew2024

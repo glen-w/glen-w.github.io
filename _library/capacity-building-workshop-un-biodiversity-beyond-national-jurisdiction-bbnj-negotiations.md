@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Capacity Building Workshop: UN Biodiversity Beyond National Jurisdiction (BBNJ)
   Negotiations'
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Other
 year: '2018'
 bibtex_key: CapacityBuildingWorkshop2018

@@ -27,11 +27,11 @@ abstract: '(c) 2014 Elsevier Ltd. The adoption of UN Convention of the Law of th
   coastal communities. As yet there is little evidence of this tension being adequately
   addressed by emerging institutional frameworks for managing marine resources.'
 tags:
-- blue growth
-- indigenous marine rights
-- marine governance
 - marine planning
 - marine renewable energy
+- marine governance
+- blue growth
+- indigenous marine rights
 categories:
 - other
 - marine-policy

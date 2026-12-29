@@ -3,7 +3,7 @@ layout: library-item
 title: 'Submission to the Australian Energy Regulator (AER): Preliminary Framework
   and Approach - Ausgrid, Endeavour Energy and Essential Energy Regulatory control
   period commencing 1 July 2014'
-date: '2012-01-01'
+date: '2012-08-01'
 entry_type: Submission
 year: '2012'
 bibtex_key: byrneSubmissionAustralianEnergy2012

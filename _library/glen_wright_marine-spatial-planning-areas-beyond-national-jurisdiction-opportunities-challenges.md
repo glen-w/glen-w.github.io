@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Marine Spatial Planning in Areas Beyond National Jurisdiction: Opportunities
   and challenges'
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Side event
 year: '2018'
 bibtex_key: wrightMarineSpatialPlanning2018

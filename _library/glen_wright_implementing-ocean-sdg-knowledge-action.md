@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Implementing the Ocean SDG: from knowledge to action'
-date: '2015-01-01'
+date: '2015-12-01'
 entry_type: Training
 year: '2015'
 bibtex_key: wrightImplementingOceanSDG2015
@@ -29,6 +29,7 @@ speakers:
 - Martin Visbeck, Deputy Director, Leibniz Institute of Marine Sciences (IFM-GEOMAR)
 preview: glen_wright_2015_implementing_ocean_sdg_knowledge_action
 pdf: glen_wright_2015_implementing_ocean_sdg_knowledge_action.pdf
+url: https://prezi.com/1vl0zy-_eild/implementing-the-ocean-sdg/?present=1
 resources:
 - kind: pdf
   title: 'Implementing the Ocean SDG: from knowledge to action'
@@ -38,5 +39,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit publication page
+  label: Visit publication page
+  url: https://prezi.com/1vl0zy-_eild/implementing-the-ocean-sdg/?present=1
+  format: Web
+  local: false
+  external: true
 ---
 

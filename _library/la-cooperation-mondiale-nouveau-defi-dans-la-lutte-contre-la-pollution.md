@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: La cooperation mondiale, nouveau defi dans la lutte contre la pollution...
-date: '2020-01-01'
+date: '2020-06-01'
 entry_type: Newspaper
 year: '2020'
 bibtex_key: otterCooperationMondialeNouveau2020
@@ -29,5 +29,14 @@ quotes:
   de "soutenir les initiatives nationales", et de "mettre en lumière l’enjeu des plastiques
   flottants dans l’océan", estime pour sa part Glen Wright.
 preview: 2020_la_cooperation_mondiale_nouveau_defi_dans_la_lutte_contre_la_pollution
+url: https://www.aefinfo.fr/depeche/629539-la-cooperation-mondiale-nouveau-defi-dans-la-lutte-contre-la-pollution-des-oceans
+resources:
+- kind: landing
+  title: Visit AEF Info publication page
+  label: Visit AEF Info publication page
+  url: https://www.aefinfo.fr/depeche/629539-la-cooperation-mondiale-nouveau-defi-dans-la-lutte-contre-la-pollution-des-oceans
+  format: Web
+  local: false
+  external: true
 ---
 

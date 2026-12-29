@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Fishing in the Twilight Zone: illuminating governance challenges at the next
   fisheries frontier'
-date: '2020-01-01'
+date: '2020-12-01'
 entry_type: Webinar
 year: '2020'
 bibtex_key: wrightFishingTwilightZone2020a

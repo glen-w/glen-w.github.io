@@ -2,7 +2,7 @@
 layout: library-item
 title: The Future of Environmental Law? Earth Jurisprudence, Wild Law and the Rights
   of Nature
-date: '2012-01-01'
+date: '2012-11-01'
 entry_type: Newspaper
 year: '2012'
 bibtex_key: wrightFutureEnvironmentalLaw2012

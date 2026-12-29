@@ -2,7 +2,7 @@
 layout: library-item
 title: Les enjeux de coordination entre le futur traite haute mer et les organisations
   existantes
-date: '2020-01-01'
+date: '2020-06-01'
 entry_type: Workshop
 year: '2020'
 bibtex_key: rochetteEnjeuxCoordinationEntre2020

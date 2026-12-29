@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'High Seas Treaty: preliminary analysis and implementation challenges'
-date: '2023-01-01'
+date: '2023-03-01'
 entry_type: Webinar
 year: '2023'
 bibtex_key: HighSeasTreaty2023

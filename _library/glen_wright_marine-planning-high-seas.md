@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Marine Planning on the High Seas
-date: '2018-01-01'
+date: '2018-06-01'
 entry_type: Conference
 year: '2018'
 bibtex_key: wrightMarinePlanningHigh2018
@@ -16,7 +16,7 @@ location: Nausicaá, Boulogne sur Mer, France
 role: speaker
 preview: glen_wright_2018_marine_planning_high_seas
 gallery:
-- glen_wright_2018_marine_planning_high_seas_photo_01
+- glen_wright_2018_marine_planning_high_seas_photo_01.jpg
 pdf: glen_wright_2018_marine_planning_high_seas.pdf
 resources:
 - kind: pdf

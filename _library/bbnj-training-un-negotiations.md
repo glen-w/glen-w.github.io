@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: BBNJ Training for UN Negotiations
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Training
 year: '2018'
 bibtex_key: BBNJTrainingNegotiations2018

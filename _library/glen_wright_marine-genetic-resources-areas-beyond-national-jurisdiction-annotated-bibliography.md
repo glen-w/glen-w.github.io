@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Marine Genetic Resources in Areas Beyond National Jurisdiction: an annotated
   bibliography'
-date: '2012-01-01'
+date: '2012-02-01'
 entry_type: Report
 year: '2012'
 bibtex_key: wrightMarineGeneticResources2012

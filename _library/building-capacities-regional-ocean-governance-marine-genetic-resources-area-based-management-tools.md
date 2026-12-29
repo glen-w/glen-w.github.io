@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Building Capacities for Regional Ocean Governance: Marine Genetic Resources
   and Area-based Management Tools'
-date: '2019-01-01'
+date: '2019-08-01'
 entry_type: Training
 year: '2019'
 bibtex_key: BuildingCapacitiesRegional2019

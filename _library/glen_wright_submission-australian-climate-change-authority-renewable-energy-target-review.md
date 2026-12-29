@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Climate Change Authority: Renewable Energy Target
   review'
-date: '2012-01-01'
+date: '2012-08-01'
 entry_type: Submission
 year: '2012'
 bibtex_key: wrightSubmissionAustralianClimate2012

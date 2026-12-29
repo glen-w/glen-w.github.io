@@ -4,7 +4,7 @@ title: Fourth session of the Intergovernmental conference on an international le
   binding instrument under the United Nations Convention on the Law of the Sea on
   the conservation and sustainable use of marine biological diversity of areas beyond
   national jurisdiction
-date: '2022-01-01'
+date: '2022-03-01'
 entry_type: Negotiation
 year: '2022'
 bibtex_key: FourthSessionIntergovernmental2022
@@ -19,6 +19,7 @@ location: United Nations, New York City, NY, USA
 role: delegate
 preview: 2022_fourth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond
 pdf: 2022_fourth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_b.pdf
+url: https://www.un.org/bbnj/content/fourth-substantive-session
 resources:
 - kind: pdf
   title: Fourth session of the Intergovernmental conference on an international legally
@@ -31,5 +32,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit publication page
+  label: Visit publication page
+  url: https://www.un.org/bbnj/content/fourth-substantive-session
+  format: Web
+  local: false
+  external: true
 ---
 

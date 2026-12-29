@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'High Seas Marine Protected Areas: Vast, Remote and Costly?'
-date: '2022-01-01'
+date: '2022-02-01'
 entry_type: Workshop
 year: '2022'
 bibtex_key: HighSeasMarine2022

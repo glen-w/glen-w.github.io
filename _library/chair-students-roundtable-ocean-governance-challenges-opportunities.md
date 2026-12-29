@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Chair and Students’ Roundtable: Ocean Governance Challenges and Opportunities'
-date: '2022-01-01'
+date: '2022-03-01'
 entry_type: Webinar
 year: '2022'
 bibtex_key: ChairStudentsRoundtable2022
@@ -21,8 +21,9 @@ location: Sciences Po, Paris, France
 role: speaker
 preview: 2022_chair_students_roundtable_ocean_governance_challenges_opportunities
 gallery:
-- chair_students_roundtable_ocean_governance_challenges_opportunities_photo_01
+- chair_students_roundtable_ocean_governance_challenges_opportunities_photo_01.jpg
 pdf: 2022_chair_students_roundtable_ocean_governance_challenges_opportunities.pdf
+url: https://webserver07.reims.sciences-po.fr/psia/chair-sustainable-development/2022/03/04/discussion-highlights-chair-and-students-roundtable-3-2/
 resources:
 - kind: pdf
   title: 'Chair and Students’ Roundtable: Ocean Governance Challenges and Opportunities'
@@ -32,5 +33,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit event website
+  label: Visit event website
+  url: https://webserver07.reims.sciences-po.fr/psia/chair-sustainable-development/2022/03/04/discussion-highlights-chair-and-students-roundtable-3-2/
+  format: Web
+  local: false
+  external: true
 ---
 

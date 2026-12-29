@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Towards a European Research Agenda for Ocean Governance: An Expert Workshop'
-date: '2015-01-01'
+date: '2015-05-01'
 entry_type: Workshop
 year: '2015'
 bibtex_key: EuropeanResearchAgenda2015

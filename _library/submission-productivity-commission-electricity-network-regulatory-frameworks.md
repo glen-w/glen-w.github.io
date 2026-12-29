@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Productivity Commission: Electricity Network Regulatory
   Frameworks'
-date: '2012-01-01'
+date: '2012-10-01'
 entry_type: Submission
 year: '2012'
 bibtex_key: byrneSubmissionProductivityCommission2012

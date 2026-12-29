@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Underpinning a High Seas Treaty through Strong Regional and Sectoral Governance
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: wrightUnderpinningHighSeas2018

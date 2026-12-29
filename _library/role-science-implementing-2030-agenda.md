@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: The Role of Science in Implementing the 2030 Agenda
-date: '2016-01-01'
+date: '2016-10-01'
 entry_type: Conference
 year: '2016'
 bibtex_key: waweruRoleScienceImplementing2016

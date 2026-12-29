@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Fourteenth Session of the IRENA Assembly, Part II
-date: '2024-01-01'
+date: '2024-04-01'
 entry_type: Conference
 year: '2024'
 bibtex_key: FourteenthSessionIRENA2024
@@ -32,10 +32,11 @@ location: Abu Dhabi, United Arab Emirates
 role: delegate
 preview: 2024_fourteenth_session_irena_assembly_part_ii
 gallery:
-- fourteenth_session_irena_assembly_part_ii_photo_01
-- fourteenth_session_irena_assembly_part_ii_photo_02
-- fourteenth_session_irena_assembly_part_ii_photo_03
+- fourteenth_session_irena_assembly_part_ii_photo_01.jpg
+- fourteenth_session_irena_assembly_part_ii_photo_02.jpg
+- fourteenth_session_irena_assembly_part_ii_photo_03.jpg
 pdf: 2024_fourteenth_session_irena_assembly_part_ii_a.pdf
+url: https://www.irena.org/Events/2024/Apr/Fourteenth-Session-of-the-IRENA-Assembly
 resources:
 - kind: pdf
   title: Fourteenth Session of the IRENA Assembly, Part II
@@ -45,5 +46,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit event website
+  label: Visit event website
+  url: https://www.irena.org/Events/2024/Apr/Fourteenth-Session-of-the-IRENA-Assembly
+  format: Web
+  local: false
+  external: true
 ---
 

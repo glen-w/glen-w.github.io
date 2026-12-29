@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Wild Law
-date: '2012-01-01'
+date: '2012-09-01'
 entry_type: Conference
 year: '2012'
 bibtex_key: wrightWildLaw2012

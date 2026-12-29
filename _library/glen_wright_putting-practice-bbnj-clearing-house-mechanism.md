@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Putting in practice the BBNJ Clearing-House Mechanism
-date: '2026-01-01'
+date: '2026-10-01'
 entry_type: Workshop
 year: '2026'
 bibtex_key: wrightPuttingPracticeBBNJ2026
@@ -42,13 +42,14 @@ publisher: High Seas Alliance
 role: speaker
 preview: glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism
 gallery:
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_01
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_02
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_03
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_04
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_05
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_06
-- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_07
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_01.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_02.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_03.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_04.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_05.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_06.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_07.jpg
+- glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_photo_08.png
 agenda: glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism_agenda.pdf
 zip_archive: glen_wright_2026_putting_practice_bbnj_clearing_house_mechanism.zip
 zip_file_count: '8'

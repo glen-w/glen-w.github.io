@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Energy Market Commission: Economic Regulation
   of Network Service Providers (Consultation on Request for a Rule Change)'
-date: '2011-01-01'
+date: '2011-12-01'
 entry_type: Submission
 year: '2011'
 bibtex_key: wrightSubmissionAustralianEnergy2011

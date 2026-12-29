@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Marine Regions Forum
-date: '2019-01-01'
+date: '2019-10-01'
 entry_type: Conference
 year: '2019'
 bibtex_key: MarineRegionsForum30
@@ -14,8 +14,8 @@ publisher: ABC-CLIO, LLC
 role: organiser
 preview: 2019_marine_regions_forum
 gallery:
-- marine_regions_forum_photo_01
-- marine_regions_forum_photo_02
+- marine_regions_forum_photo_01.jpg
+- marine_regions_forum_photo_02.jpg
 pdf: 2019_marine_regions_forum_a.pdf
 resources:
 - kind: pdf

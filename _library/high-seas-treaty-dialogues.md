@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: High Seas Treaty Dialogues
-date: '2022-01-01'
+date: '2022-05-01'
 entry_type: Workshop
 year: '2022'
 bibtex_key: HighSeasTreaty2022

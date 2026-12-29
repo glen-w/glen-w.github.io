@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'La Haute Mer: Historique et perspectives'
-date: '2015-01-01'
+date: '2015-10-01'
 entry_type: Conference
 year: '2015'
 bibtex_key: wrightHauteMerHistorique2015

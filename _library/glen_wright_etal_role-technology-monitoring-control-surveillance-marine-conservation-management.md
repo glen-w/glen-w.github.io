@@ -2,7 +2,7 @@
 layout: library-item
 title: Role of technology and Monitoring, Control and Surveillance in Marine Conservation
   and Management
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Side event
 year: '2018'
 bibtex_key: wrightRoleTechnologyMonitoring2018

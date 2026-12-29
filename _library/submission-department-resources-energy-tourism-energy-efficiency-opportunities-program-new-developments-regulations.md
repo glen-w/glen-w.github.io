@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Department of Resources, Energy & Tourism: Energy Efficiency
   Opportunities Program New Developments Regulations'
-date: '2013-01-01'
+date: '2013-04-01'
 entry_type: Submission
 year: '2013'
 bibtex_key: byrneSubmissionDepartmentResources2013

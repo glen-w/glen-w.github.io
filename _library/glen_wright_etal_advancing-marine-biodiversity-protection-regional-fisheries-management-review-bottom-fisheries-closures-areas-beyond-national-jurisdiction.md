@@ -26,28 +26,28 @@ abstract: Fishing is a significant threat to marine biodiversity in areas beyond
   though RFMO/As will need to fully utilise their powers and follow best practice
   before authorising bottom fishing to proceed in ABNJ.
 tags:
-- author:glen wright
-- baseline paper
-- baseline-cites
-- bbnj
-- bottom-closures-update-2026
-- cited-by:glen-strong-high-seas
-- eia / sea
-- fisheries
-- from-iddri-2020
 - governance
-- hsbfc
-- ifb
-- mesopelagic
-- not undermine
-- oa:unknown
+- fisheries
+- bbnj
+- vme
 - rfmo
+- not undermine
+- cited-by:glen-strong-high-seas
+- ifb
+- oa:unknown
 - source:glen-7pubs-refs
+- author:glen wright
+- eia / sea
+- bottom-closures-update-2026
+- theme:vme
+- baseline paper
+- hsbfc
 - theme:baseline paper
 - theme:hsbfc
 - theme:rfmo
-- theme:vme
-- vme
+- mesopelagic
+- baseline-cites
+- from-iddri-2020
 categories:
 - other
 - governance

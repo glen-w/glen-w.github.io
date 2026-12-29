@@ -116,13 +116,7 @@
   },
   "Iddri2017": {
     "abstract": "This report highlights the relevance of regional ocean governance (ROG) for the implementation of the 2030 Agenda, the achievement of SDG14, and the transition to ecosystem-based management more generally. The report assesses the roles and mandates of different regional approaches and frameworks, and showcases some pragmatic and practical examples of ROG efforts that may provide useful lessons for the implementation of SDG14. The report also highlights some of the key contributions that regional approaches can make to some of the overarching challenges of the 2030 Agenda, including capacity development, institutional transformation, and sustainable financing.",
-    "photos": [
-      {
-        "src": "/assets/img/publications/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_photo_01.jpg",
-        "alt": "Photo"
-      }
-    ],
-    "authors": "<em>Glen Wright</em>, Stefanie Schmidt, Julien Rochette, Janna Jana Shackeroff, Sebastian Unger, Yvonne Waweru, Alexander Muller, and Alexander Muller"
+    "authors": "<em>Glen Wright</em>, Stefanie Schmidt, Julien Rochette, Janna Shackeroff, Sebastian Unger, Yvonne Waweru, and Alexander Muller"
   },
   "Wright2018b": {
     "abstract": "At the close of 2017, 14 million UK viewers tuned into the acclaimed second series of David Attenborough’s Blue Planet, making it the year’s most-watched television show. It brought the wonders of the ocean into people’s living rooms and captured the public imagination as never before. Now is the time to capitalize on this enthusiasm, and to advocate for strong, legally binding protections for the high seas - the almost two-thirds of our planet’s ocean that are beyond the control of any one State.",
@@ -174,12 +168,6 @@
   },
   "wrightFishingTwilightZone2020": {
     "abstract": "The mesopelagic, or \"twilight zone\" - the waters of the open ocean at a depth of approximately 150-1, 000 metres - hosts significant fish stocks. These fish are unpalatable but proposals are emerging to process them into fishmeal and nutritional supplements. As this vast midwater realm plays a role in the carbon cycle and food webs, the development of new fisheries could have global ramifications. Yet our scientific understanding is limited and the existing governance framework may not be ready to effectively manage mesopelagic fisheries.\n\nThis webinar introduces the science and ecology of the mesopelagic zone and explores the potential governance challenges for the sustainable development of new fisheries.",
-    "speakers": [
-      "Heidi Sosik, Woods Hole Oceanographic Institute",
-      "Callum Roberts, University of Exeter",
-      "Rachel Tiller, SINTEF Ocean, Norway (SUMMER Project - Sustainable Management of Mesopelagic Resources)",
-      "Kristina Gjerde, IUCN"
-    ],
     "authors": "<em>Glen Wright</em>, Kristina Gjerde, Aria Finkelstein, and Duncan Currie"
   },
   "wrightglenOceansTwilightZone2020": {
@@ -1501,5 +1489,8 @@
         "alt": "Photo"
       }
     ]
+  },
+  "REN21PolicyDatabase": {
+    "abstract": "The REN21 Policy Database is a comprehensive resource providing information on renewable energy policies and regulatory frameworks worldwide. It enables users to explore and compare national and subnational policies, strategies, and measures designed to support renewable energy deployment and accelerate the global energy transition. By bringing together policy information from different countries and regions, the database supports policymakers, researchers, industry stakeholders, and other users in understanding policy developments, identifying trends, and informing evidence-based decision-making for a sustainable energy future."
   }
 }

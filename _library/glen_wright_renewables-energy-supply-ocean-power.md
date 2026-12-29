@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Renewables in Energy Supply: Ocean Power'
-date: '2025-01-01'
+date: '2025-09-01'
 entry_type: Report
 year: '2025'
 bibtex_key: wrightRenewablesEnergySupply2025

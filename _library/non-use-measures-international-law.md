@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Non-use Measures in International Law
-date: '2023-01-01'
+date: '2023-05-01'
 entry_type: Workshop
 year: '2023'
 bibtex_key: NonuseMeasuresInternational2023

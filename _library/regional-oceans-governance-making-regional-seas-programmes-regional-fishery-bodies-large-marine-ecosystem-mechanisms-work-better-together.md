@@ -18,6 +18,7 @@ institution: United Nations Environment Programme
 role: editor
 preview: 2016_regional_oceans_governance_making_regional_seas_programmes_regional_fishery_bodies_large_marine_ecosystem_mechanisms_work_better_together
 pdf: 2016_regional_oceans_governance_making_regional_seas_programmes_regional_fishery_bodies_large_marine_ecosystem_mechanisms_work_better_together.pdf
+url: https://wedocs.unep.org/handle/20.500.11822/7701
 resources:
 - kind: pdf
   title: 'Regional oceans governance: Making regional seas programmes, regional fishery
@@ -28,5 +29,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit United Nations Environment Programme publication page
+  label: Visit United Nations Environment Programme publication page
+  url: https://wedocs.unep.org/handle/20.500.11822/7701
+  format: Web
+  local: false
+  external: true
 ---
 

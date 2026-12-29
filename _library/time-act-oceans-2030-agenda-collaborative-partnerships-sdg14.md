@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Time to act for oceans in the 2030 Agenda: collaborative partnerships for
   SDG14'
-date: '2016-01-01'
+date: '2016-09-01'
 entry_type: Side event
 year: '2016'
 bibtex_key: TimeActOceans2016

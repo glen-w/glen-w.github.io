@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Partnering for a Sustainable Ocean: The Role of Regional Ocean Governance
   in Implementing SDG14'
-date: '2017-01-01'
+date: '2017-04-01'
 entry_type: Conference
 year: '2017'
 bibtex_key: wrightPartneringSustainableOcean2017
@@ -18,7 +18,7 @@ publisher: International Oceans Institute
 role: speaker
 preview: glen_wright_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14
 gallery:
-- glen_wright_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_photo_01
+- glen_wright_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_photo_01.jpg
 agenda: glen_wright_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_agenda.pdf
 slides: glen_wright_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_slides.pdf
 resources:

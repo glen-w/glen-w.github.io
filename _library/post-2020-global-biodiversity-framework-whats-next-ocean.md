@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Post-2020 Global Biodiversity Framework: what’s next for the Ocean?'
-date: '2023-01-01'
+date: '2023-04-01'
 entry_type: Webinar
 year: '2023'
 bibtex_key: Post2020GlobalBiodiversity2023
@@ -25,6 +25,7 @@ speakers:
 preview: 2023_post_2020_global_biodiversity_framework_whats_next_ocean
 agenda: 2023_post_2020_global_biodiversity_framework_whats_next_ocean_agenda.pdf
 video: https://www.youtube.com/watch?v=Sfz-xy6UgAQ
+url: https://www.iddri.org/en/publications-and-events/conference/replay-post-2020-global-biodiversity-framework-whats-next-ocean
 resources:
 - kind: agenda
   title: Conference agenda
@@ -38,6 +39,13 @@ resources:
   label: Watch recording
   url: https://www.youtube.com/watch?v=Sfz-xy6UgAQ
   format: Video
+  local: false
+  external: true
+- kind: landing
+  title: Visit event website
+  label: Visit event website
+  url: https://www.iddri.org/en/publications-and-events/conference/replay-post-2020-global-biodiversity-framework-whats-next-ocean
+  format: Web
   local: false
   external: true
 ---

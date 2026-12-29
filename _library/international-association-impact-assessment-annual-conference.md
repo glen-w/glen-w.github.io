@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: International Association for Impact Assessment Annual Conference
-date: '2012-01-01'
+date: '2012-05-01'
 entry_type: Conference
 year: '2012'
 bibtex_key: InternationalAssociationImpact2012

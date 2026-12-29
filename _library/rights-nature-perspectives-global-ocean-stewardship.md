@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Rights of Nature: Perspectives for Global Ocean Stewardship'
-date: '2020-01-01'
+date: '2020-12-01'
 entry_type: Journal article
 year: '2020'
 bibtex_key: harden-daviesRightsNaturePerspectives2020
@@ -25,11 +25,11 @@ abstract: 'The development of a new international legally binding instrument for
   norms, inspire new measures to enhance the effectiveness and equitability of the
   BBNJ agreement and enable global ocean stewardship in ABNJ.'
 tags:
-- author:glen wright
 - bbnj
-- ifb
 - not undermine
+- ifb
 - oa:unknown
+- author:glen wright
 categories:
 - other
 authors:

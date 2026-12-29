@@ -2,7 +2,7 @@
 layout: library-item
 title: Towards a new international instrument on the conservation and sustainable
   use of marine biodiversity in ABNJ
-date: '2014-01-01'
+date: '2014-12-01'
 entry_type: Training
 year: '2014'
 bibtex_key: wrightNewInternationalInstrument2014a

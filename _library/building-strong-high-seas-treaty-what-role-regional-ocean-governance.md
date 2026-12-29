@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Building a Strong High Seas Treaty - What is the Role for Regional Ocean Governance?
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: BuildingStrongHigh2018

@@ -4,7 +4,7 @@ title: Fifth session of the Intergovernmental conference on an international leg
   binding instrument under the United Nations Convention on the Law of the Sea on
   the conservation and sustainable use of marine biological diversity of areas beyond
   national jurisdiction
-date: '2022-01-01'
+date: '2022-08-01'
 entry_type: Negotiation
 year: '2022'
 bibtex_key: FifthSessionIntergovernmental2022
@@ -19,6 +19,7 @@ location: United Nations, New York City, NY, USA
 role: delegate
 preview: 2022_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond
 pdf: 2022_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_c.pdf
+url: https://www.un.org/bbnj/fifth_substantive_session
 resources:
 - kind: pdf
   title: Fifth session of the Intergovernmental conference on an international legally
@@ -31,5 +32,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit publication page
+  label: Visit publication page
+  url: https://www.un.org/bbnj/fifth_substantive_session
+  format: Web
+  local: false
+  external: true
 ---
 

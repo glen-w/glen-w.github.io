@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Writing Workshop: From Policy Brief to Publishable Paper'
-date: '2026-01-01'
+date: '2026-06-01'
 entry_type: Workshop
 year: '2026'
 bibtex_key: zotero-item-51265

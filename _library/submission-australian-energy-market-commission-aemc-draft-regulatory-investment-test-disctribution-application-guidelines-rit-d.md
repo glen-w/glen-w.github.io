@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Energy Market Commission (AEMC): Draft regulatory
   investment test for disctribution and application guidelines (RIT-D)'
-date: '2013-01-01'
+date: '2013-07-01'
 entry_type: Submission
 year: '2013'
 bibtex_key: byrneSubmissionAustralianEnergy2013

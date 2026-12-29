@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Strengthening the role of science in marine governance through environmental
   impact assessment: a case study of the marine renewable energy industry'
-date: '2014-01-01'
+date: '2014-10-01'
 entry_type: Journal article
 year: '2014'
 bibtex_key: Wright2014a

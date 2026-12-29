@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Unwired: Options for Increasing Network Demand Management in the National
   Electricity Market'
-date: '2012-01-01'
+date: '2012-08-01'
 entry_type: Report
 year: '2012'
 bibtex_key: wrightUnwiredOptionsIncreasing2012

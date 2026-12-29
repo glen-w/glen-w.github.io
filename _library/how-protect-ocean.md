@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: How to Protect Our Ocean
-date: '2024-01-01'
+date: '2024-03-01'
 entry_type: Conference
 year: '2024'
 bibtex_key: HowProtectOur2024

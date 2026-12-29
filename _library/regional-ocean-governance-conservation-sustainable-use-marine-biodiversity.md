@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Regional Ocean Governance Conservation and Sustainable Use of Marine Biodiversity
-date: '2015-01-01'
+date: '2015-10-01'
 entry_type: Workshop
 year: '2015'
 bibtex_key: durusselRegionalOceanGovernance2015
@@ -18,7 +18,7 @@ publisher: IDDRI, IASS
 role: speaker
 preview: 2015_regional_ocean_governance_conservation_sustainable_use_marine_biodiversity
 gallery:
-- regional_ocean_governance_conservation_sustainable_use_marine_biodiversity_photo_01
+- regional_ocean_governance_conservation_sustainable_use_marine_biodiversity_photo_01.jpg
 pdf: 2015_regional_ocean_governance_conservation_sustainable_use_marine_biodiversity.pdf
 slides: 2015_regional_ocean_governance_conservation_sustainable_use_marine_biodiversity_a_slides.pdf
 resources:

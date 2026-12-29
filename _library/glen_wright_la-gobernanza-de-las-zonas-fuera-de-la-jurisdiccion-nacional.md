@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: La Gobernanza de las zonas fuera de la jurisdiccion nacional
-date: '2014-01-01'
+date: '2014-06-01'
 entry_type: Workshop
 year: '2014'
 bibtex_key: wrightGobernanzaZonasFuera2014

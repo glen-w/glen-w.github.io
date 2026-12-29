@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Strengthening Monitoring, Control and Surveillance through a High Seas Treaty
-date: '2021-01-01'
+date: '2021-11-01'
 entry_type: Conference
 year: '2021'
 bibtex_key: wrightStrengtheningMonitoringControl2021

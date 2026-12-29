@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Animal Rights and the Rights of Nature, a brief overview
-date: '2012-01-01'
+date: '2012-10-01'
 entry_type: Report
 year: '2012'
 bibtex_key: wrightAnimalRightsRights2012

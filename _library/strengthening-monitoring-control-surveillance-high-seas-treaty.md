@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Strengthening Monitoring Control and Surveillance through a High Seas Treaty
-date: '2020-01-01'
+date: '2020-11-01'
 entry_type: Webinar
 year: '2020'
 bibtex_key: StrengtheningMonitoringControl2020
@@ -34,6 +34,7 @@ preview: 2020_strengthening_monitoring_control_surveillance_high_seas_treaty
 agenda: 2020_strengthening_monitoring_control_surveillance_high_seas_treaty_agenda.pdf
 slides: 2020_strengthening_monitoring_control_surveillance_high_seas_treaty_slides.pdf
 video: https://www.iddri.org/en/publications-and-events/conference/replay-strengthening-monitoring-control-and-surveillance-through
+url: https://www.iddri.org/en/publications-and-events/conference/replay-strengthening-monitoring-control-and-surveillance-through
 resources:
 - kind: agenda
   title: Conference agenda

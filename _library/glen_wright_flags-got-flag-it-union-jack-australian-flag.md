@@ -15,7 +15,7 @@ venue: Crux Australis
 role: author
 preview: glen_wright_2011_flags_got_flag_it_union_jack_australian_flag
 gallery:
-- glen_wright_2011_flags_got_flag_it_union_jack_australian_flag_photo_01
+- glen_wright_2011_flags_got_flag_it_union_jack_australian_flag_photo_01.jpg
 pdf: glen_wright_2011_flags_got_flag_it_union_jack_australian_flag_a.pdf
 pages: 6--11
 volume: '1901'

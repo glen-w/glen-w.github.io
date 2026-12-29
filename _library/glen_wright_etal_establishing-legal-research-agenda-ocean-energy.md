@@ -21,15 +21,15 @@ abstract: 'The literature on ocean energy has, to date, largely focussed on tech
   law; (ii) environmental impacts; (iii) rights and ownership; (iv) consenting processes;
   and (v) management of marine space and resources were identified.'
 tags:
-- marine governance
+- wave energy
 - ocean energy
 - tidal energy
-- wave energy
+- marine governance
 categories:
 - other
-- marine-policy
-- ocean-governance
 - energy-policy
+- ocean-governance
+- marine-policy
 authors:
 - Glen Wright
 - Anne Marie
@@ -45,20 +45,19 @@ authors:
 venue: Marine Policy
 role: lead author
 preview: glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy
-pdf: glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy.pdf
+agenda: glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy_a_agenda.pdf
 url: https://doi.org/10.1016/j.marpol.2015.09.030
 doi: https://doi.org/10.1016/j.marpol.2015.09.030
 pages: 126--134
 volume: '63'
 resources:
-- kind: pdf
-  title: Establishing a legal research agenda for ocean energy
-  label: View primary document
-  url: /assets/pdf/glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy.pdf
+- kind: agenda
+  title: Conference agenda
+  label: View conference programme
+  url: /assets/pdf/glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy_a_agenda.pdf
   format: PDF
   local: true
   external: false
-  primary: true
 - kind: landing
   title: DOI
   label: View DOI

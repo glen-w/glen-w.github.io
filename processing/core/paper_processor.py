@@ -124,6 +124,9 @@ class PaperProcessor:
             content = self._read_bibtex_file(working_file)
             if not content:
                 return
+            # Capture bare Zotero months (`month = oct`) before clean_malformed_entries
+            # flattens entries onto fewer lines and the line-anchored parser drops them.
+            chrono_by_key = self._export_chronology_by_key(content)
             content = self.bibtex_processor.clean_malformed_entries(content)
             content = self.bibtex_processor.process_notes_from_zotero(content)
             with open(working_file, 'w', encoding='utf-8') as f:
@@ -143,6 +146,7 @@ class PaperProcessor:
                 rename_only=rename_only,
                 update_pdf_metadata=update_pdf_metadata,
                 content=content,
+                chrono_by_key=chrono_by_key,
             )
 
         print(f"\n✅ Processing completed successfully!")
@@ -335,12 +339,15 @@ class PaperProcessor:
                         test_mode: bool, test_count: int, verbose: bool,
                         force_refetch_metadata: bool, rename_urls: bool,
                         rename_only: bool, update_pdf_metadata: bool = False,
-                        content: Optional[str] = None, entries: Optional[List[Dict]] = None) -> Optional[Dict]:
+                        content: Optional[str] = None, entries: Optional[List[Dict]] = None,
+                        chrono_by_key: Optional[Dict[str, Dict[str, str]]] = None) -> Optional[Dict]:
         """Process all BibTeX entries. Pass either content (parse and optionally slice) or pre-built entries (e.g. merged)."""
         if entries is None:
             if content is None:
                 return None
             entries = self.bibtex_processor.parse_bibtex_entries(content)
+            if chrono_by_key:
+                self._apply_export_chronology(entries, chrono_by_key)
             if test_mode:
                 entries = entries[:test_count]
                 print(f"  🧪 Test mode: Processing only {len(entries)} entries")
@@ -475,6 +482,7 @@ class PaperProcessor:
                 fields = entry['fields']
                 entry_content = entry['content']
                 updated_entry = self._update_entry_content(entry_content, fields)
+                updated_entry = self._sync_chronology_fields(updated_entry, fields)
                 updated_entry = self.bibtex_processor.inject_doi_hygiene_into_content(
                     updated_entry, citation_key, fields
                 )

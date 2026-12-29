@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Sumbission to the Australian Energy Market Commission (AEMC): Strategic priorities'
-date: '2013-01-01'
+date: '2013-05-01'
 entry_type: Submission
 year: '2013'
 bibtex_key: byrneSumbissionAustralianEnergy2013

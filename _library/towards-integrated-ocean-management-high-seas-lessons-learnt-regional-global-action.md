@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Towards Integrated Ocean Management of the High Seas: Lessons Learnt for Regional
   and Global Action'
-date: '2022-01-01'
+date: '2022-03-01'
 entry_type: Workshop
 year: '2022'
 bibtex_key: IntegratedOceanManagement2022

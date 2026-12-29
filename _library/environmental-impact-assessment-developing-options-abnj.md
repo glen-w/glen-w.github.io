@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Environmental Impact Assessment: Developing options for ABNJ'
-date: '2016-01-01'
+date: '2016-02-01'
 entry_type: Workshop
 year: '2016'
 bibtex_key: wrightEnvironmentalImpactAssessment2016

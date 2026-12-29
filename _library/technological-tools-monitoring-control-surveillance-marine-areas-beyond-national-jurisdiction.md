@@ -2,7 +2,7 @@
 layout: library-item
 title: Technological tools for Monitoring, Control and Surveillance in Marine Areas
   Beyond National Jurisdiction
-date: '2018-01-01'
+date: '2018-07-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: TechnologicalToolsMonitoring2018

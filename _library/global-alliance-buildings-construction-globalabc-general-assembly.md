@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Global Alliance for Buildings and Construction (GlobalABC) General Assembly
-date: '2025-01-01'
+date: '2025-04-01'
 entry_type: Conference
 year: '2025'
 bibtex_key: GlobalAllianceBuildings2025
@@ -44,10 +44,11 @@ location: Dresden, Germany
 role: attendee
 preview: 2025_global_alliance_buildings_construction_globalabc_general_assembly
 gallery:
-- global_alliance_buildings_construction_globalabc_general_assembly_figure_01
-- global_alliance_buildings_construction_globalabc_general_assembly_photo_02
-- global_alliance_buildings_construction_globalabc_general_assembly_photo_03
+- global_alliance_buildings_construction_globalabc_general_assembly_figure_01.jpg
+- global_alliance_buildings_construction_globalabc_general_assembly_photo_02.jpg
+- global_alliance_buildings_construction_globalabc_general_assembly_photo_03.jpg
 pdf: 2025_global_alliance_buildings_construction_globalabc_general_assembly.pdf
+url: https://globalabc.org/events/globalabc-annual-assembly-2025
 resources:
 - kind: pdf
   title: Global Alliance for Buildings and Construction (GlobalABC) General Assembly
@@ -57,5 +58,12 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit event website
+  label: Visit event website
+  url: https://globalabc.org/events/globalabc-annual-assembly-2025
+  format: Web
+  local: false
+  external: true
 ---
 

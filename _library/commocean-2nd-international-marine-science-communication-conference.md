@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'CommOcean: 2nd International Marine Science Communication Conference'
-date: '2016-01-01'
+date: '2016-12-01'
 entry_type: Conference
 year: '2016'
 bibtex_key: CommOcean2ndInternational2016
@@ -13,10 +13,10 @@ location: Bruges, Belgium
 role: attendee
 preview: 2016_commocean_2nd_international_marine_science_communication_conference
 gallery:
-- commocean_2nd_international_marine_science_communication_conference_figure_01
-- commocean_2nd_international_marine_science_communication_conference_figure_02
-- commocean_2nd_international_marine_science_communication_conference_photo_02
-- commocean_2nd_international_marine_science_communication_conference_photo_03
+- commocean_2nd_international_marine_science_communication_conference_figure_01.jpg
+- commocean_2nd_international_marine_science_communication_conference_figure_02.png
+- commocean_2nd_international_marine_science_communication_conference_photo_02.jpg
+- commocean_2nd_international_marine_science_communication_conference_photo_03.jpg
 agenda: 2016_commocean_2nd_international_marine_science_communication_conference_agenda.pdf
 zip_archive: 2016_commocean_2nd_international_marine_science_communication_conference.zip
 zip_file_count: '4'

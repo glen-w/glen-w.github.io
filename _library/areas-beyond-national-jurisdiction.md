@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Areas Beyond National Jurisdiction
-date: '2022-01-01'
+date: '2022-05-01'
 entry_type: Other
 year: '2022'
 bibtex_key: AreasNationalJurisdiction2022

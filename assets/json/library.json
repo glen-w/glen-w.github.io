@@ -38,6 +38,23 @@
       "info": "/library/glen-wright-putting-practice-demonstration-bbnj-clearing-house-mechanism/"
     },
     {
+      "id": "REN21PolicyDatabase",
+      "title": "Renewable Energy Policy Database",
+      "year": 2026,
+      "type": "Dataset",
+      "month": 10,
+      "roles": [
+        "co-author"
+      ],
+      "thumb": "/assets/img/publication_preview/2026_renewable_energy_policy_database-480.webp",
+      "url": "https://zenodo.org/records/23693922",
+      "doi": "https://doi.org/10.5281/zenodo.23693922",
+      "flags": [
+        "abs"
+      ],
+      "info": "/library/renewable-energy-policy-database/"
+    },
+    {
       "id": "RBEHub_REN21_Denmark",
       "title": "Denmark: How long-term policy, system integration and public participation are driving Denmark’s renewables-based economy",
       "year": 2026,
@@ -49,6 +66,7 @@
       "venue": "REN21",
       "thumb": "/assets/img/publication_preview/glen_wright_2026_denmark_how_long_term_policy_system_integration_public_participation_driving_denmarks_renewables_based_economy-480.webp",
       "pdf": "/assets/pdf/glen_wright_2026_denmark_how_long_term_policy_system_integration_public_participation_driving_denmarks_renewables_based_economy.pdf",
+      "url": "https://rbe.ren21.net/case-study/denmark",
       "flags": [
         "abs"
       ],
@@ -64,10 +82,8 @@
         "attendee"
       ],
       "thumb": "/assets/img/publication_preview/2026_european_society_ecological_economics_16th_annual_conference-480.webp",
+      "url": "https://esee2026ghent.be/",
       "agenda": "/assets/pdf/2026_european_society_ecological_economics_16th_annual_conference_agenda.pdf",
-      "links": [
-        "https://esee2026ghent.be/"
-      ],
       "flags": [
         "abs"
       ],
@@ -84,6 +100,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2026_renewables_based_economy_tracker_2026_how_renewables_transforming_economies_societies-480.webp",
       "pdf": "/assets/pdf/2026_renewables_based_economy_tracker_2026_how_renewables_transforming_economies_societies.pdf",
+      "url": "https://rbe.ren21.net/tracker",
       "selected": true,
       "info": "/library/renewables-based-economy-tracker-2026-how-renewables-transforming-economies-societies/"
     },
@@ -98,9 +115,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2026_neptune_forum-480.webp",
       "pdf": "/assets/pdf/2026_neptune_forum.pdf",
-      "links": [
-        "https://mission-neptune.com/en/the-forum"
-      ],
+      "url": "https://mission-neptune.com/en/the-forum",
       "flags": [
         "abs"
       ],
@@ -116,9 +131,7 @@
         "attendee"
       ],
       "thumb": "/assets/img/publication_preview/2026_reimagining_paris_sufficiency_practice-480.webp",
-      "links": [
-        "https://www.care-climate.com/events/care-wsl-conference-reimagining-paris-sufficiency-in-practice/"
-      ],
+      "url": "https://www.care-climate.com/events/care-wsl-conference-reimagining-paris-sufficiency-in-practice/",
       "info": "/library/reimagining-paris-sufficiency-practice/"
     },
     {
@@ -131,9 +144,7 @@
         "facilitator"
       ],
       "thumb": "/assets/img/publication_preview/2026_sufficiency_backbone_eu_strategic_autonomy-480.webp",
-      "links": [
-        "https://www.care-climate.com/events/sufficiency-the-backbone-of-the-eu-strategic-autonomy/"
-      ],
+      "url": "https://www.care-climate.com/events/sufficiency-the-backbone-of-the-eu-strategic-autonomy/",
       "flags": [
         "abs",
         "speakers"
@@ -168,6 +179,7 @@
         "spanish"
       ],
       "thumb": "/assets/img/publication_preview/2026_foro_social_mas_alla_del_crecimiento-480.webp",
+      "url": "https://beyondgrowth.es/foro-social-2026/",
       "links": [
         "https://beyondgrowth.es/el-foro-social-propone-una-hoja-de-ruta-comun-para-la-transicion-ecosocial/"
       ],
@@ -189,6 +201,7 @@
         "french"
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2026_paris_basketball_vision_2030_stakeholder_workshop-480.webp",
+      "url": "https://miro.com/app/board/uXjVGL3gmjo=/?share_link_id=553127409753",
       "flags": [
         "abs",
         "photos"
@@ -228,6 +241,7 @@
         "quoted"
       ],
       "thumb": "/assets/img/publication_preview/2026_dark_frontier_unlocking_secrets_deep_sea-480.webp",
+      "url": "https://www.marlowscience.com/about-1",
       "flags": [
         "abs",
         "quotes"
@@ -249,6 +263,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2025_new_york_une_ceremonie_acte_lentree_en_vigueur_debut_2026_du_traite_sur_la_biodiversite_en_haute_mer-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/737833-a-new-york-une-ceremonie-acte-l-entree-en-vigueur-debut-2026-du-traite-sur-la-biodiversite-en-haute-mer",
       "flags": [
         "abs",
         "quotes"
@@ -313,6 +328,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2025_global_alliance_buildings_construction_globalabc_general_assembly-480.webp",
       "pdf": "/assets/pdf/2025_global_alliance_buildings_construction_globalabc_general_assembly.pdf",
+      "url": "https://globalabc.org/events/globalabc-annual-assembly-2025",
       "links": [
         "https://globalabc.org/news/radical-collaboration-resilient-built-environment-highlights-2025-globalabc-assembly-dresden"
       ],
@@ -334,6 +350,7 @@
       "venue": "REN21",
       "thumb": "/assets/img/publication_preview/2025_renewables_2025_global_status_report_global_overview-480.webp",
       "pdf": "/assets/pdf/2025_renewables_2025_global_status_report_global_overview.pdf",
+      "url": "https://www.ren21.net/gsr-2025/",
       "selected": true,
       "flags": [
         "abs"
@@ -355,6 +372,7 @@
       ],
       "venue": "News Tank Energies",
       "thumb": "/assets/img/publication_preview/2024_energies_renouvelables_une_capacite_trop_faible_pour_suivre_laugmentation_de_la_consommation-480.webp",
+      "url": "https://energies.newstank.fr/article/view/321329/enr-capacite-trop-faible-suivre-augmentation-consommation-glen-wright-ren21.html",
       "info": "/library/energies-renouvelables-une-capacite-trop-faible-pour-suivre-laugmentation-de-la-consommation/"
     },
     {
@@ -368,6 +386,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2024_fourteenth_session_irena_assembly_part_ii-480.webp",
       "pdf": "/assets/pdf/2024_fourteenth_session_irena_assembly_part_ii_a.pdf",
+      "url": "https://www.irena.org/Events/2024/Apr/Fourteenth-Session-of-the-IRENA-Assembly",
       "flags": [
         "abs",
         "photos"
@@ -422,6 +441,7 @@
       "authorsHtml": "Government of France, United Nations Environment Programme (UNEP), Global Alliance for Buildings et al.",
       "thumb": "/assets/img/publication_preview/2024_buildings_climate_global_forum-480.webp",
       "pdf": "/assets/pdf/2024_buildings_climate_global_forum_a.pdf",
+      "url": "https://www.ecologie.gouv.fr/rendez-vous/forum-mondial-batiments-climat/english-version",
       "video": "https://www.youtube.com/playlist?list=PL-_BDHp9SAKLrn_IwwsosgMnRMOPDEdRu",
       "agenda": "/assets/pdf/2024_buildings_climate_global_forum_b_agenda.pdf",
       "links": [
@@ -463,6 +483,7 @@
       "venue": "REN21",
       "thumb": "/assets/img/publication_preview/2024_renewables_2024_global_status_report_economic_social_value_creation-480.webp",
       "pdf": "/assets/pdf/2024_renewables_2024_global_status_report_economic_social_value_creation.pdf",
+      "url": "https://www.ren21.net/gsr-2024/modules/value_creation/",
       "info": "/library/renewables-2024-global-status-report-economic-social-value-creation/"
     },
     {
@@ -477,6 +498,7 @@
       "venue": "REN21",
       "thumb": "/assets/img/publication_preview/2024_renewables_2024_global_status_report_energy_demand-480.webp",
       "pdf": "/assets/pdf/2024_renewables_2024_global_status_report_energy_demand.pdf",
+      "url": "https://www.ren21.net/gsr-2024/modules/energy_demand",
       "flags": [
         "abs"
       ],
@@ -494,6 +516,7 @@
       "venue": "REN21",
       "thumb": "/assets/img/publication_preview/2024_renewables_2024_global_status_report_energy_supply-480.webp",
       "pdf": "/assets/pdf/2024_renewables_2024_global_status_report_energy_supply.pdf",
+      "url": "https://www.ren21.net/gsr-2024/modules/energy_supply/01_global_trends/",
       "flags": [
         "abs"
       ],
@@ -511,6 +534,7 @@
       "venue": "REN21",
       "thumb": "/assets/img/publication_preview/2024_renewables_2024_global_status_report_energy_systems_infrastructure-480.webp",
       "pdf": "/assets/pdf/2024_renewables_2024_global_status_report_energy_systems_infrastructure.pdf",
+      "url": "https://www.ren21.net/gsr-2024/modules/energy_systems_infrastructure/",
       "flags": [
         "abs"
       ],
@@ -540,6 +564,7 @@
         "speaker"
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2023_gwec_gwo_wind_workforce_outlook_webinar-480.webp",
+      "url": "https://www.globalwindsafety.org/event/webinar-gwwo-report-23-27",
       "info": "/library/glen-wright-gwec-gwo-wind-workforce-outlook-webinar/"
     },
     {
@@ -565,6 +590,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2023_workshop_supplementary_indicators_towards_climate_targets-480.webp",
       "pdf": "/assets/pdf/2023_workshop_supplementary_indicators_towards_climate_targets.pdf",
+      "url": "https://www.diw.de/en/diw_01.c.897050.en/events/supplementary_indicators_towards_climate_targets.html",
       "agenda": "/assets/pdf/2023_workshop_supplementary_indicators_towards_climate_targets_a_agenda.pdf",
       "flags": [
         "abs",
@@ -583,6 +609,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2023_resumed_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas-480.webp",
       "pdf": "/assets/pdf/2023_resumed_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_d.pdf",
+      "url": "https://www.un.org/bbnj/fifth_substantive_session",
       "info": "/library/resumed-fifth-session-intergovernmental-conference-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable-use-marine-biological-diversity-areas-beyond/"
     },
     {
@@ -598,6 +625,7 @@
       "venue": "France 24",
       "thumb": "/assets/img/publication_preview/2023_pending_how_high_seas_sanctions_work-480.webp",
       "pdf": "/assets/pdf/2023_pending_how_high_seas_sanctions_work.pdf",
+      "url": "https://www.france24.com/en/live-news/20230619-much-still-pending-on-how-high-seas-sanctions-will-work",
       "flags": [
         "abs",
         "quotes"
@@ -631,6 +659,7 @@
       "venue": "MARIPOLDATA",
       "thumb": "/assets/img/publication_preview/2023_tweeting_biodiversity_beyond_national_jurisdiction_bbnj_story_hashtag_maripoldata-480.webp",
       "pdf": "/assets/pdf/2023_tweeting_biodiversity_beyond_national_jurisdiction_bbnj_story_hashtag_maripoldata.pdf",
+      "url": "https://www.maripoldata.eu/bbnj-on-twitter/",
       "flags": [
         "photos",
         "video"
@@ -648,6 +677,7 @@
         "facilitator"
       ],
       "thumb": "/assets/img/publication_preview/2023_post_2020_global_biodiversity_framework_whats_next_ocean-480.webp",
+      "url": "https://www.iddri.org/en/publications-and-events/conference/replay-post-2020-global-biodiversity-framework-whats-next-ocean",
       "video": "https://www.youtube.com/watch?v=Sfz-xy6UgAQ",
       "agenda": "/assets/pdf/2023_post_2020_global_biodiversity_framework_whats_next_ocean_agenda.pdf",
       "flags": [
@@ -665,7 +695,8 @@
         "delegate"
       ],
       "thumb": "/assets/img/publication_preview/2023_1st_part_28th_annual_session_international_seabed_authority_isa-480.webp",
-      "pdf": "/assets/pdf/2023_1st_part_28th_annual_session_international_seabed_authority_isa.pdf",
+      "pdf": "/assets/pdf/2023_1st_part_28th_annual_session_international_seabed_authority_isa_a.pdf",
+      "url": "https://isa.org.jm/sessions/28th-session-2023/",
       "flags": [
         "photos"
       ],
@@ -687,6 +718,7 @@
       "venue": "efeverde",
       "thumb": "/assets/img/publication_preview/2023_el_tratado_de_alta_mar_no_bastara_para_evitar_la_mineria_submarina-480.webp",
       "pdf": "/assets/pdf/2023_el_tratado_de_alta_mar_no_bastara_para_evitar_la_mineria_submarina.pdf",
+      "url": "https://efeverde.com/tratado-alta-mar-mineria-submarina/",
       "flags": [
         "abs",
         "quotes"
@@ -741,6 +773,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2023_negocie_depuis_2018_new_york_laccord_historique_sur_la_biodiversite_en_haute_mer_est_enfin_acte-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/688493-negocie-depuis-2018-a-new-york-l-accord-historique-sur-la-biodiversite-en-haute-mer-est-enfin-acte",
       "flags": [
         "abs",
         "quotes"
@@ -758,6 +791,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2023_resumed_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas-480.webp",
       "pdf": "/assets/pdf/2023_resumed_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_c.pdf",
+      "url": "https://www.un.org/bbnj/fifth_substantive_session",
       "flags": [
         "photos",
         "video"
@@ -776,6 +810,7 @@
       "venue": "The New Yorker",
       "thumb": "/assets/img/publication_preview/2023_inside_story_u_n_high_seas_treaty-480.webp",
       "pdf": "/assets/pdf/2023_inside_story_u_n_high_seas_treaty.pdf",
+      "url": "https://www.newyorker.com/news/daily-comment/the-inside-story-of-the-un-high-seas-treaty",
       "flags": [
         "quotes"
       ],
@@ -797,6 +832,7 @@
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2023_biodiversite_en_haute_mer_suspendues_depuis_lete_2022_les_negociations_rouvrent_pour_un_potentiel_dernier_round-480.webp",
       "pdf": "/assets/pdf/2023_biodiversite_en_haute_mer_suspendues_depuis_lete_2022_les_negociations_rouvrent_pour_un_potentiel_dernier_round.pdf",
+      "url": "https://www.aefinfo.fr/depeche/687707-biodiversite-en-haute-mer-suspendues-depuis-l-ete-2022-les-negociations-rouvrent-pour-un-potentiel-dernier-round",
       "flags": [
         "abs",
         "quotes"
@@ -818,6 +854,7 @@
       ],
       "venue": "La Croix",
       "thumb": "/assets/img/publication_preview/2023_traite_sur_la_haute_mer_qui_appartiennent_les_ressources_de_locean-480.webp",
+      "url": "https://www.la-croix.com/Economie/Traite-haute-mer-appartiennent-ressources-locean-2023-02-20-1201255960",
       "flags": [
         "abs"
       ],
@@ -837,6 +874,7 @@
       "venue": "Ocean Yearbook",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2023_commentary_a_high_seas_treaty_horizon_progress_prospects_intergovernmental_conference-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2023_commentary_a_high_seas_treaty_horizon_progress_prospects_intergovernmental_conference.pdf",
+      "url": "https://brill.com/view/journals/ocyo/37/1/article-p30_3.xml",
       "doi": "https://doi.org/10.1163/22116001-03701004",
       "flags": [
         "abs"
@@ -873,6 +911,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2023_renewable_energy_sustainability_report-480.webp",
       "pdf": "/assets/pdf/2023_renewable_energy_sustainability_report.pdf",
+      "url": "https://www.ren21.net/renewable-energy-and-sustainability-report-2024/",
       "selected": true,
       "info": "/library/renewable-energy-sustainability-report/"
     },
@@ -887,6 +926,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2023_the_ship_reached_shore_why_historic_agreement_protect_high_seas_matters_what_happens_next-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2023_the_ship_reached_shore_why_historic_agreement_protect_high_seas_matters_what_happens_next.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/ship-has-reached-shore-why-historic-agreement-protect-high-seas",
       "flags": [
         "abs"
       ],
@@ -907,6 +947,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2022_biodiversite_en_haute_mer_cinquieme_et_potentiel_dernier_round_pour-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/677421-biodiversite-en-haute-mer-cinquieme-et-potentiel-dernier-round-pour-les-negociations-sur-le-futur-traite-international",
       "flags": [
         "abs",
         "quotes"
@@ -928,6 +969,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2022_biodiversite_en_haute_mer_craintes_sur_lambition_des_aires_marines-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/677666-biodiversite-en-haute-mer-craintes-sur-l-ambition-des-aires-marines-protegees-a-mi-chemin-des-negociations",
       "flags": [
         "abs",
         "quotes"
@@ -945,6 +987,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2022_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond-480.webp",
       "pdf": "/assets/pdf/2022_fifth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_c.pdf",
+      "url": "https://www.un.org/bbnj/fifth_substantive_session",
       "info": "/library/fifth-session-intergovernmental-conference-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable-use-marine-biological-diversity-areas-beyond-national/"
     },
     {
@@ -970,6 +1013,7 @@
         "attendee"
       ],
       "thumb": "/assets/img/publication_preview/2022_oceans_as_archives-480.webp",
+      "url": "https://www.nica-institute.com/event-conference-oceans-as-archives/",
       "flags": [
         "abs"
       ],
@@ -1024,6 +1068,7 @@
       "venue": "Worldwide Teach-in on Climate & Justice",
       "thumb": "/assets/img/publication_preview/2022_commitment_action_exploring_ocean_linked_political_finance_solutions_climate_change-480.webp",
       "pdf": "/assets/pdf/2022_commitment_action_exploring_ocean_linked_political_finance_solutions_climate_change.pdf",
+      "url": "https://www.sciencespo.fr/psia/events/worldwide-teach-climate-and-justice/",
       "info": "/library/commitment-action-exploring-ocean-linked-political-finance-solutions-climate-change/"
     },
     {
@@ -1041,6 +1086,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2022_biodiversite_en_haute_mer_le_traite_reste_hors_de_portee_malgre_une-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/669772-biodiversite-en-haute-mer-le-traite-reste-hors-de-portee-malgre-une-dynamique-de-negociations-relancee",
       "flags": [
         "abs"
       ],
@@ -1057,6 +1103,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2022_chair_students_roundtable_ocean_governance_challenges_opportunities-480.webp",
       "pdf": "/assets/pdf/2022_chair_students_roundtable_ocean_governance_challenges_opportunities.pdf",
+      "url": "https://webserver07.reims.sciences-po.fr/psia/chair-sustainable-development/2022/03/04/discussion-highlights-chair-and-students-roundtable-3-2/",
       "flags": [
         "abs",
         "photos"
@@ -1074,6 +1121,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2022_fourth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond-480.webp",
       "pdf": "/assets/pdf/2022_fourth_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_b.pdf",
+      "url": "https://www.un.org/bbnj/content/fourth-substantive-session",
       "info": "/library/fourth-session-intergovernmental-conference-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable-use-marine-biological-diversity-areas-beyond-national/"
     },
     {
@@ -1091,6 +1139,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2022_la_quatrieme_session_de_negociations_sur_le_futur_traite_de_protection-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/668802-la-quatrieme-session-de-negociations-sur-le-futur-traite-de-protection-de-la-haute-mer-pourrait-ne-pas-etre-la-derniere",
       "flags": [
         "abs",
         "quotes"
@@ -1212,6 +1261,7 @@
       "venue": "npj Ocean Sustainability",
       "thumb": "/assets/img/publication_preview/2022_getting_beyond_yes_fast_tracking_implementation_united_nations_agreement_marine_biodiversity_beyond_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/2022_getting_beyond_yes_fast_tracking_implementation_united_nations_agreement_marine_biodiversity_beyond_national_jurisdiction.pdf",
+      "url": "https://www.nature.com/articles/s44183-022-00006-2",
       "doi": "https://doi.org/10.1038/s44183-022-00006-2",
       "selected": true,
       "flags": [
@@ -1274,6 +1324,7 @@
       ],
       "venue": "IUCN World Conservation Congress",
       "thumb": "/assets/img/publication_preview/2021_high_hopes_high_seas_protecting_biodiversity_global_ocean-480.webp",
+      "url": "https://www.iucncongress2020.org/programme/official-programme/session-43542",
       "agenda": "/assets/pdf/2021_high_hopes_high_seas_protecting_biodiversity_global_ocean_agenda.pdf",
       "flags": [
         "speakers"
@@ -1373,6 +1424,7 @@
       "venue": "STRONG High Seas",
       "thumb": "/assets/img/publication_preview/2021_strengthening_high_seas_governance_enhanced_environmental_assessment_processes_case_mesopelagic_fisheries_options_future_bbnj_treaty-480.webp",
       "pdf": "/assets/pdf/2021_strengthening_high_seas_governance_enhanced_environmental_assessment_processes_case_mesopelagic_fisheries_options_future_bbnj_treaty_c.pdf",
+      "url": "https://publications.rifs-potsdam.de/pubman/item/item_6000701",
       "doi": "https://doi.org/10.48440/IASS.2021.001",
       "flags": [
         "abs"
@@ -1465,6 +1517,7 @@
         "speaker"
       ],
       "thumb": "/assets/img/publication_preview/2020_strengthening_monitoring_control_surveillance_high_seas_treaty-480.webp",
+      "url": "https://www.iddri.org/en/publications-and-events/conference/replay-strengthening-monitoring-control-and-surveillance-through",
       "video": "https://www.iddri.org/en/publications-and-events/conference/replay-strengthening-monitoring-control-and-surveillance-through",
       "slides": "/assets/pdf/2020_strengthening_monitoring_control_surveillance_high_seas_treaty_slides.pdf",
       "agenda": "/assets/pdf/2020_strengthening_monitoring_control_surveillance_high_seas_treaty_agenda.pdf",
@@ -1488,6 +1541,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2020_oceans_twilight_zone_climate_risks_next_fisheries_frontier-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2020_oceans_twilight_zone_climate_risks_next_fisheries_frontier.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/oceans-twilight-zone-climate-risks-next-fisheries-frontier",
       "flags": [
         "abs"
       ],
@@ -1537,6 +1591,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2020_la_cooperation_mondiale_nouveau_defi_dans_la_lutte_contre_la_pollution-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/629539-la-cooperation-mondiale-nouveau-defi-dans-la-lutte-contre-la-pollution-des-oceans",
       "flags": [
         "quotes"
       ],
@@ -1595,6 +1650,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/2020_un_discussions_marine_genetic_resources_shape_future_marine_biotechnology-480.webp",
       "pdf": "/assets/pdf/2020_un_discussions_marine_genetic_resources_shape_future_marine_biotechnology.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/un-discussions-marine-genetic-resources-shape-future-marine",
       "flags": [
         "abs"
       ],
@@ -1628,6 +1684,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/2020_2020_super_year_ocean-480.webp",
       "pdf": "/assets/pdf/2020_2020_super_year_ocean.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/2020-super-year-ocean",
       "flags": [
         "abs"
       ],
@@ -1635,7 +1692,7 @@
     },
     {
       "id": "cremersPreliminaryAnalysisDraft2020",
-      "title": "A preliminary analysis of the drafthigh seas biodiversity treaty",
+      "title": "A preliminary analysis of the draft high seas biodiversity treaty",
       "year": 2020,
       "type": "Report",
       "month": 1,
@@ -1645,12 +1702,25 @@
       "authors": "Klaudija Cremers, Glen Wright, Julien Rochette et al.",
       "authorsHtml": "Klaudija Cremers, <em>Glen Wright</em>, Julien Rochette et al.",
       "venue": "IDDRI",
-      "thumb": "/assets/img/publication_preview/2020_preliminary_analysis_drafthigh_seas_biodiversity_treaty-480.webp",
-      "pdf": "/assets/pdf/2020_preliminary_analysis_drafthigh_seas_biodiversity_treaty.pdf",
+      "thumb": "/assets/img/publication_preview/2020_preliminary_analysis_draft_high_seas_biodiversity_treaty-480.webp",
+      "pdf": "/assets/pdf/2020_preliminary_analysis_draft_high_seas_biodiversity_treaty.pdf",
       "flags": [
         "abs"
       ],
-      "info": "/library/preliminary-analysis-drafthigh-seas-biodiversity-treaty/"
+      "info": "/library/preliminary-analysis-draft-high-seas-biodiversity-treaty/"
+    },
+    {
+      "id": "wrightBiodiversityPlatform20202020",
+      "title": "Biodiversity Platform 2020, Third meeting",
+      "year": 2020,
+      "type": "Workshop",
+      "month": 1,
+      "roles": [
+        "speaker"
+      ],
+      "venue": "IDDRI and Office Francais de la Biodiversite, with Sciences Po",
+      "url": "https://www.iddri.org/en/publications-and-events/conference/biodiversity-platform-2020-1",
+      "info": "/library/glen-wright-biodiversity-platform-2020-third-meeting/"
     },
     {
       "id": "rochetteCombattingMarinePlastic2020",
@@ -1672,22 +1742,20 @@
       "id": "wrightFishingTwilightZone2020",
       "title": "Fishing in the Twilight Zone: Illuminating governance challenges at the next fisheries frontier",
       "year": 2020,
-      "type": "Webinar",
+      "type": "Report",
       "month": 1,
       "roles": [
-        "facilitator",
-        "organiser"
+        "lead author"
       ],
       "authors": "Glen Wright, Kristina Gjerde, Aria Finkelstein et al.",
       "authorsHtml": "<em>Glen Wright</em>, Kristina Gjerde, Aria Finkelstein et al.",
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2020_fishing_twilight_zone_illuminating_governance_challenges_next_fisheries_frontier-480.webp",
-      "pdf": "/assets/pdf/glen_wright_etal_2020_fishing_twilight_zone_illuminating_governance_challenges_next_fisheries_frontier_a.pdf",
-      "video": "https://www.youtube.com/watch?v=FtCScw3Tvxw",
-      "agenda": "/assets/pdf/glen_wright_etal_2020_fishing_twilight_zone_illuminating_governance_challenges_next_fisheries_frontier_b_agenda.pdf",
+      "pdf": "/assets/pdf/glen_wright_etal_2020_fishing_twilight_zone_illuminating_governance_challenges_next_fisheries_frontier.pdf",
+      "url": "https://www.iddri.org/sites/default/files/PDF/Publications/Catalogue%20Iddri/Etude/202011-ST0620EN-mesopelagic_0.pdf",
+      "selected": true,
       "flags": [
-        "abs",
-        "speakers"
+        "abs"
       ],
       "info": "/library/glen-wright-etal-fishing-twilight-zone-illuminating-governance-challenges-next-fisheries-frontier/"
     },
@@ -1718,6 +1786,7 @@
       "venue": "STRONG High Seas",
       "thumb": "/assets/img/publication_preview/2020_options_strengthening_monitoring_control_surveillance_human_activities_southeast_pacific_region-480.webp",
       "pdf": "/assets/pdf/2020_options_strengthening_monitoring_control_surveillance_human_activities_southeast_pacific_region_a.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/report/regional-ocean-governance-areas-beyond-national-jurisdiction-lessons",
       "flags": [
         "abs"
       ],
@@ -1725,7 +1794,7 @@
     },
     {
       "id": "ProtectingSitesPotential2020",
-      "title": "Protecting sites of potential Outstanding Universa l Value in marine Areas Beyond National Jurisdiction: The practical modalities",
+      "title": "Protecting sites of potential Outstanding Universal Value in marine Areas Beyond National Jurisdiction: The practical modalities",
       "year": 2020,
       "type": "Report",
       "month": 1,
@@ -1733,9 +1802,10 @@
         "author"
       ],
       "venue": "UNESCO",
-      "thumb": "/assets/img/publication_preview/2020_protecting_sites_potential_outstanding_universa_l_value_marine_areas_beyond_national_jurisdiction_practical_modalities-480.webp",
-      "pdf": "/assets/pdf/2020_protecting_sites_potential_outstanding_universa_l_value_marine_areas_beyond_national_jurisdiction_practical_modalities.pdf",
-      "info": "/library/protecting-sites-potential-outstanding-universa-l-value-marine-areas-beyond-national-jurisdiction-practical-modalities/"
+      "thumb": "/assets/img/publication_preview/2020_protecting_sites_potential_outstanding_universal_value_marine_areas_beyond_national_jurisdiction_practical_modalities-480.webp",
+      "pdf": "/assets/pdf/2020_protecting_sites_potential_outstanding_universal_value_marine_areas_beyond_national_jurisdiction_practical_modalities.pdf",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000374415",
+      "info": "/library/protecting-sites-potential-outstanding-universal-value-marine-areas-beyond-national-jurisdiction-practical-modalities/"
     },
     {
       "id": "cremersStrengtheningMonitoringControl2020a",
@@ -1770,6 +1840,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/2020_technical_strategic_reflections_institutional_mechanisms_future_high_seas_treaty-480.webp",
       "pdf": "/assets/pdf/2020_technical_strategic_reflections_institutional_mechanisms_future_high_seas_treaty.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/billet-de-blog/technical-strategic-reflections-institutional-mechanisms",
       "flags": [
         "abs"
       ],
@@ -1787,6 +1858,7 @@
       "venue": "REN21, Renewables 2020 Global Status Report",
       "thumb": "/assets/img/publication_preview/glen_wright_2020_history_ocean_power-480.webp",
       "pdf": "/assets/pdf/glen_wright_2020_history_ocean_power.pdf",
+      "url": "https://www.ren21.net/reports/global-status-report/",
       "info": "/library/glen-wright-history-ocean-power/"
     },
     {
@@ -1864,6 +1936,7 @@
       "venue": "Nature Ecology & Evolution",
       "thumb": "/assets/img/publication_preview/2019_high_seas_fish_biodiversity_slipping_governance_net-480.webp",
       "pdf": "/assets/pdf/2019_high_seas_fish_biodiversity_slipping_governance_net.pdf",
+      "url": "https://www.nature.com/articles/s41559-019-0981-4",
       "doi": "https://doi.org/10.1038/s41559-019-0981-4",
       "selected": true,
       "flags": [
@@ -1881,6 +1954,7 @@
         "interview"
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2019_interview_ocean_university_initiative-480.webp",
+      "url": "https://www.youtube.com/watch?v=ytn3CgFJNZw",
       "info": "/library/glen-wright-interview-ocean-university-initiative/"
     },
     {
@@ -1928,6 +2002,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2019_les_negociations_sur_la_biodiversite_en_haute_mer_reprennent_new-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/611291-les-negociations-sur-la-biodiversite-en-haute-mer-reprennent-a-new-york-pour-debattre-d-une-premiere-version-du-traite",
       "flags": [
         "abs",
         "quotes"
@@ -1958,6 +2033,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2019_third_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond-480.webp",
       "pdf": "/assets/pdf/2019_third_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_c.pdf",
+      "url": "https://www.un.org/bbnj/content/third-substantive-session",
       "info": "/library/third-session-intergovernmental-conference-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable-use-marine-biological-diversity-areas-beyond-national/"
     },
     {
@@ -1972,6 +2048,7 @@
       ],
       "venue": "AEF Info",
       "thumb": "/assets/img/publication_preview/2019_haute_mer_une_version_zero_du_traite_attendue_dici_la_fin_juillet-480.webp",
+      "url": "https://www.aefinfo.fr/depeche/604641-haute-mer-une-version-zero-du-traite-attendue-d-ici-a-la-fin-juillet-2019",
       "flags": [
         "abs",
         "quotes"
@@ -1993,6 +2070,7 @@
       ],
       "venue": "l'Humanite",
       "thumb": "/assets/img/publication_preview/2019_la_haute_mer_lepreuve_de_la_diplomatie-480.webp",
+      "url": "https://www.humanite.fr/societe/mers-et-oceans/oceans-la-haute-mer-a-lepreuve-de-la-diplomatie",
       "flags": [
         "abs",
         "quotes"
@@ -2010,6 +2088,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2019_second_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond-480.webp",
       "pdf": "/assets/pdf/2019_second_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_c.pdf",
+      "url": "https://www.un.org/bbnj/content/second-substantive-session",
       "info": "/library/second-session-intergovernmental-conference-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable-use-marine-biological-diversity-areas-beyond-national/"
     },
     {
@@ -2160,6 +2239,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2019_high_hopes_high_seas_beyond_package_deal_towards_ambitious_treaty-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2019_high_hopes_high_seas_beyond_package_deal_towards_ambitious_treaty.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/issue-brief/high-hopes-high-seas-beyond-package-deal-towards-ambitious",
       "selected": true,
       "flags": [
         "abs"
@@ -2180,6 +2260,7 @@
       "venue": "STRONG High Seas",
       "thumb": "/assets/img/publication_preview/2019_keeping_eye_high_seas_strengthening_monitoring_control_surveillance_new_marine_biodiversity_treaty-480.webp",
       "pdf": "/assets/pdf/2019_keeping_eye_high_seas_strengthening_monitoring_control_surveillance_new_marine_biodiversity_treaty_b.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/report/keeping-eye-high-seas",
       "doi": "https://doi.org/10.2312/iass.2018.015",
       "flags": [
         "abs"
@@ -2266,6 +2347,7 @@
       "venue": "Institute for Advanced Sustainability Studies (IASS)",
       "thumb": "/assets/img/publication_preview/2019_towards_ecosystem_based_management_global_ocean_strengthening_regional_cooperation_new_agreement_conservation_sustainable_use_marine_biodiversity_areas_beyond_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/2019_towards_ecosystem_based_management_global_ocean_strengthening_regional_cooperation_new_agreement_conservation_sustainable_use_marine_biodiversity_areas_beyond_national_jurisdiction_b.pdf",
+      "url": "https://publications.rifs-potsdam.de/pubman/item/item_4979888",
       "info": "/library/towards-ecosystem-based-management-global-ocean-strengthening-regional-cooperation-new-agreement-conservation-sustainable-use-marine-biodiversity-areas-beyond-national-jurisdiction/"
     },
     {
@@ -2310,6 +2392,7 @@
       ],
       "venue": "Workshop on Future High Seas Governance, University of British Columbia, Vancouver",
       "thumb": "/assets/img/publication_preview/glen_wright_2018_fisheries_new_high_seas_treaty_opportunities_challenges-480.webp",
+      "url": "https://glenwright.earth/library/fisheries-new-high-seas-treaty-opportunities-challenges/",
       "slides": "/assets/pdf/glen_wright_2018_fisheries_new_high_seas_treaty_opportunities_challenges_slides.pdf",
       "info": "/library/fisheries-new-high-seas-treaty-opportunities-challenges/"
     },
@@ -2329,6 +2412,7 @@
       "authorsHtml": "Julien Rochette, Isabel Seeger, and <em>Glen Wright</em>",
       "venue": "Alternatives Economiques",
       "thumb": "/assets/img/publication_preview/2018_vers_une_protection_de_la_haute_mer-480.webp",
+      "url": "https://www.alternatives-economiques.fr/vers-une-protection-de-haute-mer/00086327",
       "flags": [
         "abs"
       ],
@@ -2403,6 +2487,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2018_first_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond-480.webp",
       "pdf": "/assets/pdf/2018_first_session_intergovernmental_conference_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_sustainable_use_marine_biological_diversity_areas_beyond_c.pdf",
+      "url": "https://www.un.org/bbnj/content/first-substantive-session",
       "flags": [
         "photos"
       ],
@@ -2670,6 +2755,19 @@
       "info": "/library/international-network-social-studies-marine-energy-issmer-shape-workshop-social-sciences-humanities-advancing-policy-european-energy/"
     },
     {
+      "id": "wrightPROGForumKick2018",
+      "title": "PROG Forum kick off meeting",
+      "year": 2018,
+      "type": "Workshop",
+      "month": 2,
+      "roles": [
+        "speaker"
+      ],
+      "venue": "Partnership for Regional Ocean Governance partners",
+      "url": "https://www.iddri.org/en/publications-and-events/workshop/prog-forum-kick-meeting",
+      "info": "/library/glen-wright-prog-forum-kick-meeting/"
+    },
+    {
       "id": "Wright2018b",
       "title": "Protect the neglected half of our blue planet",
       "year": 2018,
@@ -2683,6 +2781,7 @@
       "venue": "Nature",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2018_protect_neglected_half_blue_planet-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2018_protect_neglected_half_blue_planet.pdf",
+      "url": "https://www.nature.com/articles/d41586-018-01594-1",
       "doi": "https://doi.org/10.1038/d41586-018-01594-1",
       "selected": true,
       "flags": [
@@ -2740,6 +2839,7 @@
       "venue": "IDDRI, IUCN, FFEM",
       "thumb": "/assets/img/publication_preview/2018_laying_foundations_management_seamount_beyond_national_jurisdiction_case_walters_shoal_south_west_indian_ocean-480.webp",
       "pdf": "/assets/pdf/2018_laying_foundations_management_seamount_beyond_national_jurisdiction_case_walters_shoal_south_west_indian_ocean.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/report/laying-foundations-management-seamount-beyond-national-jurisdiction",
       "info": "/library/laying-foundations-management-seamount-beyond-national-jurisdiction-case-walters-shoal-south-west-indian-ocean/"
     },
     {
@@ -2772,6 +2872,7 @@
       "venue": "STRONG High Seas",
       "thumb": "/assets/img/publication_preview/2018_strengthening_regional_ocean_governance_high_seas_opportunities_challenges_improve_legal_institutional_framework_southeast_atlantic_southeast_pacific-480.webp",
       "pdf": "/assets/pdf/2018_strengthening_regional_ocean_governance_high_seas_opportunities_challenges_improve_legal_institutional_framework_southeast_atlantic_southeast_pacific_b.pdf",
+      "url": "https://glenwright.earth/library/strengthening-regional-ocean-governance-high-seas-opportunities-challenges-improve-legal-institutional-framework-southeast-atlantic-southeast-pacific/",
       "doi": "https://doi.org/10.2312/iass.2018.025",
       "flags": [
         "abs"
@@ -2792,6 +2893,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2018_long_winding_road_negotiating_treaty_conservation_sustainable_use_marine_biodiversity_areas_beyond_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2018_long_winding_road_negotiating_treaty_conservation_sustainable_use_marine_biodiversity_areas_beyond_national_jurisdiction_a.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/study/long-and-winding-road-negotiating-high-seas-treaty",
       "selected": true,
       "flags": [
         "abs"
@@ -2812,6 +2914,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/2017_high_seas_governance_understanding_upcoming_negotiations_10_points-480.webp",
       "pdf": "/assets/pdf/2017_high_seas_governance_understanding_upcoming_negotiations_10_points.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/high-seas-governance-understanding-upcoming-negotiations-10",
       "flags": [
         "abs"
       ],
@@ -2828,6 +2931,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2017_potsdam_ocean_governance_workshop_ocean_2030_how_get_future_want-480.webp",
       "pdf": "/assets/pdf/2017_potsdam_ocean_governance_workshop_ocean_2030_how_get_future_want_c.pdf",
+      "url": "https://www.prog-ocean.org/blog/2017/12/14/4th-potsdam-ocean-governance-workshop/",
       "agenda": "/assets/pdf/2017_potsdam_ocean_governance_workshop_ocean_2030_how_get_future_want_d_agenda.pdf",
       "links": [
         "https://www.iass-potsdam.de/en/news/good-intentions-concrete-action-experts-analyse-progress-protecting-oceans"
@@ -2849,6 +2953,7 @@
       "venue": "Blue Planet Society",
       "thumb": "/assets/img/publication_preview/glen_wright_2017_protecting_blue_planet_too_year_ocean_conservation-480.webp",
       "pdf": "/assets/pdf/glen_wright_2017_protecting_blue_planet_too_year_ocean_conservation.pdf",
+      "url": "https://blueplanetsociety.org/protecting-blue-planet/",
       "flags": [
         "abs"
       ],
@@ -2867,6 +2972,19 @@
       "thumb": "/assets/img/publication_preview/glen_wright_2017_areas_beyond_national_jurisdiction_western_indian_ocean_options_governance_management-480.webp",
       "slides": "/assets/pdf/glen_wright_2017_areas_beyond_national_jurisdiction_western_indian_ocean_options_governance_management_slides.pdf",
       "info": "/library/glen-wright-areas-beyond-national-jurisdiction-western-indian-ocean-options-governance-management/"
+    },
+    {
+      "id": "wrightDevelopingIntegratedRegional2017",
+      "title": "Developing an integrated regional ocean policy and sustainable management of Areas Beyond National Jurisdiction",
+      "year": 2017,
+      "type": "Workshop",
+      "month": 10,
+      "roles": [
+        "speaker"
+      ],
+      "venue": "Permanent Commission for the South Pacific (CPPS)",
+      "url": "https://www.iddri.org/en/publications-and-events/intervention/developing-integrated-regional-ocean-policy-and-sustainable",
+      "info": "/library/glen-wright-developing-integrated-regional-ocean-policy-sustainable-management-areas-beyond-national-jurisdiction/"
     },
     {
       "id": "OurOcean2017",
@@ -2899,6 +3017,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2017_coming_soon_towards_formal_negotiations_agreement_high_seas_governance-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2017_coming_soon_towards_formal_negotiations_agreement_high_seas_governance.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/coming-soon-towards-formal-negotiations-agreement-high-seas",
       "flags": [
         "abs"
       ],
@@ -2915,6 +3034,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2017_fourth_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation-480.webp",
       "pdf": "/assets/pdf/2017_fourth_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_b.pdf",
+      "url": "https://www.un.org/Depts/los/biodiversity/prepcom.htm",
       "info": "/library/fourth-session-preparatory-committee-established-un-general-assembly-resolution-69-292-development-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable/"
     },
     {
@@ -2999,6 +3119,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2017_third_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation-480.webp",
       "pdf": "/assets/pdf/2017_third_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_c.pdf",
+      "url": "https://www.un.org/Depts/los/biodiversity/prepcom.htm",
       "info": "/library/third-session-preparatory-committee-established-un-general-assembly-resolution-69-292-development-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable/"
     },
     {
@@ -3012,6 +3133,7 @@
       ],
       "venue": "UNESCO",
       "thumb": "/assets/img/publication_preview/2017_2nd_international_conference_marine_maritime_spatial_planning-480.webp",
+      "url": "https://www.mspglobal2030.org/2nd-intl-conf-on-msp-generates-global-momentum-for-the-planning-of-marine-and-coastal-areas/",
       "agenda": "/assets/pdf/2017_2nd_international_conference_marine_maritime_spatial_planning_agenda.pdf",
       "info": "/library/2nd-international-conference-marine-maritime-spatial-planning/"
     },
@@ -3041,6 +3163,7 @@
       "venue": "Healthy Oceans, Resilient Islands: SIDS Capacity Development Aspects in the BBNJ Process",
       "thumb": "/assets/img/publication_preview/glen_wright_2017_environmental_impact_assessment_areas_beyond_national_jurisdiction_challenges_opportunities_small_island_developing_states-480.webp",
       "pdf": "/assets/pdf/glen_wright_2017_environmental_impact_assessment_areas_beyond_national_jurisdiction_challenges_opportunities_small_island_developing_states.pdf",
+      "url": "https://sidsworkshop.iode.org/docs/Bookofabstracts.pdf",
       "slides": "/assets/pdf/glen_wright_2017_environmental_impact_assessment_areas_beyond_national_jurisdiction_challenges_opportunities_small_island_developing_states_a_slides.pdf",
       "info": "/library/glen-wright-environmental-impact-assessment-areas-beyond-national-jurisdiction-challenges-opportunities-small-island-developing-states/"
     },
@@ -3058,6 +3181,7 @@
       "venue": "IASS",
       "thumb": "/assets/img/publication_preview/2017_achieving_sustainable_development_goal_oceans-480.webp",
       "pdf": "/assets/pdf/2017_achieving_sustainable_development_goal_oceans.pdf",
+      "url": "http://publications.iass-potsdam.de/pubman/item/escidoc:2041892:3&title=eSciDoc PubMan: Achieving the Sustainable Development Goal for the Oceans",
       "doi": "https://doi.org/10.2312/IASS.2017.004",
       "flags": [
         "abs"
@@ -3091,6 +3215,7 @@
       ],
       "venue": "The Law of the Sea and Emerging Issues",
       "thumb": "/assets/img/publication_preview/glen_wright_2017_environmental_impact_assessment_areas_beyond_national_jurisdiction_options_new_international_agreement-480.webp",
+      "url": "https://m.bookschina.com/7717261.htm",
       "info": "/library/glen-wright-environmental-impact-assessment-areas-beyond-national-jurisdiction-options-new-international-agreement/"
     },
     {
@@ -3121,6 +3246,7 @@
       "venue": "Earthscan",
       "thumb": "/assets/img/publication_preview/2017_ocean_energy_governance_challenges_wave_tidal_stream_technologies-480.webp",
       "pdf": "/assets/pdf/2017_ocean_energy_governance_challenges_wave_tidal_stream_technologies.pdf",
+      "url": "https://www.routledge.com/Ocean-Energy-Governance-Challenges-for-Wave-and-Tidal-Stream-Technologies/Wright-Kerr-Johnson/p/book/9780367403812",
       "selected": true,
       "info": "/library/ocean-energy-governance-challenges-wave-tidal-stream-technologies/"
     },
@@ -3135,16 +3261,14 @@
       ],
       "authors": "Glen Wright, Stefanie Schmidt, Julien Rochette et al.",
       "authorsHtml": "<em>Glen Wright</em>, Stefanie Schmidt, Julien Rochette et al.",
-      "venue": "International Oceans Institute",
+      "venue": "Institute for Advanced Sustainability Studies (IASS)",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/report/partnering-sustainable-ocean-role-regional-ocean-governance",
       "doi": "https://doi.org/10.2312/iass.2017.011",
-      "slides": "/assets/pdf/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_a_slides.pdf",
-      "agenda": "/assets/pdf/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_a_agenda.pdf",
       "selected": true,
       "flags": [
-        "abs",
-        "photos"
+        "abs"
       ],
       "info": "/library/glen-wright-etal-partnering-sustainable-ocean-role-regional-ocean-governance-implementing-sdg14/"
     },
@@ -3212,7 +3336,7 @@
     },
     {
       "id": "1ereReunionGroupe2016",
-      "title": "1ere Reunion DU Groupe DE Reflexion ET DE Travail Sur LA Gouvernance DE LA Haute Mer",
+      "title": "1ere reunion du groupe de reflexion et de travail sur la gouvernance de la haute mer",
       "year": 2016,
       "type": "Workshop",
       "month": 11,
@@ -3292,6 +3416,7 @@
       "venue": "United Nations, Nairobi Convention",
       "thumb": "/assets/img/publication_preview/2016_partnership_science_policy_forum-480.webp",
       "pdf": "/assets/pdf/2016_partnership_science_policy_forum.pdf",
+      "url": "https://nairobiconvention.org/clearinghouse/sites/default/files/Report%20of%20the%20Science%20to%20Policy%20Forum%2011-12Oct2016_Final.pdf",
       "flags": [
         "abs"
       ],
@@ -3324,6 +3449,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_2016_cautious_steps_towards_new_high_seas_agreement-480.webp",
       "pdf": "/assets/pdf/glen_wright_2016_cautious_steps_towards_new_high_seas_agreement.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/blog-post/cautious-steps-towards-new-high-seas-agreement",
       "flags": [
         "abs"
       ],
@@ -3342,6 +3468,7 @@
       "venue": "High seas fisheries in a new international legally binding instrument",
       "thumb": "/assets/img/publication_preview/glen_wright_2016_environmental_impact_assessment_overarching_provisions-480.webp",
       "pdf": "/assets/pdf/glen_wright_2016_environmental_impact_assessment_overarching_provisions.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/intervention/high-seas-fisheries-new-international-legally-binding",
       "slides": "/assets/pdf/glen_wright_2016_environmental_impact_assessment_overarching_provisions_a_slides.pdf",
       "flags": [
         "photos"
@@ -3359,6 +3486,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2016_second_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation-480.webp",
       "pdf": "/assets/pdf/2016_second_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_b.pdf",
+      "url": "https://www.un.org/Depts/los/biodiversity/prepcom.htm",
       "info": "/library/second-session-preparatory-committee-established-un-general-assembly-resolution-69-292-development-international-legally-binding-instrument-united-nations-convention-law-sea-conservation-sustainable/"
     },
     {
@@ -3377,7 +3505,7 @@
     },
     {
       "id": "wrightHistoricTalksCould2016",
-      "title": "Historic UNtalks couldsave the high seas",
+      "title": "Historic UN talks could save the high seas",
       "year": 2016,
       "type": "Journal Article",
       "month": 8,
@@ -3387,13 +3515,14 @@
       "authors": "Glen Wright and Julien Rochette",
       "authorsHtml": "<em>Glen Wright</em> and Julien Rochette",
       "venue": "Australian Environment Review",
-      "thumb": "/assets/img/publication_preview/glen_wright_etal_2016_historic_untalks_couldsave_high_seas-480.webp",
-      "pdf": "/assets/pdf/glen_wright_etal_2016_historic_untalks_couldsave_high_seas.pdf",
+      "thumb": "/assets/img/publication_preview/glen_wright_etal_2016_historic_un_talks_save_high_seas-480.webp",
+      "pdf": "/assets/pdf/glen_wright_etal_2016_historic_un_talks_save_high_seas.pdf",
+      "url": "https://www.iddri.org/fr/publications-et-evenements/publication-scientifique/historic-un-talks-could-save-high-seas",
       "doi": "https://doi.org/10.64628/aak.jt4fdq3p3",
       "flags": [
         "abs"
       ],
-      "info": "/library/glen-wright-etal-historic-untalks-couldsave-high-seas/"
+      "info": "/library/glen-wright-etal-historic-un-talks-save-high-seas/"
     },
     {
       "id": "druelInterdictionChalutageProfond2016",
@@ -3412,11 +3541,25 @@
       "venue": "The Conversation",
       "thumb": "/assets/img/publication_preview/2016_interdiction_du_chalutage_profond_une_belle_victoire_et_quelques_concessions-480.webp",
       "pdf": "/assets/pdf/2016_interdiction_du_chalutage_profond_une_belle_victoire_et_quelques_concessions.pdf",
+      "url": "http://theconversation.com/interdiction-du-chalutage-profond-une-belle-victoire-et-quelques-concessions-62645",
       "doi": "https://doi.org/10.64628/aak.9samnga79",
       "flags": [
         "abs"
       ],
       "info": "/library/interdiction-du-chalutage-profond-une-belle-victoire-et-quelques-concessions/"
+    },
+    {
+      "id": "wrightSustainableDevelopmentGoals2016",
+      "title": "Sustainable Development Goals for the Ocean: Turning Commitment into Action",
+      "year": 2016,
+      "type": "Conference",
+      "month": 5,
+      "roles": [
+        "speaker"
+      ],
+      "venue": "IASS, UNEP, BMZ, IDDRI, GIZ, The Future Ocean",
+      "url": "https://www.iddri.org/en/publications-and-events/conference/sustainable-development-goals-ocean-turning-commitment-action",
+      "info": "/library/glen-wright-sustainable-development-goals-ocean-turning-commitment-action/"
     },
     {
       "id": "FirstSessionPreparatory28",
@@ -3429,6 +3572,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2016_first_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation-480.webp",
       "pdf": "/assets/pdf/2016_first_session_preparatory_committee_established_un_general_assembly_resolution_69_292_development_international_legally_binding_instrument_united_nations_convention_law_sea_conservation_b.pdf",
+      "url": "https://www.un.org/Depts/los/biodiversity/prepcom.htm",
       "flags": [
         "photos"
       ],
@@ -3451,6 +3595,7 @@
       "venue": "The Conversation",
       "thumb": "/assets/img/publication_preview/2016_lunion_europeenne_va_t_elle_enfin_mettre_un_terme_au_chalutage_profond-480.webp",
       "pdf": "/assets/pdf/2016_lunion_europeenne_va_t_elle_enfin_mettre_un_terme_au_chalutage_profond.pdf",
+      "url": "http://theconversation.com/lunion-europeenne-va-t-elle-enfin-mettre-un-terme-au-chalutage-profond-58469",
       "doi": "https://doi.org/10.64628/aak.naugqwwcx",
       "flags": [
         "abs"
@@ -3469,6 +3614,7 @@
       "venue": "Nature",
       "thumb": "/assets/img/publication_preview/2016_talks_aim_tame_marine_wild_west_nations_debate_how_protect_biodiversity_high_seas-480.webp",
       "pdf": "/assets/pdf/2016_talks_aim_tame_marine_wild_west_nations_debate_how_protect_biodiversity_high_seas.pdf",
+      "url": "https://www.nature.com/articles/532018a",
       "info": "/library/talks-aim-tame-marine-wild-west-nations-debate-how-protect-biodiversity-high-seas/"
     },
     {
@@ -3486,6 +3632,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_2016_vers_un_accord_sur_la_haute_mer_des_mesures_positives_new_york-480.webp",
       "pdf": "/assets/pdf/glen_wright_2016_vers_un_accord_sur_la_haute_mer_des_mesures_positives_new_york.pdf",
+      "url": "https://www.iddri.org/fr/publications-et-evenements/billet-de-blog/vers-un-accord-sur-la-haute-mer-des-mesures-positives-new",
       "flags": [
         "abs"
       ],
@@ -3578,20 +3725,18 @@
     },
     {
       "id": "ConservationSustainableUse2016",
-      "title": "Conservation and Sustainable Use of Marine Biologi cal Diversity of Areas Beyond National Jurisdiction: Preparing for the Prep Com",
+      "title": "Conservation and Sustainable Use of Marine Biological Diversity of Areas Beyond National Jurisdiction: Preparing for the PrepCom",
       "year": 2016,
       "type": "Workshop",
       "month": 2,
       "roles": [
         "participant"
       ],
-      "authors": "O F Areas and Beyond National",
-      "authorsHtml": "O F Areas and Beyond National",
-      "thumb": "/assets/img/publication_preview/2016_conservation_sustainable_use_marine_biologi_cal_diversity_areas_beyond_national_jurisdiction_preparing_prep_com-480.webp",
-      "pdf": "/assets/pdf/2016_conservation_sustainable_use_marine_biologi_cal_diversity_areas_beyond_national_jurisdiction_preparing_prep_com_a.pdf",
+      "thumb": "/assets/img/publication_preview/2016_conservation_sustainable_use_marine_biological_diversity_areas_beyond_national_jurisdiction_preparing_prepcom-480.webp",
+      "pdf": "/assets/pdf/2016_conservation_sustainable_use_marine_biological_diversity_areas_beyond_national_jurisdiction_preparing_prepcom_a.pdf",
       "doi": "https://doi.org/10.18356/29045c1f-en",
-      "agenda": "/assets/pdf/2016_conservation_sustainable_use_marine_biologi_cal_diversity_areas_beyond_national_jurisdiction_preparing_prep_com_b_agenda.pdf",
-      "info": "/library/conservation-sustainable-use-marine-biologi-cal-diversity-areas-beyond-national-jurisdiction-preparing-prep-com/"
+      "agenda": "/assets/pdf/2016_conservation_sustainable_use_marine_biological_diversity_areas_beyond_national_jurisdiction_preparing_prepcom_b_agenda.pdf",
+      "info": "/library/conservation-sustainable-use-marine-biological-diversity-areas-beyond-national-jurisdiction-preparing-prepcom/"
     },
     {
       "id": "wrightEnvironmentalImpactAssessment2016",
@@ -3636,6 +3781,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2016_overview_vulnerable_marine_ecosystem_closures-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2016_overview_vulnerable_marine_ecosystem_closures.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/decryptage/overview-vulnerable-marine-ecosystem-closures",
       "info": "/library/glen-wright-etal-overview-vulnerable-marine-ecosystem-closures/"
     },
     {
@@ -3650,6 +3796,7 @@
       "venue": "EU Environmental and Planning Law Aspects of Large-Scale Projects",
       "thumb": "/assets/img/publication_preview/glen_wright_2016_environmental_impact_assessment_support_marine_innovation_rochdale_envelope_deploy_monitor_uks_ocean_energy_industry-480.webp",
       "pdf": "/assets/pdf/glen_wright_2016_environmental_impact_assessment_support_marine_innovation_rochdale_envelope_deploy_monitor_uks_ocean_energy_industry.pdf",
+      "url": "https://www.cambridge.org/core/books/eu-environmental-and-planning-law-aspects-of-largescale-projects/environmental-impact-assessment-to-support-marine-innovation-the-rochdale-envelope-and-deploy-monitor-in-the-uks-ocean-energy-industry/CEAE84E1FF0A437372F0E985F8121445",
       "doi": "https://doi.org/10.1017/9781780687360.010",
       "flags": [
         "abs"
@@ -3669,7 +3816,6 @@
       "authorsHtml": "<em>Glen Wright</em>, Anne Marie, O Hagan et al.",
       "venue": "Marine Policy",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy-480.webp",
-      "pdf": "/assets/pdf/glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy.pdf",
       "doi": "https://doi.org/10.1016/j.marpol.2015.09.030",
       "agenda": "/assets/pdf/glen_wright_etal_2016_establishing_legal_research_agenda_ocean_energy_a_agenda.pdf",
       "selected": true,
@@ -3692,6 +3838,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2016_high_seas_fisheries_what_role_new_international_instrument-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2016_high_seas_fisheries_what_role_new_international_instrument.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/study/high-seas-fisheries-what-role-new-international-instrument",
       "flags": [
         "abs"
       ],
@@ -3711,6 +3858,7 @@
       "venue": "Aquatic Conservation: Marine and Freshwater Ecosystems",
       "thumb": "/assets/img/publication_preview/2016_protecting_earths_last_conservation_frontier_scientific_management_legal_priorities_mpas_beyond_national_boundaries-480.webp",
       "pdf": "/assets/pdf/2016_protecting_earths_last_conservation_frontier_scientific_management_legal_priorities_mpas_beyond_national_boundaries.pdf",
+      "url": "http://doi.wiley.com/10.1002/aqc.2646",
       "doi": "https://doi.org/10.1002/aqc.2646",
       "flags": [
         "abs"
@@ -3729,6 +3877,7 @@
       "venue": "United Nations Environment Programme",
       "thumb": "/assets/img/publication_preview/2016_regional_oceans_governance_making_regional_seas_programmes_regional_fishery_bodies_large_marine_ecosystem_mechanisms_work_better_together-480.webp",
       "pdf": "/assets/pdf/2016_regional_oceans_governance_making_regional_seas_programmes_regional_fishery_bodies_large_marine_ecosystem_mechanisms_work_better_together.pdf",
+      "url": "https://wedocs.unep.org/handle/20.500.11822/7701",
       "info": "/library/regional-oceans-governance-making-regional-seas-programmes-regional-fishery-bodies-large-marine-ecosystem-mechanisms-work-better-together/"
     },
     {
@@ -3796,6 +3945,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2016_long_winding_road_continues_towards_new_agreement_high_seas_governance-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2016_long_winding_road_continues_towards_new_agreement_high_seas_governance.pdf",
+      "url": "https://www.iddri.org/en/publications-and-events/study/long-and-winding-road-continues-towards-new-agreement-high-seas",
       "flags": [
         "abs"
       ],
@@ -3827,6 +3977,7 @@
       "venue": "International Ocean Institute",
       "thumb": "/assets/img/publication_preview/glen_wright_2015_implementing_ocean_sdg_knowledge_action-480.webp",
       "pdf": "/assets/pdf/glen_wright_2015_implementing_ocean_sdg_knowledge_action.pdf",
+      "url": "https://prezi.com/1vl0zy-_eild/implementing-the-ocean-sdg/?present=1",
       "flags": [
         "speakers"
       ],
@@ -3842,6 +3993,7 @@
         "speaker"
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2015_northwest_passage_legal_status_issues-480.webp",
+      "url": "https://prezi.com/rnirypd_1pyz/the-northwest-passage/?present=1",
       "info": "/library/glen-wright-northwest-passage-legal-status-issues/"
     },
     {
@@ -3944,6 +4096,7 @@
       "venue": "8th Conference of Parties to the Nairobi Convention for the Protection, Management and Development of the Marine and Coastal Environment of the Western Indian Ocean Region",
       "thumb": "/assets/img/publication_preview/2015_what_role_nairobi_convention_high_seas-480.webp",
       "pdf": "/assets/pdf/2015_what_role_nairobi_convention_high_seas.pdf",
+      "url": "https://glenwright.earth/library/what-role-nairobi-convention-high-seas/",
       "flags": [
         "photos"
       ],
@@ -3977,6 +4130,7 @@
       ],
       "venue": "Wiley",
       "thumb": "/assets/img/publication_preview/2015_researcher_glen_wright_take_wileys_exchanges_blog-480.webp",
+      "url": "https://johnwiley2020news.q4web.com/press-releases/press-release-details/2015/Researcher-Glen-Wright-to-take-over-Wileys-Exchanges-Blog-0f3e3e7e5/default.aspx",
       "flags": [
         "abs"
       ],
@@ -4006,6 +4160,7 @@
       ],
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2015_top_five_university_pranks_watch_april_fools_day-480.webp",
+      "url": "https://www.theguardian.com/higher-education-network/2015/apr/01/top-five-university-pranks-to-watch-out-for-on-april-fools-day",
       "flags": [
         "abs"
       ],
@@ -4038,6 +4193,7 @@
       ],
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2015_dreading_valentines_heres_rigorously_academic_research_backed_guide_love-480.webp",
+      "url": "https://www.theguardian.com/higher-education-network/2015/feb/13/dreading-valentines-heres-a-rigorously-academic-research-backed-guide-to-love",
       "flags": [
         "abs"
       ],
@@ -4055,6 +4211,7 @@
       "venue": "The Chronicle of Higher Education",
       "thumb": "/assets/img/publication_preview/2015_meet_26_year_old_behind_academic_twitters_popular_hashtags-480.webp",
       "pdf": "/assets/pdf/2015_meet_26_year_old_behind_academic_twitters_popular_hashtags.pdf",
+      "url": "https://www.chronicle.com/blogs/wiredcampus/meet-the-26-year-old-behind-academic-twitters-most-popular-hashtags",
       "flags": [
         "abs"
       ],
@@ -4089,6 +4246,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2015_workshop_linking_global_regional_levels_management_marine_areas_beyond_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/2015_workshop_linking_global_regional_levels_management_marine_areas_beyond_national_jurisdiction_a.pdf",
+      "url": "https://globaloceanforum.com/wp-content/uploads/2015/03/abnj-workshop-list-of-participants-final.pdf",
       "agenda": "/assets/pdf/2015_workshop_linking_global_regional_levels_management_marine_areas_beyond_national_jurisdiction_b_agenda.pdf",
       "flags": [
         "photos"
@@ -4187,6 +4345,19 @@
       "info": "/library/glen-wright-etal-developing-area-based-management-tools-areas-beyond-national-jurisdiction-possible-options-western-indian-ocean/"
     },
     {
+      "id": "wrightExpertMeetingRegional2015",
+      "title": "Expert Meeting on Regional Governance in areas beyond national jurisdiction (ABNJ)",
+      "year": 2015,
+      "type": "Workshop",
+      "month": 1,
+      "roles": [
+        "speaker"
+      ],
+      "venue": "UNEP, IASS, IDDRI",
+      "url": "https://www.iddri.org/en/publications-and-events/workshop/expert-meeting-regional-governance-areas-beyond-national",
+      "info": "/library/glen-wright-expert-meeting-regional-governance-areas-beyond-national-jurisdiction-abnj/"
+    },
+    {
       "id": "wrightMarineGovernanceIndustrialised2015",
       "title": "Marine Governance in an Industrialised Ocean: a case study of the UK's emerging marine renewable energy industry",
       "year": 2015,
@@ -4198,6 +4369,7 @@
       "venue": "Marine Policy",
       "thumb": "/assets/img/publication_preview/glen_wright_2015_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry-480.webp",
       "pdf": "/assets/pdf/glen_wright_2015_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry.pdf",
+      "url": "https://prezi.com/xskk1cyjorqg/marine-governance-in-an-industrialised-ocean-a-case-study-of-the-uks-emerging-marine-renewable-energy-industry/?present=1",
       "doi": "https://doi.org/10.1016/j.marpol.2014.10.021",
       "flags": [
         "abs"
@@ -4235,6 +4407,7 @@
       "venue": "Research Handbook on International Marine Environmental Law",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2015_marine_protected_areas_areas_beyond_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2015_marine_protected_areas_areas_beyond_national_jurisdiction_a.pdf",
+      "url": "http://www.iddri.org/Publications/Marine-protected-areas-in-areas-beyond-national-jurisdiction-The-state-of-play",
       "doi": "https://doi.org/10.4337/9781781004777.00023",
       "info": "/library/glen-wright-etal-marine-protected-areas-areas-beyond-national-jurisdiction/"
     },
@@ -4249,6 +4422,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2015_ninth_meeting_ad_hoc_open_ended_informal_working_group_issues_relating_conservation_sustainable_use_marine_biological_diversity_beyond_areas_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/2015_ninth_meeting_ad_hoc_open_ended_informal_working_group_issues_relating_conservation_sustainable_use_marine_biological_diversity_beyond_areas_national_jurisdiction_b.pdf",
+      "url": "https://www.un.org/depts/los/biodiversityworkinggroup/biodiversityworkinggroup.htm",
       "flags": [
         "photos"
       ],
@@ -4335,6 +4509,7 @@
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2014_guide_ref_shameless_academic-480.webp",
       "pdf": "/assets/pdf/glen_wright_2014_guide_ref_shameless_academic.pdf",
+      "url": "https://www.theguardian.com/higher-education-network/2014/dec/12/research-excellence-framework-success-academic",
       "flags": [
         "abs"
       ],
@@ -4365,6 +4540,7 @@
       ],
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2014_climate_change_kill_santa_claus_festive_themed_research-480.webp",
+      "url": "https://www.theguardian.com/higher-education-network/2014/dec/24/will-climate-change-kill-santa-claus-this-and-more-festive-themed-research",
       "flags": [
         "abs"
       ],
@@ -4382,6 +4558,7 @@
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2014_academia_food_stale_snacks_strange_research-480.webp",
       "pdf": "/assets/pdf/glen_wright_2014_academia_food_stale_snacks_strange_research.pdf",
+      "url": "https://www.theguardian.com/higher-education-network/2014/nov/28/academia-and-food-stale-snacks-and-strange-research",
       "flags": [
         "abs"
       ],
@@ -4455,6 +4632,7 @@
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2014_halloween_special_spooky_research_cold_depths_academia-480.webp",
       "pdf": "/assets/pdf/glen_wright_2014_halloween_special_spooky_research_cold_depths_academia.pdf",
+      "url": "https://www.theguardian.com/higher-education-network/blog/2014/oct/31/-sp-halloween-special-spooky-research-from-the-cold-depths-of-academia",
       "flags": [
         "abs"
       ],
@@ -4471,6 +4649,7 @@
       ],
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2014_how_make_cup_tea_academic-480.webp",
+      "url": "https://www.theguardian.com/higher-education-network/blog/2014/oct/17/-sp-how-to-make-a-cup-of-tea-for-an-academic",
       "flags": [
         "abs"
       ],
@@ -4500,6 +4679,7 @@
       ],
       "venue": "The Guardian",
       "thumb": "/assets/img/publication_preview/glen_wright_2014_proof_academia_teeming_humour_wit_general_oddness-480.webp",
+      "url": "https://www.theguardian.com/higher-education-network/blog/2014/oct/03/-sp-academia-is-teeming-with-humour-wit-and-general-oddness",
       "flags": [
         "abs"
       ],
@@ -4545,6 +4725,7 @@
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2014_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry-480.webp",
       "pdf": "/assets/pdf/glen_wright_2014_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry.pdf",
+      "url": "https://prezi.com/xskk1cyjorqg/marine-governance-in-an-industrialised-ocean-a-case-study-of-the-uks-emerging-marine-renewable-energy-industry/?present=1",
       "flags": [
         "photos"
       ]
@@ -4560,6 +4741,7 @@
       ],
       "thumb": "/assets/img/publication_preview/2014_eighth_meeting_ad_hoc_open_ended_informal_working_group_issues_relating_conservation_sustainable_use_marine_biological_diversity_beyond_areas_national_jurisdiction-480.webp",
       "pdf": "/assets/pdf/2014_eighth_meeting_ad_hoc_open_ended_informal_working_group_issues_relating_conservation_sustainable_use_marine_biological_diversity_beyond_areas_national_jurisdiction_b.pdf",
+      "url": "https://www.un.org/depts/los/biodiversityworkinggroup/biodiversityworkinggroup.htm",
       "flags": [
         "photos"
       ],
@@ -4591,7 +4773,8 @@
       "roles": [
         "speaker"
       ],
-      "thumb": "/assets/img/publication_preview/glen_wright_2014_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry-480.webp"
+      "thumb": "/assets/img/publication_preview/glen_wright_2014_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry-480.webp",
+      "url": "https://prezi.com/xskk1cyjorqg/marine-governance-in-an-industrialised-ocean-a-case-study-of-the-uks-emerging-marine-renewable-energy-industry/?present=1"
     },
     {
       "id": "wrightReformingHarmonisingNSW2014",
@@ -4617,6 +4800,7 @@
         "speaker"
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2014_marine_spatial_planning_areas_beyond_national_jurisdiction_developing_research_agenda-480.webp",
+      "url": "https://prezi.com/428z2rbqi05u/marine-spatial-planning-in-areas-beyond-national-jurisdiction/?present=1",
       "info": "/library/glen-wright-marine-spatial-planning-areas-beyond-national-jurisdiction-developing-research-agenda/"
     },
     {
@@ -4649,6 +4833,7 @@
       "venue": "IDDRI",
       "thumb": "/assets/img/publication_preview/glen_wright_etal_2014_advancing_marine_biodiversity_protection_regional_fisheries_management_review_high_seas_bottom_fisheries_closures-480.webp",
       "pdf": "/assets/pdf/glen_wright_etal_2014_advancing_marine_biodiversity_protection_regional_fisheries_management_review_high_seas_bottom_fisheries_closures.pdf",
+      "url": "https://glenwright.earth/library/glen-wright-etal-advancing-marine-biodiversity-protection-regional-fisheries-management-review-high-seas-bottom-fisheries-closures/",
       "flags": [
         "abs"
       ],
@@ -4668,6 +4853,7 @@
       "venue": "Potsdam Ocean Governance Workshop",
       "thumb": "/assets/img/publication_preview/2014_governing_high_seas_linking_global_governance_regional_implementation-480.webp",
       "pdf": "/assets/pdf/2014_governing_high_seas_linking_global_governance_regional_implementation.pdf",
+      "url": "https://glenwright.earth/library/governing-high-seas-linking-global-governance-regional-implementation/",
       "flags": [
         "abs"
       ],
@@ -4675,12 +4861,11 @@
     },
     {
       "id": "wrightMarineGovernanceIndustrialised2014",
-      "title": "Marine Governance in an Industrialised Ocean A Marine Renewable Energy case study",
+      "title": "Marine Governance in an Industrialised Ocean: A Marine Renewable Energy case study",
       "year": 2014,
       "type": "Poster",
       "month": 1,
       "roles": [
-        "author",
         "presenter"
       ],
       "venue": "International Network on Offshore Renewable Energy (INORE) Symposium",
@@ -4851,6 +5036,7 @@
       "venue": "The Conversation",
       "thumb": "/assets/img/publication_preview/glen_wright_2013_reducing_peak_demand_targets_good_practice-480.webp",
       "pdf": "/assets/pdf/glen_wright_2013_reducing_peak_demand_targets_good_practice.pdf",
+      "url": "http://theconversation.com/reducing-peak-demand-targets-are-good-practice-11749",
       "doi": "https://doi.org/10.64628/aa.peu5knujt",
       "flags": [
         "abs"
@@ -4927,6 +5113,7 @@
       "venue": "The Conversation",
       "thumb": "/assets/img/publication_preview/glen_wright_2013_reducing_peak_demand_lowering_prices_what_emissions-480.webp",
       "pdf": "/assets/pdf/glen_wright_2013_reducing_peak_demand_lowering_prices_what_emissions.pdf",
+      "url": "http://theconversation.com/reducing-peak-demand-lowering-prices-but-what-about-emissions-11564",
       "doi": "https://doi.org/10.64628/aa.4nuy3ys65",
       "flags": [
         "abs"
@@ -5021,6 +5208,7 @@
         "speaker"
       ],
       "thumb": "/assets/img/publication_preview/glen_wright_2013_twitter_academics_researchers-480.webp",
+      "url": "https://prezi.com/9zyvkzuijvdo/twitter-for-academics-researchers/?present=1",
       "info": "/library/glen-wright-twitter-academics-researchers/"
     },
     {
@@ -5090,6 +5278,7 @@
       ],
       "venue": "EcoGeneration",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_recent_global_developments_marine_renewable_energy-480.webp",
+      "url": "http://ecogeneration.com.au/news/recent_global_developments_in_marine_renewable_energy/078276/",
       "info": "/library/glen-wright-recent-global-developments-marine-renewable-energy/"
     },
     {
@@ -5208,9 +5397,7 @@
       ],
       "venue": "EcoGeneration",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_marine_renewable_energy_australia_urgent_need_regulatory_reform-480.webp",
-      "links": [
-        "https://glenwright.earth/blog/2012/Marine-Renewable-Energy-in-Australia_-the-urgent-need-for-regulatory-reform/"
-      ],
+      "url": "https://glenwright.earth/blog/2012/Marine-Renewable-Energy-in-Australia_-the-urgent-need-for-regulatory-reform/",
       "info": "/library/glen-wright-marine-renewable-energy-australia-urgent-need-regulatory-reform/"
     },
     {
@@ -5225,6 +5412,7 @@
       "venue": "IIED",
       "thumb": "/assets/img/publication_preview/2012_fair_ideas_sharing_solutions_sustainable_planet-480.webp",
       "pdf": "/assets/pdf/2012_fair_ideas_sharing_solutions_sustainable_planet.pdf",
+      "url": "https://www.iied.org/g03347",
       "flags": [
         "speakers"
       ],
@@ -5241,6 +5429,7 @@
       ],
       "venue": "The ANU Rio+20 Project",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_rio_20_end_road-480.webp",
+      "url": "http://anurio20.blogspot.com/2012/06/rio20-end-of-road.html",
       "info": "/library/glen-wright-rio-20-end-road/"
     },
     {
@@ -5254,6 +5443,7 @@
       ],
       "venue": "The ANU Rio+20 Project",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_rio_20_crucial_summit_hard_times-480.webp",
+      "url": "http://anurio20.blogspot.com/2012/06/rio20-crucial-summit-hard-times.html",
       "info": "/library/glen-wright-rio-20-crucial-summit-hard-times/"
     },
     {
@@ -5267,6 +5457,7 @@
       ],
       "venue": "The ANU Rio+20 Project",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_anu_rio_20_project_rio_20_lacking_energy-480.webp",
+      "url": "http://anurio20.blogspot.com/2012/06/rio20-lacking-on-energy.html",
       "info": "/library/glen-wright-anu-rio-20-project-rio-20-lacking-energy/"
     },
     {
@@ -5280,6 +5471,7 @@
       ],
       "venue": "The ANU Rio+20 Project",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_future_definitely_dont_want-480.webp",
+      "url": "http://anurio20.blogspot.com/2012/06/future-we-definitely-dont-want.html",
       "info": "/library/glen-wright-future-definitely-dont-want/"
     },
     {
@@ -5306,6 +5498,7 @@
       ],
       "venue": "International Conference on the Environmental Interactions of Marine Renewable Energy Technologies",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_marine_renewable_energy_effectively_balancing_needs_developers_potential_environmental_impacts_australasian_perspective-480.webp",
+      "url": "https://www.uhi.ac.uk/en/research-enterprise/events-and-seminars/eimr/eimr-2012/",
       "slides": "/assets/pdf/glen_wright_2012_marine_renewable_energy_effectively_balancing_needs_developers_potential_environmental_impacts_australasian_perspective_slides.pdf",
       "agenda": "/assets/pdf/glen_wright_2012_marine_renewable_energy_effectively_balancing_needs_developers_potential_environmental_impacts_australasian_perspective_agenda.pdf",
       "info": "/library/glen-wright-marine-renewable-energy-effectively-balancing-needs-developers-potential-environmental-impacts-australasian-perspective/"
@@ -5394,6 +5587,7 @@
       "venue": "IKEM International Summer Academy on Energy and the Environment",
       "thumb": "/assets/img/publication_preview/glen_wright_2012_marine_renewable_energy_legal_policy_challenges_integrating_emerging_renewable_energy_source-480.webp",
       "pdf": "/assets/pdf/glen_wright_2012_marine_renewable_energy_legal_policy_challenges_integrating_emerging_renewable_energy_source.pdf",
+      "url": "https://www.ikem.de/en/summer-academy-2012/",
       "flags": [
         "photos"
       ],
@@ -5675,6 +5869,7 @@
       "venue": "Trends in Organized Crime",
       "thumb": "/assets/img/publication_preview/glen_wright_2011_conceptualising_combating_transnational_environmental_crime-480.webp",
       "pdf": "/assets/pdf/glen_wright_2011_conceptualising_combating_transnational_environmental_crime.pdf",
+      "url": "https://link.springer.com/article/10.1007/s12117-011-9130-4",
       "doi": "https://doi.org/10.1007/s12117-011-9130-4",
       "selected": true,
       "flags": [
@@ -5758,6 +5953,7 @@
       "venue": "Renewable Energy Law and Policy Review",
       "thumb": "/assets/img/publication_preview/glen_wright_2011_international_renewable_energy_agency_global_voice_renewable_energy_era-480.webp",
       "pdf": "/assets/pdf/glen_wright_2011_international_renewable_energy_agency_global_voice_renewable_energy_era.pdf",
+      "url": "http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2000433",
       "flags": [
         "abs"
       ],

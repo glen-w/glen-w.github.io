@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Making reform happen for sustainable fisheries
-date: '2018-01-01'
+date: '2018-05-01'
 entry_type: Conference
 year: '2018'
 bibtex_key: MakingReformHappen2018

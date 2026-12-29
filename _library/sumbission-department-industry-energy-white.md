@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Sumbission to Department of Industry: Energy White Paper'
-date: '2014-01-01'
+date: '2014-02-01'
 entry_type: Submission
 year: '2014'
 bibtex_key: byrneSumbissionDepartmentIndustry2014

@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Renewables for Nature: Integrating Biodiversity & Communities in Energy Policy'
-date: '2025-01-01'
+date: '2025-07-01'
 entry_type: Webinar
 year: '2025'
 bibtex_key: ren21RenewablesNatureIntegrating2025

@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Sustainably advancing the Blue Economy: Environmental Impact Assessment of
   of Marine Renewable Energy projects in the UK'
-date: '2014-01-01'
+date: '2014-09-01'
 entry_type: Conference
 year: '2014'
 bibtex_key: wrightSustainablyAdvancingBlue2014

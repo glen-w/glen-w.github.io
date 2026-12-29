@@ -13,7 +13,7 @@ location: Royal Society of Edinburgh
 role: participant
 preview: 2020_towards_package_marine_biodiversity_beyond_national_jurisdiction
 gallery:
-- towards_package_marine_biodiversity_beyond_national_jurisdiction_photo_01
+- towards_package_marine_biodiversity_beyond_national_jurisdiction_photo_01.jpg
 agenda: 2020_towards_package_marine_biodiversity_beyond_national_jurisdiction_agenda.pdf
 resources:
 - kind: agenda

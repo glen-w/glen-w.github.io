@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Un rendez-vous historique pour proteger la haute mer des convoitises
-date: '2016-01-01'
+date: '2016-03-01'
 entry_type: Blog
 year: '2016'
 bibtex_key: rochetteRendezvousHistoriquePour2016

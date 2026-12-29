@@ -2,7 +2,7 @@
 layout: library-item
 title: 'High-level expert meeting: Towards an Effective High Seas Treaty: Building
   on and Strengthening Regional Ocean Governance'
-date: '2019-01-01'
+date: '2019-03-01'
 entry_type: Other
 year: '2019'
 bibtex_key: stronghighseasHighlevelExpertMeeting2019

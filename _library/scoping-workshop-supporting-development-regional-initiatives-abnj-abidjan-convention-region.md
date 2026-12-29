@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Scoping Workshop: Supporting the development of regional initiatives for ABNJ
   in the Abidjan Convention Region'
-date: '2015-01-01'
+date: '2015-06-01'
 entry_type: Workshop
 year: '2015'
 bibtex_key: ScopingWorkshopSupporting2015

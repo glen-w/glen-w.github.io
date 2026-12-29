@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Exploring the World Heritage Convention for High Seas Conservation
-date: '2018-01-01'
+date: '2018-12-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: ExploringWorldHeritage2018
@@ -14,9 +14,9 @@ publisher: UNESCO
 role: participant
 preview: 2018_exploring_world_heritage_convention_high_seas_conservation
 gallery:
-- exploring_world_heritage_convention_high_seas_conservation_photo_01
-- exploring_world_heritage_convention_high_seas_conservation_photo_02
-- exploring_world_heritage_convention_high_seas_conservation_photo_03
+- exploring_world_heritage_convention_high_seas_conservation_photo_01.jpg
+- exploring_world_heritage_convention_high_seas_conservation_photo_02.jpg
+- exploring_world_heritage_convention_high_seas_conservation_photo_03.jpg
 agenda: 2018_exploring_world_heritage_convention_high_seas_conservation_agenda.pdf
 zip_archive: 2018_exploring_world_heritage_convention_high_seas_conservation.zip
 zip_file_count: '4'

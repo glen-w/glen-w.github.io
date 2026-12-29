@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'BBNJ Negotiations: State of play'
-date: '2018-01-01'
+date: '2018-09-01'
 entry_type: Training
 year: '2018'
 bibtex_key: wrightBBNJNegotiationsState2018

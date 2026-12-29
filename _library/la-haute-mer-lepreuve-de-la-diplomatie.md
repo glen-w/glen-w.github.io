@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: La haute mer a l’epreuve de la diplomatie
-date: '2019-01-01'
+date: '2019-04-01'
 entry_type: Newspaper
 year: '2019'
 bibtex_key: chaignonHauteMerLepreuve2019
@@ -30,5 +30,14 @@ quotes:
   du développement durable et des relations internationales (Iddri).
 - (More… paywall…)
 preview: 2019_la_haute_mer_lepreuve_de_la_diplomatie
+url: https://www.humanite.fr/societe/mers-et-oceans/oceans-la-haute-mer-a-lepreuve-de-la-diplomatie
+resources:
+- kind: landing
+  title: Visit l'Humanite publication page
+  label: Visit l'Humanite publication page
+  url: https://www.humanite.fr/societe/mers-et-oceans/oceans-la-haute-mer-a-lepreuve-de-la-diplomatie
+  format: Web
+  local: false
+  external: true
 ---
 

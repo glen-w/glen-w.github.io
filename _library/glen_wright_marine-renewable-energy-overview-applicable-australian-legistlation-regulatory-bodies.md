@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Marine Renewable Energy: an overview of applicable Australian legistlation
   and regulatory bodies'
-date: '2011-01-01'
+date: '2011-12-01'
 entry_type: Report
 year: '2011'
 bibtex_key: wrightMarineRenewableEnergy2011

@@ -76,4 +76,6 @@ resources:
 
 ## Notes
 
-Publication Title:
+TITLE-CLEAN 2026-09-10: crossref:10.1007/978-3-319-26021-1_28;
+TITLE-RESTORE 2026-10-21: undid 10 Sept clean-up title
+Removed wrong DOI 2026-10-21: 10.1007/978-3-319-26021-1_28 (= Preston 2015 chapter, same book)

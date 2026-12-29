@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Energy Regulator (AER): Regulatory Investment
   Test - Distribution'
-date: '2013-01-01'
+date: '2013-02-01'
 entry_type: Submission
 year: '2013'
 bibtex_key: byrneSubmissionAustralianEnergy2013a

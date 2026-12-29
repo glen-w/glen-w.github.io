@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Science for Solutions: Bringing Stakeholders Together to Improve Ocean Planning
   and Governance in ABNJ of the South-East Pacific'
-date: '2019-01-01'
+date: '2019-03-01'
 entry_type: Workshop
 year: '2019'
 bibtex_key: ScienceSolutionsBringing2019

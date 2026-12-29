@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Workshop on supplementary indicators towards climate targets
-date: '2023-01-01'
+date: '2023-07-01'
 entry_type: Workshop
 year: '2023'
 bibtex_key: WorkshopSupplementaryIndicators2023
@@ -46,6 +46,7 @@ speakers:
 preview: 2023_workshop_supplementary_indicators_towards_climate_targets
 pdf: 2023_workshop_supplementary_indicators_towards_climate_targets.pdf
 agenda: 2023_workshop_supplementary_indicators_towards_climate_targets_a_agenda.pdf
+url: https://www.diw.de/en/diw_01.c.897050.en/events/supplementary_indicators_towards_climate_targets.html
 resources:
 - kind: pdf
   title: Workshop on supplementary indicators towards climate targets
@@ -62,5 +63,12 @@ resources:
   format: PDF
   local: true
   external: false
+- kind: landing
+  title: Visit event website
+  label: Visit event website
+  url: https://www.diw.de/en/diw_01.c.897050.en/events/supplementary_indicators_towards_climate_targets.html
+  format: Web
+  local: false
+  external: true
 ---
 

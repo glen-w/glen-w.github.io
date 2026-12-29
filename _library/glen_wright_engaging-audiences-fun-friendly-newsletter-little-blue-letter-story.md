@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Engaging audiences with a fun and friendly newsletter: The Little Blue Letter
   Story'
-date: '2018-01-01'
+date: '2018-12-01'
 entry_type: Conference
 year: '2018'
 bibtex_key: wrightEngagingAudiencesFun2018

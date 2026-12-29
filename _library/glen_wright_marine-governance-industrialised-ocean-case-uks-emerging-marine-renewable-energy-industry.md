@@ -26,23 +26,23 @@ abstract: The world's oceans are currently undergoing an unprecedented period of
   are likely to be extensive and argues for development of a comprehensive legal research
   agenda to advance both MRE technologies and marine governance frameworks.
 tags:
-- marine governance
-- marine spatial planning (msp)
+- wave energy
 - ocean energy
 - tidal energy
-- wave energy
+- marine governance
+- marine spatial planning (msp)
 categories:
 - other
-- marine-policy
-- ocean-governance
 - energy-policy
+- ocean-governance
+- marine-policy
 authors:
 - Glen Wright
 venue: Marine Policy
 role: author
 preview: glen_wright_2015_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry
 pdf: glen_wright_2015_marine_governance_industrialised_ocean_case_uks_emerging_marine_renewable_energy_industry.pdf
-url: https://doi.org/10.1016/j.marpol.2014.10.021
+url: https://prezi.com/xskk1cyjorqg/marine-governance-in-an-industrialised-ocean-a-case-study-of-the-uks-emerging-marine-renewable-energy-industry/?present=1
 doi: https://doi.org/10.1016/j.marpol.2014.10.021
 pages: 77--84
 volume: '52'
@@ -56,6 +56,13 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit Marine Policy publication page
+  label: Visit Marine Policy publication page
+  url: https://prezi.com/xskk1cyjorqg/marine-governance-in-an-industrialised-ocean-a-case-study-of-the-uks-emerging-marine-renewable-energy-industry/?present=1
+  format: Web
+  local: false
+  external: true
 - kind: landing
   title: DOI
   label: View DOI

@@ -2,7 +2,7 @@
 layout: library-item
 title: International network for Social Studies of Marine Energy (ISSMER) SHAPE workshop
   (Social Sciences and Humanities for Advancing Policy in European Energy)
-date: '2018-01-01'
+date: '2018-02-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: InternationalNetworkSocial2018

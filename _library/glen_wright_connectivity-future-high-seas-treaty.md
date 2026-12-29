@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Connectivity in a Future High Seas Treaty
-date: '2019-01-01'
+date: '2019-03-01'
 entry_type: Side event
 year: '2019'
 bibtex_key: wrightConnectivityFutureHigh2019
@@ -16,7 +16,7 @@ location: United Nations, New York City, NY, USA
 role: speaker
 preview: glen_wright_2019_connectivity_future_high_seas_treaty
 gallery:
-- glen_wright_2019_connectivity_future_high_seas_treaty_photo_01
+- glen_wright_2019_connectivity_future_high_seas_treaty_photo_01.jpg
 pdf: glen_wright_2019_connectivity_future_high_seas_treaty.pdf
 resources:
 - kind: pdf

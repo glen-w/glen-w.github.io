@@ -42,6 +42,7 @@ institution: IDDRI
 role: lead author
 preview: glen_wright_etal_2016_long_winding_road_continues_towards_new_agreement_high_seas_governance
 pdf: glen_wright_etal_2016_long_winding_road_continues_towards_new_agreement_high_seas_governance.pdf
+url: https://www.iddri.org/en/publications-and-events/study/long-and-winding-road-continues-towards-new-agreement-high-seas
 number: '1'
 resources:
 - kind: pdf
@@ -53,6 +54,13 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit IDDRI publication page
+  label: Visit IDDRI publication page
+  url: https://www.iddri.org/en/publications-and-events/study/long-and-winding-road-continues-towards-new-agreement-high-seas
+  format: Web
+  local: false
+  external: true
 ---
 
 ## Notes

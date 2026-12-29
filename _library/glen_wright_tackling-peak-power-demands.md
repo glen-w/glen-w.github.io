@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Tackling peak power demands
-date: '2013-01-01'
+date: '2013-03-01'
 entry_type: Newspaper
 year: '2013'
 bibtex_key: wrightTacklingPeakPower2013

@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Dixieme reunion du Groupe national informel haute mer
-date: '2017-01-01'
+date: '2017-06-01'
 entry_type: Workshop
 year: '2017'
 bibtex_key: DixiemeReunionGroupe2017

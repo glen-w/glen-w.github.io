@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Areas Beyond National Jurisdiction in the Western Indian Ocean: Options for
   Governance & Management'
-date: '2017-01-01'
+date: '2017-11-01'
 entry_type: Workshop
 year: '2017'
 bibtex_key: wrightAreasNationalJurisdiction2017

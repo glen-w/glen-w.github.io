@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Environmental Law in Developing Countries: Challenges and Prospects'
-date: '2011-01-01'
+date: '2011-07-01'
 entry_type: Training
 year: '2011'
 bibtex_key: EnvironmentalLawDeveloping2011
@@ -14,7 +14,7 @@ location: Port Vila, Vanuatu
 role: attendee
 preview: 2011_environmental_law_developing_countries_challenges_prospects
 gallery:
-- environmental_law_developing_countries_challenges_prospects_photo_01
+- environmental_law_developing_countries_challenges_prospects_photo_01.jpg
 pdf: 2011_environmental_law_developing_countries_challenges_prospects_a.pdf
 resources:
 - kind: pdf

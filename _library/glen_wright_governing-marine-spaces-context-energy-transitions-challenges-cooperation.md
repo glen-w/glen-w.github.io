@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Governing marine spaces in the context of the energy transitions: challenges
   and cooperation'
-date: '2025-01-01'
+date: '2025-06-01'
 entry_type: Workshop
 year: '2025'
 bibtex_key: wrightGoverningMarineSpaces2025

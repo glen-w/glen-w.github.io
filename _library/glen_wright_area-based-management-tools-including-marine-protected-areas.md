@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Area-based Management Tools (Including Marine Protected Areas)
-date: '2020-01-01'
+date: '2020-10-01'
 entry_type: Training
 year: '2020'
 bibtex_key: wrightAreabasedManagementTools2020

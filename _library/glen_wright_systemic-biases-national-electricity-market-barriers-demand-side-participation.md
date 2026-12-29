@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Systemic Biases in the National Electricity Market: Barriers to Demand-side
   Participation'
-date: '2012-01-01'
+date: '2012-02-01'
 entry_type: Conference
 year: '2012'
 bibtex_key: wrightSystemicBiasesNational2012

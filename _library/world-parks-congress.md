@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: World Parks Congress
-date: '2014-01-01'
+date: '2014-11-01'
 entry_type: Conference
 year: '2014'
 bibtex_key: iucnWorldParksCongress2014
@@ -14,9 +14,9 @@ authors:
 role: attendee
 preview: 2014_world_parks_congress
 gallery:
-- world_parks_congress_figure_01
-- world_parks_congress_photo_01
-- world_parks_congress_photo_02
+- world_parks_congress_figure_01.png
+- world_parks_congress_photo_01.jpg
+- world_parks_congress_photo_02.jpg
 pdf: 2014_world_parks_congress.pdf
 resources:
 - kind: pdf

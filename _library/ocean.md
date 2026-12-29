@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Our Ocean
-date: '2017-01-01'
+date: '2017-10-01'
 entry_type: Conference
 year: '2017'
 bibtex_key: OurOcean2017
@@ -13,16 +13,16 @@ location: Valletta, Malta
 role: attendee
 preview: 2017_ocean
 gallery:
-- ocean_figure_01
-- ocean_figure_02
-- ocean_figure_03
-- ocean_figure_04
-- ocean_governance_covid_19_building_resilience_marine_regions_figure_01
-- ocean_governance_covid_19_building_resilience_marine_regions_photo_02
-- ocean_photo_01
-- ocean_photo_02
-- ocean_photo_03
-- ocean_photo_07
+- ocean_figure_01.jpg
+- ocean_figure_02.jpg
+- ocean_figure_03.jpg
+- ocean_figure_04.png
+- ocean_governance_covid_19_building_resilience_marine_regions_figure_01.png
+- ocean_governance_covid_19_building_resilience_marine_regions_photo_02.png
+- ocean_photo_01.jpg
+- ocean_photo_02.jpg
+- ocean_photo_03.jpg
+- ocean_photo_07.jpg
 pdf: 2017_ocean.pdf
 agenda: 2017_ocean_a_agenda.pdf
 zip_archive: 2017_ocean.zip

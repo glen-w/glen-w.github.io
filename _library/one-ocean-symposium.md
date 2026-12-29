@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: One Ocean Symposium
-date: '2019-01-01'
+date: '2019-08-01'
 entry_type: Conference
 year: '2019'
 bibtex_key: OneOceanSymposium2019

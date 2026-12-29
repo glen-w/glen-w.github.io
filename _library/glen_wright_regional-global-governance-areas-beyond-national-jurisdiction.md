@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Regional & Global Governance of Areas Beyond National Jurisdiction
-date: '2018-01-01'
+date: '2018-05-01'
 entry_type: Training
 year: '2018'
 bibtex_key: wrightRegionalGlobalGovernance2018

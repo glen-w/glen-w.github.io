@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Environmental Impact Assessment and Overarching Provisions
-date: '2016-01-01'
+date: '2016-09-01'
 entry_type: Side event
 year: '2016'
 bibtex_key: wrightEnvironmentalImpactAssessment2016b
@@ -16,11 +16,12 @@ location: United Nations, New York City, NY, USA
 role: speaker
 preview: glen_wright_2016_environmental_impact_assessment_overarching_provisions
 gallery:
-- glen_wright_2016_environmental_impact_assessment_overarching_provisions_figure_01
-- glen_wright_2016_environmental_impact_assessment_overarching_provisions_photo_02
-- glen_wright_2016_environmental_impact_assessment_overarching_provisions_photo_03
+- glen_wright_2016_environmental_impact_assessment_overarching_provisions_figure_01.jpg
+- glen_wright_2016_environmental_impact_assessment_overarching_provisions_photo_02.jpg
+- glen_wright_2016_environmental_impact_assessment_overarching_provisions_photo_03.jpg
 pdf: glen_wright_2016_environmental_impact_assessment_overarching_provisions.pdf
 slides: glen_wright_2016_environmental_impact_assessment_overarching_provisions_a_slides.pdf
+url: https://www.iddri.org/en/publications-and-events/intervention/high-seas-fisheries-new-international-legally-binding
 zip_archive: glen_wright_2016_environmental_impact_assessment_overarching_provisions.zip
 zip_file_count: '5'
 zip_file_size_mb: '8.4'
@@ -40,5 +41,14 @@ resources:
   format: PDF
   local: true
   external: false
+- kind: landing
+  title: Visit High seas fisheries in a new international legally binding instrument
+    publication page
+  label: Visit High seas fisheries in a new international legally binding instrument
+    publication page
+  url: https://www.iddri.org/en/publications-and-events/intervention/high-seas-fisheries-new-international-legally-binding
+  format: Web
+  local: false
+  external: true
 ---
 

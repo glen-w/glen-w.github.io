@@ -2,7 +2,7 @@
 layout: library-item
 title: Overview of regional initiatives for the conservation and sustainable use of
   marine biodiversity in areas beyond national jurisdiction
-date: '2019-01-01'
+date: '2019-03-01'
 entry_type: Other
 year: '2019'
 bibtex_key: wrightOverviewRegionalInitiatives2019

@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Gobernanza regional en las zonas fuera de la jurisdiccion nacional: Que aprendimos
   y como avanzar'
-date: '2018-01-01'
+date: '2018-03-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: wrightGobernanzaRegionalZonas2018

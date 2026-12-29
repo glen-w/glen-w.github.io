@@ -13,8 +13,8 @@ publisher: Marine Regions Forum
 role: participant
 preview: 2021_ocean_governance_covid_19_building_resilience_marine_regions
 gallery:
-- ocean_governance_covid_19_building_resilience_marine_regions_figure_01
-- ocean_governance_covid_19_building_resilience_marine_regions_photo_02
+- ocean_governance_covid_19_building_resilience_marine_regions_figure_01.png
+- ocean_governance_covid_19_building_resilience_marine_regions_photo_02.png
 agenda: 2021_ocean_governance_covid_19_building_resilience_marine_regions_agenda.pdf
 resources:
 - kind: agenda

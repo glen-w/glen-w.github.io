@@ -36,15 +36,15 @@ abstract: Marine areas beyond national jurisdiction (ABNJ) represent around half
   on the “long and winding road” towards the conservation and sustainable use of marine
   biodiversity in ABNJ.
 tags:
-- author:glen wright
 - bbnj
-- cited-by:glen-strong-high-seas
-- eia / sea
-- ifb
 - not undermine
+- cited-by:glen-strong-high-seas
+- ifb
 - oa:unknown
 - source:glen-7pubs-refs
 - type:grey
+- author:glen wright
+- eia / sea
 categories:
 - other
 authors:

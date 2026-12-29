@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Environmental Impact Assessment in Areas Beyond National Jurisdiction
-date: '2019-01-01'
+date: '2019-11-01'
 entry_type: Conference
 year: '2019'
 bibtex_key: wrightEnvironmentalImpactAssessment2019

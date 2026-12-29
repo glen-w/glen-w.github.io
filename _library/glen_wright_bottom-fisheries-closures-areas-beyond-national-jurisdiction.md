@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Bottom Fisheries Closures in Areas Beyond National Jurisdiction
-date: '2015-01-01'
+date: '2015-10-01'
 entry_type: Webinar
 year: '2015'
 bibtex_key: wrightBottomFisheriesClosures2015

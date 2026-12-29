@@ -282,6 +282,14 @@
       "orcid": "0009-0001-1753-4880"
     },
     {
+      "id": "janna-shackeroff",
+      "name": "Janna Shackeroff",
+      "self": false,
+      "count": 2,
+      "firstYear": 2017,
+      "lastYear": 2017
+    },
+    {
       "id": "jiska-de-groot",
       "name": "Jiska De Groot",
       "self": false,
@@ -551,22 +559,6 @@
       "orcid": "0000-0003-1038-9059",
       "url": "https://www.rifs-potsdam.de/en/people/ina-tamara-tessnow-von-wysocki",
       "scholar": "YHiYJiYAAAAJ"
-    },
-    {
-      "id": "janna-jana-shackeroff",
-      "name": "Janna Jana Shackeroff",
-      "self": false,
-      "count": 1,
-      "firstYear": 2017,
-      "lastYear": 2017
-    },
-    {
-      "id": "janna-shackeroff",
-      "name": "Janna Shackeroff",
-      "self": false,
-      "count": 1,
-      "firstYear": 2017,
-      "lastYear": 2017
     },
     {
       "id": "jeff-angel",
@@ -1395,6 +1387,15 @@
     },
     {
       "source": "alexander-muller",
+      "target": "janna-shackeroff",
+      "count": 2,
+      "works": [
+        "Unger2017a",
+        "Iddri2017"
+      ]
+    },
+    {
+      "source": "alexander-muller",
       "target": "julien-rochette",
       "count": 2,
       "works": [
@@ -1557,6 +1558,15 @@
     },
     {
       "source": "glen-wright",
+      "target": "janna-shackeroff",
+      "count": 2,
+      "works": [
+        "Unger2017a",
+        "Iddri2017"
+      ]
+    },
+    {
+      "source": "glen-wright",
       "target": "jiska-de-groot",
       "count": 2,
       "works": [
@@ -1646,6 +1656,33 @@
       ]
     },
     {
+      "source": "janna-shackeroff",
+      "target": "julien-rochette",
+      "count": 2,
+      "works": [
+        "Unger2017a",
+        "Iddri2017"
+      ]
+    },
+    {
+      "source": "janna-shackeroff",
+      "target": "sebastian-unger",
+      "count": 2,
+      "works": [
+        "Unger2017a",
+        "Iddri2017"
+      ]
+    },
+    {
+      "source": "janna-shackeroff",
+      "target": "stefanie-schmidt",
+      "count": 2,
+      "works": [
+        "Unger2017a",
+        "Iddri2017"
+      ]
+    },
+    {
       "source": "jeff-ardron",
       "target": "sebastian-unger",
       "count": 2,
@@ -1705,22 +1742,6 @@
       "count": 1,
       "works": [
         "gjerdeInitialReflectionsSupport2023"
-      ]
-    },
-    {
-      "source": "alexander-muller",
-      "target": "janna-jana-shackeroff",
-      "count": 1,
-      "works": [
-        "Iddri2017"
-      ]
-    },
-    {
-      "source": "alexander-muller",
-      "target": "janna-shackeroff",
-      "count": 1,
-      "works": [
-        "Unger2017a"
       ]
     },
     {
@@ -2381,22 +2402,6 @@
     },
     {
       "source": "glen-wright",
-      "target": "janna-jana-shackeroff",
-      "count": 1,
-      "works": [
-        "Iddri2017"
-      ]
-    },
-    {
-      "source": "glen-wright",
-      "target": "janna-shackeroff",
-      "count": 1,
-      "works": [
-        "Unger2017a"
-      ]
-    },
-    {
-      "source": "glen-wright",
       "target": "jeff-angel",
       "count": 1,
       "works": [
@@ -2788,59 +2793,11 @@
       ]
     },
     {
-      "source": "janna-jana-shackeroff",
-      "target": "julien-rochette",
-      "count": 1,
-      "works": [
-        "Iddri2017"
-      ]
-    },
-    {
-      "source": "janna-jana-shackeroff",
-      "target": "sebastian-unger",
-      "count": 1,
-      "works": [
-        "Iddri2017"
-      ]
-    },
-    {
-      "source": "janna-jana-shackeroff",
-      "target": "stefanie-schmidt",
-      "count": 1,
-      "works": [
-        "Iddri2017"
-      ]
-    },
-    {
-      "source": "janna-jana-shackeroff",
+      "source": "janna-shackeroff",
       "target": "yvonne-waweru",
       "count": 1,
       "works": [
         "Iddri2017"
-      ]
-    },
-    {
-      "source": "janna-shackeroff",
-      "target": "julien-rochette",
-      "count": 1,
-      "works": [
-        "Unger2017a"
-      ]
-    },
-    {
-      "source": "janna-shackeroff",
-      "target": "sebastian-unger",
-      "count": 1,
-      "works": [
-        "Unger2017a"
-      ]
-    },
-    {
-      "source": "janna-shackeroff",
-      "target": "stefanie-schmidt",
-      "count": 1,
-      "works": [
-        "Unger2017a"
       ]
     },
     {
@@ -3243,9 +3200,9 @@
     },
     {
       "id": "cremersPreliminaryAnalysisDraft2020",
-      "title": "A preliminary analysis of the drafthigh seas biodiversity treaty",
+      "title": "A preliminary analysis of the draft high seas biodiversity treaty",
       "year": 2020,
-      "path": "/library/preliminary-analysis-drafthigh-seas-biodiversity-treaty/"
+      "path": "/library/preliminary-analysis-draft-high-seas-biodiversity-treaty/"
     },
     {
       "id": "rochetteCombattingMarinePlastic2020",
@@ -3465,9 +3422,9 @@
     },
     {
       "id": "wrightHistoricTalksCould2016",
-      "title": "Historic UNtalks couldsave the high seas",
+      "title": "Historic UN talks could save the high seas",
       "year": 2016,
-      "path": "/library/glen-wright-etal-historic-untalks-couldsave-high-seas/"
+      "path": "/library/glen-wright-etal-historic-un-talks-save-high-seas/"
     },
     {
       "id": "druelInterdictionChalutageProfond2016",

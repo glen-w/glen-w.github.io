@@ -2,7 +2,7 @@
 layout: library-item
 title: Collation of Building Blocks and Different Options for an UNCLOS Implementing
   Agreement
-date: '2015-01-01'
+date: '2015-07-01'
 entry_type: Workshop
 year: '2015'
 bibtex_key: iucnCollationBuildingBlocks2015

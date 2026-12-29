@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Strategic workshop: towards an inclusive blue economy'
-date: '2019-01-01'
+date: '2019-02-01'
 entry_type: Workshop
 year: '2019'
 bibtex_key: StrategicWorkshopInclusive2019

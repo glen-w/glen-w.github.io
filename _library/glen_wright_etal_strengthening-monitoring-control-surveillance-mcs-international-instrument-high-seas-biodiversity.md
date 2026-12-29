@@ -2,7 +2,7 @@
 layout: library-item
 title: Strengthening Monitoring, Control and Surveillance (MCS) through an international
   instrument on high seas biodiversity
-date: '2019-01-01'
+date: '2019-04-01'
 entry_type: Other
 year: '2019'
 bibtex_key: wrightStrengtheningMonitoringControl2019

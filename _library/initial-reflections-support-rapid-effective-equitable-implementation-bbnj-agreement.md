@@ -42,7 +42,7 @@ institution: IDDRI
 role: co-author
 preview: 2023_initial_reflections_support_rapid_effective_equitable_implementation_bbnj_agreement
 gallery:
-- initial_reflections_support_rapid_effective_equitable_implementation_bbnj_agreement_figure_01
+- initial_reflections_support_rapid_effective_equitable_implementation_bbnj_agreement_figure_01.jpg
 pdf: 2023_initial_reflections_support_rapid_effective_equitable_implementation_bbnj_agreement.pdf
 number: '1'
 resources:

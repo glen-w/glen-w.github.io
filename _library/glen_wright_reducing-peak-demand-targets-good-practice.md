@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Reducing peak demand: targets are good practice'
-date: '2013-01-01'
+date: '2013-02-01'
 entry_type: Newspaper
 year: '2013'
 bibtex_key: wrightReducingPeakDemand2013
@@ -23,7 +23,7 @@ venue: The Conversation
 role: author
 preview: glen_wright_2013_reducing_peak_demand_targets_good_practice
 pdf: glen_wright_2013_reducing_peak_demand_targets_good_practice.pdf
-url: https://doi.org/10.64628/aa.peu5knujt
+url: http://theconversation.com/reducing-peak-demand-targets-are-good-practice-11749
 doi: https://doi.org/10.64628/aa.peu5knujt
 resources:
 - kind: pdf
@@ -34,6 +34,13 @@ resources:
   local: true
   external: false
   primary: true
+- kind: landing
+  title: Visit The Conversation publication page
+  label: Visit The Conversation publication page
+  url: http://theconversation.com/reducing-peak-demand-targets-are-good-practice-11749
+  format: Web
+  local: false
+  external: true
 - kind: landing
   title: DOI
   label: View DOI

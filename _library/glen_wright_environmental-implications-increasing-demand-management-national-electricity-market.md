@@ -2,7 +2,7 @@
 layout: library-item
 title: Environmental implications of increasing demand management in the National
   Electricity Market
-date: '2012-01-01'
+date: '2012-11-01'
 entry_type: Report
 year: '2012'
 bibtex_key: wrightEnvironmentalImplicationsIncreasing2012

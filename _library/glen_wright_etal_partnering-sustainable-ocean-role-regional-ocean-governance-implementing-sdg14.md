@@ -42,20 +42,18 @@ authors:
 - Glen Wright
 - Stefanie Schmidt
 - Julien Rochette
-- Janna Jana Shackeroff
+- Janna Shackeroff
 - Sebastian Unger
 - Yvonne Waweru
 - Alexander Muller
-venue: International Oceans Institute
-institution: International Oceans Institute
+venue: Institute for Advanced Sustainability Studies (IASS)
+institution: Institute for Advanced Sustainability Studies (IASS)
 role: lead author
 preview: glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14
 gallery:
-- glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_photo_01
+- glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_photo_01.jpg
 pdf: glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14.pdf
-agenda: glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_a_agenda.pdf
-slides: glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_a_slides.pdf
-url: https://doi.org/10.2312/iass.2017.011
+url: https://www.iddri.org/en/publications-and-events/report/partnering-sustainable-ocean-role-regional-ocean-governance
 doi: https://doi.org/10.2312/iass.2017.011
 pages: '80'
 resources:
@@ -68,20 +66,13 @@ resources:
   local: true
   external: false
   primary: true
-- kind: agenda
-  title: Conference agenda
-  label: View conference programme
-  url: /assets/pdf/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_a_agenda.pdf
-  format: PDF
-  local: true
-  external: false
-- kind: slides
-  title: Presentation slides
-  label: View presentation
-  url: /assets/pdf/glen_wright_etal_2017_partnering_sustainable_ocean_role_regional_ocean_governance_implementing_sdg14_a_slides.pdf
-  format: PDF
-  local: true
-  external: false
+- kind: landing
+  title: Visit Institute for Advanced Sustainability Studies (IASS) publication page
+  label: Visit Institute for Advanced Sustainability Studies (IASS) publication page
+  url: https://www.iddri.org/en/publications-and-events/report/partnering-sustainable-ocean-role-regional-ocean-governance
+  format: Web
+  local: false
+  external: true
 - kind: landing
   title: DOI
   label: View DOI

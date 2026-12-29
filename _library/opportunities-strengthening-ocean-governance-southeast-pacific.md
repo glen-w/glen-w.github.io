@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Opportunities for Strengthening Ocean Governance in the Southeast Pacific
-date: '2018-01-01'
+date: '2018-06-01'
 entry_type: Workshop
 year: '2018'
 bibtex_key: OpportunitiesStrengtheningOcean2018
@@ -13,9 +13,9 @@ location: Cali, Colombia
 role: speaker
 preview: 2018_opportunities_strengthening_ocean_governance_southeast_pacific
 gallery:
-- opportunities_strengthening_ocean_governance_southeast_pacific_photo_01
-- opportunities_strengthening_ocean_governance_southeast_pacific_photo_02
-- opportunities_strengthening_ocean_governance_southeast_pacific_photo_03
+- opportunities_strengthening_ocean_governance_southeast_pacific_photo_01.jpg
+- opportunities_strengthening_ocean_governance_southeast_pacific_photo_02.jpg
+- opportunities_strengthening_ocean_governance_southeast_pacific_photo_03.jpg
 pdf: 2018_opportunities_strengthening_ocean_governance_southeast_pacific_a.pdf
 zip_archive: 2018_opportunities_strengthening_ocean_governance_southeast_pacific.zip
 zip_file_count: '4'

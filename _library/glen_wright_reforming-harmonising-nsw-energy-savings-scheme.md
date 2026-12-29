@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Reforming and Harmonising the NSW Energy Savings Scheme
-date: '2014-01-01'
+date: '2014-04-01'
 entry_type: Report
 year: '2014'
 bibtex_key: wrightReformingHarmonisingNSW2014

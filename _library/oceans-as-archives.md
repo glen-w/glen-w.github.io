@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Oceans as Archives
-date: '2022-01-01'
+date: '2022-07-01'
 entry_type: Conference
 year: '2022'
 bibtex_key: OceansArchives05
@@ -28,6 +28,15 @@ categories:
 location: University of Amsterdam
 role: attendee
 preview: 2022_oceans_as_archives
+url: https://www.nica-institute.com/event-conference-oceans-as-archives/
+resources:
+- kind: landing
+  title: Visit event website
+  label: Visit event website
+  url: https://www.nica-institute.com/event-conference-oceans-as-archives/
+  format: Web
+  local: false
+  external: true
 ---
 
 ## Notes

@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Atelier LittOcean: Pour des espaces maritimes equitables : les energies marines
   renouvelables, illusion ou realite'
-date: '2016-01-01'
+date: '2016-03-01'
 entry_type: Workshop
 year: '2016'
 bibtex_key: AtelierLittOceanPour2016

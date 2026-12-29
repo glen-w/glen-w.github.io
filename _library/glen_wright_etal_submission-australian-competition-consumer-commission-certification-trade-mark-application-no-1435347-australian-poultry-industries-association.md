@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Competition and Consumer Commission: Certification
   Trade Mark Application No. 1435347 (Australian Poultry Industries Association)'
-date: '2012-01-01'
+date: '2012-08-01'
 entry_type: Submission
 year: '2012'
 bibtex_key: wrightSubmissionAustralianCompetition2012

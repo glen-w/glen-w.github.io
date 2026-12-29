@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Energy Market Commission (AEMC): National Electricity
   Amendment (Total Factor Productivity for Distribution Network Regulation) Rule'
-date: '2011-01-01'
+date: '2011-11-01'
 entry_type: Submission
 year: '2011'
 bibtex_key: wrightSubmissionAustralianEnergy2011b

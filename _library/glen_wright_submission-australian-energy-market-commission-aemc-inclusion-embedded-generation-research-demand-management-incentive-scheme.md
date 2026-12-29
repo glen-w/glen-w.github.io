@@ -2,7 +2,7 @@
 layout: library-item
 title: Submission to the Australian Energy Market Commission (AEMC):Inclusion of Embedded
   Generation Research into the Demand Management Incentive Scheme
-date: '2011-01-01'
+date: '2011-11-01'
 entry_type: Submission
 year: '2011'
 bibtex_key: wrightSubmissionAustralianEnergy2011c

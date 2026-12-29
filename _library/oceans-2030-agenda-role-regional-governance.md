@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Oceans in the 2030 Agenda: The role of Regional Governance'
-date: '2017-01-01'
+date: '2017-06-01'
 entry_type: Conference
 year: '2017'
 bibtex_key: Oceans2030Agenda2017

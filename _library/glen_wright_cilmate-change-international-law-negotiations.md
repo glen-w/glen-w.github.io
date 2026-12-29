@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Cilmate Change: International Law & Negotiations'
-date: '2023-01-01'
+date: '2023-12-01'
 entry_type: Training
 year: '2023'
 bibtex_key: wrightCilmateChangeInternational2023

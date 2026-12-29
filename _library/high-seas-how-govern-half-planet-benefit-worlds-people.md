@@ -2,7 +2,7 @@
 layout: library-item
 title: 'The high seas: how can we govern half of the planet for the benefit of all
   the world’s people?'
-date: '2019-01-01'
+date: '2019-02-01'
 entry_type: Workshop
 year: '2019'
 bibtex_key: HighSeasHow2019

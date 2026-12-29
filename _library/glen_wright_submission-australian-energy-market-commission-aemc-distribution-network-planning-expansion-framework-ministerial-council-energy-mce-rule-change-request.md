@@ -3,7 +3,7 @@ layout: library-item
 title: 'Submission to the Australian Energy Market Commission (AEMC): Distribution
   Network Planning and Expansion Framework, Ministerial Council on Energy (MCE) Rule
   Change Request'
-date: '2011-01-01'
+date: '2011-11-01'
 entry_type: Submission
 year: '2011'
 bibtex_key: wrightSubmissionAustralianEnergy2011d

@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Quel statut pour la haute mer ?
-date: '2016-01-01'
+date: '2016-11-01'
 entry_type: Conference
 year: '2016'
 bibtex_key: wrightQuelStatutPour2016
@@ -16,9 +16,9 @@ location: Paris, France
 role: speaker
 preview: glen_wright_2016_quel_statut_pour_la_haute_mer
 gallery:
-- glen_wright_2016_quel_statut_pour_la_haute_mer_photo_01
-- glen_wright_2016_quel_statut_pour_la_haute_mer_photo_02
-- glen_wright_2016_quel_statut_pour_la_haute_mer_photo_03
+- glen_wright_2016_quel_statut_pour_la_haute_mer_photo_01.png
+- glen_wright_2016_quel_statut_pour_la_haute_mer_photo_02.png
+- glen_wright_2016_quel_statut_pour_la_haute_mer_photo_03.png
 agenda: glen_wright_2016_quel_statut_pour_la_haute_mer_agenda.pdf
 slides: glen_wright_2016_quel_statut_pour_la_haute_mer_slides.pdf
 zip_archive: glen_wright_2016_quel_statut_pour_la_haute_mer.zip

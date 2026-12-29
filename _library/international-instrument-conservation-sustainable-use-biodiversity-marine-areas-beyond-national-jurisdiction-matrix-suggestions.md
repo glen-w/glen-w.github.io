@@ -2,7 +2,7 @@
 layout: library-item
 title: 'An International Instrument on Conservation and Sustainable Use of Biodiversity
   in Marine Areas beyond National Jurisdiction: Matrix of Suggestions'
-date: '2015-01-01'
+date: '2015-12-01'
 entry_type: Report
 year: '2015'
 bibtex_key: InternationalInstrumentConservation2015

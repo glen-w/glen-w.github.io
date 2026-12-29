@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: 'Potsdam Ocean Governance Workshop: Entry Points to Sustainability'
-date: '2014-01-01'
+date: '2014-10-01'
 entry_type: Workshop
 year: '2014'
 bibtex_key: instituteforadvancedsustainabilitystudiesPotsdamOceanGovernance2014

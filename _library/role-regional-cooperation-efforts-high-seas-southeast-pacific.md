@@ -2,7 +2,7 @@
 layout: library-item
 title: The Role of Regional Cooperation Efforts for the High Seas of the Southeast
   Pacific
-date: '2021-01-01'
+date: '2021-05-01'
 entry_type: Workshop
 year: '2021'
 bibtex_key: RoleRegionalCooperation2021

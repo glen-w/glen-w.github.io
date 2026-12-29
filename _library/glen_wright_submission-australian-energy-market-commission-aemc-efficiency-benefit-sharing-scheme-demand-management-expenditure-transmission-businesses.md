@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Submission to the Australian Energy Market Commission (AEMC): Efficiency Benefit
   Sharing Scheme and Demand Management Expenditure by Transmission Businesses'
-date: '2011-01-01'
+date: '2011-11-01'
 entry_type: Submission
 year: '2011'
 bibtex_key: wrightSubmissionAustralianEnergy2011a

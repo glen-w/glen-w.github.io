@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Marine Spatial Planning
-date: '2022-01-01'
+date: '2022-07-01'
 entry_type: Webinar
 year: '2022'
 bibtex_key: wrightMarineSpatialPlanning2022

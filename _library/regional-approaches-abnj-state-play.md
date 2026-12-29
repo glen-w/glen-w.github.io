@@ -1,7 +1,7 @@
 ---
 layout: library-item
 title: Regional approaches for ABNJ - state of play
-date: '2015-01-01'
+date: '2015-02-01'
 entry_type: Workshop
 year: '2015'
 bibtex_key: greiberRegionalApproachesABNJ2015

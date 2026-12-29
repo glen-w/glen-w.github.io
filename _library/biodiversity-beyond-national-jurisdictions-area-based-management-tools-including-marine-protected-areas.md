@@ -2,7 +2,7 @@
 layout: library-item
 title: 'Biodiversity Beyond National Jurisdictions: Area-based Management Tools, including
   Marine Protected Areas'
-date: '2017-01-01'
+date: '2017-05-01'
 entry_type: Workshop
 year: '2017'
 bibtex_key: iucnBiodiversityNationalJurisdictions2017
