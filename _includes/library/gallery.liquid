@@ -1,5 +1,6 @@
 {% comment %}
-  Existing gallery rendering extracted unchanged; same page.gallery data contract.
+  Gallery grid shows the 800px WebP. Originals stay in the repo and are linked
+  from each tile; click opens the original in the modal.
 {% endcomment %}
 {% if page.gallery %}
   {% assign unique_gallery = page.gallery | uniq %}
@@ -21,16 +22,23 @@
             {% comment %}Extract filename, handling both path and filename-only formats{% endcomment %}
             {% assign gallery_filename = image | resolve_publication_image %}
             {% assign gallery_url = gallery_filename | prepend: '/assets/img/publications/' | relative_url %}
+            {% assign gallery_stem = gallery_filename | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.gif' | remove: '.webp' %}
+            {% assign gallery_light = gallery_stem | prepend: '/assets/img/publications/' | append: '-800.webp' | relative_url %}
             <div class="col-md-4 col-sm-6 mb-3">
-              <img
-                src="{{ gallery_url }}"
-                alt="{{ page.title }} image {{ gallery_index | plus: 1 }}"
-                class="img-fluid rounded library-gallery-image"
-                data-gallery-type="library-gallery"
-                data-gallery-index="{{ gallery_index }}"
-                style="cursor: pointer;"
-                onerror="this.onerror=null; this.src=this.src.replace('.jpg', '.jpeg'); this.onerror=function(){this.src=this.src.replace('.jpeg', '.png'); this.onerror=function(){this.style.display='none';};};"
-              >
+              <a href="{{ gallery_url }}" class="library-gallery-original">
+                <img
+                  src="{{ gallery_light }}"
+                  alt="{{ page.title }} image {{ gallery_index | plus: 1 }}"
+                  class="img-fluid rounded library-gallery-image"
+                  data-gallery-type="library-gallery"
+                  data-gallery-index="{{ gallery_index }}"
+                  data-original="{{ gallery_url }}"
+                  loading="lazy"
+                  decoding="async"
+                  style="cursor: pointer;"
+                  onerror="this.onerror=null; this.src=this.dataset.original;"
+                >
+              </a>
             </div>
             {% assign gallery_index = gallery_index | plus: 1 %}
           {% endunless %}
@@ -39,25 +47,32 @@
     </div>
     <script>
       (function () {
+        const galleryLinks = document.querySelectorAll('.library-gallery-original');
         const galleryImages = document.querySelectorAll('.library-gallery-image');
-        if (galleryImages.length > 0) {
-          galleryImages.forEach(function (img, index) {
-            img.addEventListener('click', function (e) {
+        if (galleryLinks.length > 0) {
+          galleryLinks.forEach(function (link, index) {
+            link.addEventListener('click', function (e) {
               e.preventDefault();
               e.stopPropagation();
 
               const galleryImagesList = [];
               galleryImages.forEach(function (galleryImg) {
                 galleryImagesList.push({
-                  src: galleryImg.src,
+                  src: galleryImg.dataset.original || galleryImg.src,
                   alt: galleryImg.alt || '{{ page.title | escape }}',
                 });
               });
 
+              const img = link.querySelector('.library-gallery-image');
               if (typeof openImageModal === 'function') {
-                openImageModal(img.src, img.alt || '{{ page.title | escape }}', galleryImagesList, index);
+                openImageModal(
+                  (img && (img.dataset.original || img.src)) || link.href,
+                  (img && img.alt) || '{{ page.title | escape }}',
+                  galleryImagesList,
+                  index
+                );
               } else {
-                console.error('openImageModal function not found. Make sure common.js is loaded.');
+                window.location.href = link.href;
               }
             });
           });

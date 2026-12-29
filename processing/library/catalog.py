@@ -30,6 +30,7 @@ PDF_PREFIX = "/assets/pdf/"
 XLSX_PREFIX = "/assets/xlsx/"
 README_PREFIX = "/assets/readme/"
 PHOTO_PREFIX = "/assets/img/publications/"
+PHOTO_LIGHT_WIDTH = 480
 
 
 class CatalogParityError(Exception):
@@ -591,7 +592,13 @@ class CatalogGenerator:
             name = os.path.basename(part.strip())
             if not name or "thumbnail" in name.lower():
                 continue
-            images.append({"src": f"{PHOTO_PREFIX}{name}", "alt": field[:-1].title()})
+            stem, _ext = os.path.splitext(name)
+            images.append(
+                {
+                    "src": f"{PHOTO_PREFIX}{stem}-{PHOTO_LIGHT_WIDTH}.webp",
+                    "alt": field[:-1].title(),
+                }
+            )
         return images
 
     def _annote_lines(self, entry: Dict[str, Any], marker: str) -> List[str]:

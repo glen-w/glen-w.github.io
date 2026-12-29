@@ -27,6 +27,7 @@ DROPDOWN = PROJECT_ROOT / '_pages' / 'dropdown.md'
 SITEMAP = PROJECT_ROOT / '_pages' / 'sitemap.md'
 CREATIVE = PROJECT_ROOT / '_pages' / 'creative.md'
 LIBRARY = PROJECT_ROOT / '_pages' / 'library.md'
+GALLERY = PROJECT_ROOT / '_includes' / 'library' / 'gallery.liquid'
 CNAME = PROJECT_ROOT / 'CNAME'
 PAPERS = PROJECT_ROOT / '_bibliography' / 'papers.bib'
 
@@ -203,6 +204,15 @@ class TestLibraryIndexShell:
         assert 'site.data.library_selected' in src
         assert 'id="libraryApp"' in src
         assert 'aria-live="polite"' in src
+
+    def test_item_gallery_shows_webp_and_links_original(self):
+        src = GALLERY.read_text(encoding='utf-8')
+        assert '-800.webp' in src
+        assert 'data-original' in src
+        assert 'library-gallery-original' in src
+        assert 'img.dataset.original' in src
+        assert 'library-gallery-original' in src
+        assert 'e.preventDefault()' in src
 
     def test_type_badge_hover_matches_tag_fill(self):
         src = LIBRARY.read_text(encoding='utf-8')

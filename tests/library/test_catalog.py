@@ -280,7 +280,7 @@ class TestCatalogBuild:
         assert "photos" not in item
         assert detail["photos"] == [
             {
-                "src": "/assets/img/publications/talk_photo_01.jpg",
+                "src": "/assets/img/publications/talk_photo_01-480.webp",
                 "alt": "Photo",
             }
         ]
