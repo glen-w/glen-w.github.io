@@ -44,6 +44,10 @@ class TestActionsLiquidContract:
         assert '<a' in actions_src
         assert 'href=' in actions_src
 
+    def test_doi_action_not_rendered(self, actions_src):
+        assert "resource.label == 'View DOI'" in actions_src
+        assert "resource.title == 'DOI'" in actions_src
+
 
 @pytest.mark.rendering
 @pytest.mark.library

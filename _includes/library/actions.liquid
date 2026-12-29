@@ -6,7 +6,9 @@
   {% assign primary_resource = null %}
   {% for resource in page.resources %}
     {% if resource.primary %}
-      {% assign primary_resource = resource %}
+      {% unless resource.label == 'View DOI' or resource.title == 'DOI' %}
+        {% assign primary_resource = resource %}
+      {% endunless %}
     {% endif %}
   {% endfor %}
 
@@ -14,6 +16,9 @@
   {% for resource in page.resources %}
     {% if resource.kind == 'landing' or resource.kind == 'video' or resource.kind == 'shop' or resource.kind == 'readme' %}
       {% assign skip = false %}
+      {% if resource.label == 'View DOI' or resource.title == 'DOI' %}
+        {% assign skip = true %}
+      {% endif %}
       {% if primary_resource and resource.url == primary_resource.url %}
         {% assign skip = true %}
       {% endif %}
@@ -51,6 +56,9 @@
       {% for resource in page.resources %}
         {% if resource.kind == 'video' or resource.kind == 'landing' or resource.kind == 'shop' or resource.kind == 'readme' %}
           {% assign skip = false %}
+          {% if resource.label == 'View DOI' or resource.title == 'DOI' %}
+            {% assign skip = true %}
+          {% endif %}
           {% if primary_resource and resource.url == primary_resource.url %}
             {% assign skip = true %}
           {% endif %}

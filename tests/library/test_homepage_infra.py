@@ -231,6 +231,8 @@ class TestLibraryIndexShell:
         assert 'fa-cart-shopping' in src
         assert 'sameHref(item.url, item.shop)' in src
         assert 'sameHref(item.url, item.doi)' in src
+        assert 'Open DOI' not in src
+        assert 'fa-search' not in src
         assert 'jumpToHash({ retry: true })' in src
         assert 'function jumpToHash({ retry = false } = {})' in src
         assert 'textContent = "selected publications"' in src

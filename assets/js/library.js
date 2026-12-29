@@ -482,9 +482,6 @@
     if (item.url && !sameHref(item.url, item.shop) && !sameHref(item.url, item.doi)) {
       links.appendChild(iconLink(item.url, "fa-globe", "Open website"));
     }
-    if (item.doi) {
-      links.appendChild(iconLink(item.doi, "fa-search", "Open DOI"));
-    }
     if (item.slides) {
       links.appendChild(iconLink(item.slides, "fa-file-powerpoint", "View slides"));
     }
