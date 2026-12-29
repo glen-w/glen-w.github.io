@@ -1912,21 +1912,11 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/car/";
-            },},{id: "creative-commercial-refrigerator",
-          title: 'commercial refrigerator',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/commercial-refrigerator/";
             },},{id: "creative-flames",
           title: 'flames',
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/flames/";
-            },},{id: "creative-fog-lifting",
-          title: 'fog lifting',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/fog-lifting/";
             },},{id: "creative-gas-station",
           title: 'gas station',
           description: "",
@@ -1942,31 +1932,26 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/in-the-context/";
-            },},{id: "creative-pint-of-best",
-          title: 'pint of best',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/pint-of-best/";
             },},{id: "creative-self",
           title: 'self',
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/self/";
-            },},{id: "creative-tanks",
-          title: 'tanks',
+            },},{id: "creative-commercial-refrigerator",
+          title: 'commercial refrigerator',
           description: "",
           section: "Creative",handler: () => {
-              window.location.href = "/creative/tanks/";
-            },},{id: "creative-transcend-bullshit",
-          title: 'transcend bullshit',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/transcend-bullshit/";
+              window.location.href = "/creative/commercial-refrigerator/";
             },},{id: "creative-devastatingly-alone",
           title: 'devastatingly alone',
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/devastatingly-alone/";
+            },},{id: "creative-fog-lifting",
+          title: 'fog lifting',
+          description: "",
+          section: "Creative",handler: () => {
+              window.location.href = "/creative/fog-lifting/";
             },},{id: "creative-good-news",
           title: 'good news',
           description: "",
@@ -2132,16 +2117,6 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/mimetic-animals/";
-            },},{id: "creative-pop-art",
-          title: 'pop art',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/pop-art/";
-            },},{id: "creative-pretty-airplane",
-          title: 'pretty airplane',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/pretty-airplane/";
             },},{id: "creative-returned-to-earth",
           title: 'returned to earth',
           description: "",
@@ -2197,11 +2172,6 @@ ninja.data = [{
           description: "",
           section: "Creative",handler: () => {
               window.location.href = "/creative/why-are-we-here/";
-            },},{id: "creative-disc-usa",
-          title: 'disc USA',
-          description: "",
-          section: "Creative",handler: () => {
-              window.location.href = "/creative/disc-usa/";
             },},{id: "creative-four-seasons-in-one-day",
           title: 'four seasons in one day',
           description: "",
