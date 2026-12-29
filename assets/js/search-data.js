@@ -3287,11 +3287,11 @@ ninja.data = [{
           description: "Talks aim to tame marine Wild West: Nations debate how to protect biodiversity in the high seas",
           section: "Library",handler: () => {
               window.location.href = "/library/talks-aim-tame-marine-wild-west-nations-debate-how-protect-biodiversity-high-seas/";
-            },},{id: "library-sustainable-development-goals-for-the-ocean-turning-commitment-into-action",
-          title: 'Sustainable Development Goals for the Ocean: Turning Commitment into Action',
-          description: "Sustainable Development Goals for the Ocean: Turning Commitment into Action",
+            },},{id: "library-potsdam-ocean-governance-workshop-sustainable-development-goals-for-the-ocean-turning-commitment-into-action",
+          title: 'Potsdam Ocean Governance Workshop: Sustainable Development Goals for the Ocean - Turning Commitment...',
+          description: "The 2016 Potsdam Ocean Governance Workshop brought together outstanding experts and representatives from governments, international organisations, scientific institutions, civil society and business to advance creative thinking to jump-start the implementation of the SDGs for…",
           section: "Library",handler: () => {
-              window.location.href = "/library/glen-wright-sustainable-development-goals-ocean-turning-commitment-action/";
+              window.location.href = "/library/potsdam-ocean-governance-workshop-sustainable-development-goals-ocean-turning-commitment-action/";
             },},{id: "library-interdiction-du-chalutage-profond-une-belle-victoire-et-quelques-concessions",
           title: 'Interdiction du chalutage profond : une belle victoire et quelques concessions',
           description: "Le 30 juin dernier, l’Union europeenne decidait apres des annees d’apres negociations d’interdire la peche en eau profonde au-dela de 800 metres. Retour sur cet accord historique.",
@@ -3517,11 +3517,6 @@ ninja.data = [{
           description: "At the close of 2017, 14 million UK viewers tuned into the acclaimed second series of David Attenborough’s Blue Planet, making it the year’s most-watched television show.",
           section: "Library",handler: () => {
               window.location.href = "/library/glen-wright-etal-protect-neglected-half-blue-planet/";
-            },},{id: "library-prog-forum-kick-off-meeting",
-          title: 'PROG Forum kick off meeting',
-          description: "PROG Forum kick off meeting",
-          section: "Library",handler: () => {
-              window.location.href = "/library/glen-wright-prog-forum-kick-meeting/";
             },},{id: "library-international-network-for-social-studies-of-marine-energy-issmer-shape-workshop-social-sciences-and-humanities-for-advancing-policy-in-european-energy",
           title: 'International network for Social Studies of Marine Energy (ISSMER) SHAPE workshop (Social Sciences...',
           description: "International network for Social Studies of Marine Energy (ISSMER) SHAPE workshop (Social Sciences and Humanities for Advancing Policy in European Energy)",
