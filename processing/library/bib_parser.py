@@ -339,6 +339,14 @@ class BibParser:
             links['agenda'] = str(entry['agenda']).strip()
         if entry.get('poster'):
             links['poster'] = str(entry['poster']).strip()
+        if entry.get('xlsx'):
+            links['xlsx'] = str(entry['xlsx']).strip()
+        if entry.get('xlsx_labels'):
+            links['xlsx_labels'] = str(entry['xlsx_labels']).strip()
+        if entry.get('readme'):
+            links['readme'] = str(entry['readme']).strip()
+        if entry.get('readme_labels'):
+            links['readme_labels'] = str(entry['readme_labels']).strip()
         
         # Extract PDF from file field if pdf field is not already set
         if not links.get('pdf') and entry.get('file'):

@@ -15,6 +15,7 @@ authors:
 - Glen Wright
 publisher: UNEP, IASS, IDDRI
 role: speaker
+preview: glen_wright_2015_expert_meeting_regional_governance_areas_beyond_national_jurisdiction_abnj
 url: https://www.iddri.org/en/publications-and-events/workshop/expert-meeting-regional-governance-areas-beyond-national
 resources:
 - kind: landing

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29 01:34:08",
-    "total_locations": 66,
-    "successfully_geocoded": 66,
+    "generated_at": "2026-12-29 02:04:01",
+    "total_locations": 67,
+    "successfully_geocoded": 67,
     "source_file": "../_bibliography/papers.bib",
     "cache_enabled": true,
     "refresh_mode": false,
@@ -440,6 +440,20 @@
       "coordinates": {
         "lat": 48.8616738,
         "lng": 2.2692357
+      },
+      "geocoded": true
+    },
+    {
+      "bibtex_key": "wrightDevelopingIntegratedRegional2017",
+      "title": "Developing an integrated regional ocean policy and sustainable management of Areas Beyond National Jurisdiction",
+      "address": "Bogota, Colombia",
+      "year": "2017",
+      "month": "oct",
+      "entry_type": "inproceedings",
+      "tag": "Workshop",
+      "coordinates": {
+        "lat": 4.6533817,
+        "lng": -74.0836331
       },
       "geocoded": true
     },

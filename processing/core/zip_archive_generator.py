@@ -147,6 +147,24 @@ class ZipArchiveGenerator:
                         print(f"  ✅ Added to zip (video): {filename}")
                     else:
                         print(f"  ⚠️  File not found for zip: {source_path}")
+
+                for filename in file_map.get('spreadsheets', []):
+                    source_path = os.path.join(self.config.XLSX_DIR, filename)
+                    if os.path.exists(source_path):
+                        zip_path_in_archive = os.path.join('spreadsheets', filename)
+                        zipf.write(source_path, zip_path_in_archive)
+                        print(f"  ✅ Added to zip (spreadsheets): {filename}")
+                    else:
+                        print(f"  ⚠️  File not found for zip: {source_path}")
+
+                for filename in file_map.get('readmes', []):
+                    source_path = os.path.join(self.config.README_DIR, filename)
+                    if os.path.exists(source_path):
+                        zip_path_in_archive = os.path.join('readmes', filename)
+                        zipf.write(source_path, zip_path_in_archive)
+                        print(f"  ✅ Added to zip (readmes): {filename}")
+                    else:
+                        print(f"  ⚠️  File not found for zip: {source_path}")
             
             # Validate zip file was created
             if os.path.exists(zip_path) and os.path.getsize(zip_path) > 0:
@@ -221,6 +239,8 @@ class ZipArchiveGenerator:
             'figures': [],
             'audio': [],
             'video': [],
+            'spreadsheets': [],
+            'readmes': [],
         }
         
         # Main PDF goes in root
@@ -250,6 +270,14 @@ class ZipArchiveGenerator:
         if 'annote' in fields and fields['annote']:
             file_map['audio'].extend(self._extract_audio_from_annote(fields['annote']))
             file_map['video'].extend(self._extract_video_from_annote(fields['annote']))
+
+        if 'readme' in fields and fields['readme']:
+            readmes = [s.strip() for s in fields['readme'].split(',') if s.strip()]
+            file_map['readmes'].extend(readmes)
+
+        if 'xlsx' in fields and fields['xlsx']:
+            sheets = [s.strip() for s in fields['xlsx'].split(',') if s.strip()]
+            file_map['spreadsheets'].extend(sheets)
         
         return file_map
     

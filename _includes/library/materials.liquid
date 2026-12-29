@@ -99,13 +99,24 @@
                     · Slides
                   {%- elsif resource.kind == 'poster' %}
                     · Poster
+                  {%- elsif resource.kind == 'xlsx' %}
+                    · Spreadsheet
+                  {%- elsif resource.kind == 'readme' %}
+                    · README
                   {%- elsif resource.primary %}
                     · Primary document
                   {%- endif %}
                 {% endif %}
               </div>
               <div class="library-materials-links">
-                {% if resource.local %}
+                {% if resource.kind == 'readme' %}
+                  <a href="#readme" class="library-materials-link">
+                    Read<span class="visually-hidden"> {{ resource.title }}</span>
+                  </a>
+                  <a href="{{ item_href }}" class="library-materials-link" download>
+                    Download<span class="visually-hidden"> {{ resource.title }} source</span>
+                  </a>
+                {% elsif resource.local %}
                   <a href="{{ item_href }}" class="library-materials-link" download>
                     Download<span class="visually-hidden"> {{ resource.title }}</span>
                   </a>

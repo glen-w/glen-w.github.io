@@ -243,6 +243,32 @@ class PaperProcessor:
             deleted_counts['video'] = count
             if count > 0:
                 print(f"  🗑️  Deleted {count} video files from {self.config.VIDEO_DIR}")
+
+        if os.path.exists(self.config.XLSX_DIR):
+            count = 0
+            for file in os.listdir(self.config.XLSX_DIR):
+                if any(file.lower().endswith(ext) for ext in self.config.SPREADSHEET_EXTENSIONS):
+                    try:
+                        os.remove(os.path.join(self.config.XLSX_DIR, file))
+                        count += 1
+                    except Exception as e:
+                        print(f"  ⚠️  Could not delete spreadsheet {file}: {e}")
+            deleted_counts['spreadsheets'] = count
+            if count > 0:
+                print(f"  🗑️  Deleted {count} spreadsheets from {self.config.XLSX_DIR}")
+
+        if os.path.exists(self.config.README_DIR):
+            count = 0
+            for file in os.listdir(self.config.README_DIR):
+                if any(file.lower().endswith(ext) for ext in self.config.README_EXTENSIONS):
+                    try:
+                        os.remove(os.path.join(self.config.README_DIR, file))
+                        count += 1
+                    except Exception as e:
+                        print(f"  ⚠️  Could not delete README {file}: {e}")
+            deleted_counts['readmes'] = count
+            if count > 0:
+                print(f"  🗑️  Deleted {count} README files from {self.config.README_DIR}")
         
         total_deleted = sum(deleted_counts.values())
         if total_deleted > 0:
@@ -597,7 +623,7 @@ class PaperProcessor:
         after_brace = entry_content[last_brace:]
         
         # Update the file field to replace processed files with descriptive filenames
-        if 'preview' in fields or 'pdf' in fields or 'photos' in fields or 'figures' in fields:
+        if 'preview' in fields or 'pdf' in fields or 'photos' in fields or 'figures' in fields or 'xlsx' in fields or 'readme' in fields:
             before_brace = self._clean_file_field_in_content(before_brace, fields)
         
         # Update annote field if it was modified (e.g., by audio/video processing)
@@ -619,7 +645,8 @@ class PaperProcessor:
         # Persist pipeline output fields (must match Configuration.PIPELINE_OUTPUT_FIELDS + annote).
         # Without this, photos/figures/zip_* are lost every run → entries reprocess and zips proliferate (_a, _b, ...).
         persistable_fields = (
-            'preview', 'pdf', 'slides', 'agenda', 'annote',
+            'preview', 'pdf', 'slides', 'agenda', 'xlsx', 'xlsx_labels',
+            'readme', 'readme_labels', 'annote',
             'photos', 'figures',
             'zip_archive', 'zip_file_count', 'zip_file_size_mb',
         )

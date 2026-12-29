@@ -200,6 +200,55 @@ class TestFileFieldParser:
         assert "/path/to/audio1.mp3" in audio
         assert "/path/to/audio2.wav" in audio
 
+    def test_file_entry_is_spreadsheet(self, parser):
+        """Test FileEntry.is_spreadsheet() method."""
+        entry1 = FileEntry(
+            "REN21 Policy Database",
+            "/path/to/db.xlsx",
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        )
+        entry2 = FileEntry("", "/path/to/legacy.xls", "")
+        entry3 = FileEntry("", "/path/to/file.pdf", "application/pdf")
+
+        assert entry1.is_spreadsheet() is True
+        assert entry2.is_spreadsheet() is True
+        assert entry3.is_spreadsheet() is False
+
+    def test_extract_spreadsheet_entries(self, parser):
+        """Test extracting spreadsheet attachments from file field."""
+        file_field = (
+            "REN21 Policy Database:/path/to/db.xlsx:"
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet; "
+            "PDF:/path/to/file.pdf:application/pdf"
+        )
+        sheets = parser.extract_spreadsheet_entries(file_field)
+
+        assert len(sheets) == 1
+        assert sheets[0].path == "/path/to/db.xlsx"
+        assert sheets[0].description == "REN21 Policy Database"
+
+    def test_file_entry_is_readme(self, parser):
+        """Test FileEntry.is_readme() method."""
+        entry1 = FileEntry("REN21 Policy Database — README", "/path/to/README.md", "text/markdown")
+        entry2 = FileEntry("", "/path/to/notes.markdown", "")
+        entry3 = FileEntry("", "/path/to/file.pdf", "application/pdf")
+
+        assert entry1.is_readme() is True
+        assert entry2.is_readme() is True
+        assert entry3.is_readme() is False
+
+    def test_extract_readme_entries(self, parser):
+        """Test extracting Markdown README attachments from file field."""
+        file_field = (
+            "REN21 Policy Database — README:/path/to/README.md:text/markdown; "
+            "PDF:/path/to/file.pdf:application/pdf"
+        )
+        readmes = parser.extract_readme_entries(file_field)
+
+        assert len(readmes) == 1
+        assert readmes[0].path == "/path/to/README.md"
+        assert "README" in readmes[0].description
+
     def test_extract_video(self, parser):
         """Test extracting video files from file field."""
         file_field = (

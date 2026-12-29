@@ -210,7 +210,8 @@
 .library-materials,
 .library-contribution,
 .library-quotes,
-.library-gallery {
+.library-gallery,
+.library-markdown-content {
   margin: 2.5rem 0;
 }
 
@@ -219,7 +220,8 @@
 .library-materials h2,
 .library-contribution h2,
 .library-quotes h2,
-.library-gallery h2 {
+.library-gallery h2,
+.library-markdown-content h2 {
   font-size: 1.25rem;
   margin-bottom: 1rem;
   color: var(--global-text-color);

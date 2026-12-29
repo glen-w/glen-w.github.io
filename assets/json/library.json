@@ -47,6 +47,8 @@
         "co-author"
       ],
       "thumb": "/assets/img/publication_preview/2026_renewable_energy_policy_database-480.webp",
+      "xlsx": "/assets/xlsx/2026_ren21_policy_database.xlsx",
+      "readme": "/assets/readme/2026_ren21_policy_database_readme.md",
       "url": "https://zenodo.org/records/23693922",
       "doi": "https://doi.org/10.5281/zenodo.23693922",
       "flags": [
@@ -1719,6 +1721,7 @@
         "speaker"
       ],
       "venue": "IDDRI and Office Francais de la Biodiversite, with Sciences Po",
+      "thumb": "/assets/img/publication_preview/glen_wright_2020_biodiversity_platform_2020_third_meeting-480.webp",
       "url": "https://www.iddri.org/en/publications-and-events/conference/biodiversity-platform-2020-1",
       "info": "/library/glen-wright-biodiversity-platform-2020-third-meeting/"
     },
@@ -2156,6 +2159,9 @@
         "organiser",
         "speaker"
       ],
+      "thumb": "/assets/img/publication_preview/glen_wright_2019_regional_ocean_governance_areas_beyond_national_jurisdiction_lessons_learnt_ways_forward-480.webp",
+      "slides": "/assets/pdf/glen_wright_2019_regional_ocean_governance_areas_beyond_national_jurisdiction_lessons_learnt_ways_forward_a_slides.pdf",
+      "agenda": "/assets/pdf/glen_wright_2019_regional_ocean_governance_areas_beyond_national_jurisdiction_lessons_learnt_ways_forward_a_agenda.pdf",
       "info": "/library/glen-wright-regional-ocean-governance-areas-beyond-national-jurisdiction-lessons-learnt-ways-forward/"
     },
     {
@@ -2755,19 +2761,6 @@
       "info": "/library/international-network-social-studies-marine-energy-issmer-shape-workshop-social-sciences-humanities-advancing-policy-european-energy/"
     },
     {
-      "id": "wrightPROGForumKick2018",
-      "title": "PROG Forum kick off meeting",
-      "year": 2018,
-      "type": "Workshop",
-      "month": 2,
-      "roles": [
-        "speaker"
-      ],
-      "venue": "Partnership for Regional Ocean Governance partners",
-      "url": "https://www.iddri.org/en/publications-and-events/workshop/prog-forum-kick-meeting",
-      "info": "/library/glen-wright-prog-forum-kick-meeting/"
-    },
-    {
       "id": "Wright2018b",
       "title": "Protect the neglected half of our blue planet",
       "year": 2018,
@@ -2927,6 +2920,8 @@
       "type": "Workshop",
       "month": 12,
       "roles": [
+        "speaker",
+        "participant",
         "facilitator"
       ],
       "thumb": "/assets/img/publication_preview/2017_potsdam_ocean_governance_workshop_ocean_2030_how_get_future_want-480.webp",
@@ -2983,7 +2978,11 @@
         "speaker"
       ],
       "venue": "Permanent Commission for the South Pacific (CPPS)",
+      "thumb": "/assets/img/publication_preview/glen_wright_2017_developing_integrated_regional_ocean_policy_sustainable_management_areas_beyond_national_jurisdiction-480.webp",
       "url": "https://www.iddri.org/en/publications-and-events/intervention/developing-integrated-regional-ocean-policy-and-sustainable",
+      "links": [
+        "https://cpps-int.org/index.php/noticias-y-actividades/historico/news-2017/433-ii-taller-proi-abnj-oct-2017"
+      ],
       "info": "/library/glen-wright-developing-integrated-regional-ocean-policy-sustainable-management-areas-beyond-national-jurisdiction/"
     },
     {
@@ -3550,16 +3549,24 @@
     },
     {
       "id": "wrightSustainableDevelopmentGoals2016",
-      "title": "Sustainable Development Goals for the Ocean: Turning Commitment into Action",
+      "title": "Potsdam Ocean Governance Workshop: Sustainable Development Goals for the Ocean - Turning Commitment into Action",
       "year": 2016,
-      "type": "Conference",
+      "type": "Workshop",
       "month": 5,
       "roles": [
-        "speaker"
+        "participant"
       ],
       "venue": "IASS, UNEP, BMZ, IDDRI, GIZ, The Future Ocean",
+      "thumb": "/assets/img/publication_preview/2016_potsdam_ocean_governance_workshop_sustainable_development_goals_ocean_turning_commitment_action-480.webp",
       "url": "https://www.iddri.org/en/publications-and-events/conference/sustainable-development-goals-ocean-turning-commitment-action",
-      "info": "/library/glen-wright-sustainable-development-goals-ocean-turning-commitment-action/"
+      "agenda": "/assets/pdf/2016_potsdam_ocean_governance_workshop_sustainable_development_goals_ocean_turning_commitment_action_agenda.pdf",
+      "links": [
+        "https://www.rifs-potsdam.de/en/news/turning-commitment-action-experts-highlight-options-implementing-sdgs-oceans-and-coasts"
+      ],
+      "flags": [
+        "abs"
+      ],
+      "info": "/library/potsdam-ocean-governance-workshop-sustainable-development-goals-ocean-turning-commitment-action/"
     },
     {
       "id": "FirstSessionPreparatory28",
@@ -4354,6 +4361,7 @@
         "speaker"
       ],
       "venue": "UNEP, IASS, IDDRI",
+      "thumb": "/assets/img/publication_preview/glen_wright_2015_expert_meeting_regional_governance_areas_beyond_national_jurisdiction_abnj-480.webp",
       "url": "https://www.iddri.org/en/publications-and-events/workshop/expert-meeting-regional-governance-areas-beyond-national",
       "info": "/library/glen-wright-expert-meeting-regional-governance-areas-beyond-national-jurisdiction-abnj/"
     },

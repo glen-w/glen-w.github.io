@@ -13,8 +13,10 @@ categories:
 - other
 authors:
 - Glen Wright
+location: Bogota, Colombia
 publisher: Permanent Commission for the South Pacific (CPPS)
 role: speaker
+preview: glen_wright_2017_developing_integrated_regional_ocean_policy_sustainable_management_areas_beyond_national_jurisdiction
 url: https://www.iddri.org/en/publications-and-events/intervention/developing-integrated-regional-ocean-policy-and-sustainable
 resources:
 - kind: landing

@@ -201,6 +201,60 @@ class TestResources:
         assert pdf_resources[0]['url'] == f'/assets/pdf/{pdf_name}'
         assert pdf_resources[0]['label'] == 'View primary document'
 
+    def test_local_xlsx_included_when_file_exists(self, content_generator, tmp_path):
+        xlsx_dir = tmp_path / 'xlsx'
+        xlsx_dir.mkdir()
+        xlsx_name = '2026_renewable_energy_policy_database.xlsx'
+        (xlsx_dir / xlsx_name).write_bytes(b'PK fake xlsx')
+        entry = {
+            'ID': 'REN21PolicyDatabase',
+            'type': 'misc',
+            'title': 'Renewable Energy Policy Database',
+            'author': 'REN21',
+            'year': '2026',
+            'xlsx': xlsx_name,
+            'annote': '[type]\ndataset\n[role]\nco-author',
+        }
+
+        with patch.object(content_generator.config, 'XLSX_DIR', str(xlsx_dir)):
+            fm = _parse_front_matter(content_generator.generate_front_matter(entry))
+
+        xlsx_resources = [r for r in fm['resources'] if r['kind'] == 'xlsx']
+        assert len(xlsx_resources) == 1
+        assert xlsx_resources[0]['primary'] is True
+        assert xlsx_resources[0]['local'] is True
+        assert xlsx_resources[0]['url'] == f'/assets/xlsx/{xlsx_name}'
+        assert xlsx_resources[0]['format'] == 'XLSX'
+        assert fm['xlsx'] == xlsx_name
+
+    def test_local_readme_included_when_file_exists(self, content_generator, tmp_path):
+        readme_dir = tmp_path / 'readme'
+        readme_dir.mkdir()
+        readme_name = '2026_ren21_policy_database_readme.md'
+        (readme_dir / readme_name).write_text('# README\n\nHow to use the workbook.\n', encoding='utf-8')
+        entry = {
+            'ID': 'REN21PolicyDatabase',
+            'type': 'misc',
+            'title': 'Renewable Energy Policy Database',
+            'author': 'REN21',
+            'year': '2026',
+            'readme': readme_name,
+            'readme_labels': 'REN21 Policy Database — README',
+            'annote': '[type]\ndataset\n[role]\nco-author',
+        }
+
+        with patch.object(content_generator.config, 'README_DIR', str(readme_dir)):
+            fm = _parse_front_matter(content_generator.generate_front_matter(entry))
+            body = content_generator.generate_content(entry)
+
+        readme_resources = [r for r in fm['resources'] if r['kind'] == 'readme']
+        assert len(readme_resources) == 1
+        assert readme_resources[0]['local'] is True
+        assert readme_resources[0]['url'] == f'/assets/readme/{readme_name}'
+        assert readme_resources[0]['label'] == 'Read README'
+        assert '## README {#readme}' in body
+        assert 'How to use the workbook.' in body
+
     def test_report_pdf_label(self, content_generator):
         assert content_generator._pdf_action_label('Report') == 'View report PDF'
         assert content_generator._pdf_action_label('Journal Article') == 'View primary document'

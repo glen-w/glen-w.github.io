@@ -697,6 +697,14 @@ class BibTeXProcessor:
     def extract_video_files(self, file_field: str) -> List[str]:
         """Extract video file paths from a BibTeX file field."""
         return self.file_field_parser.extract_video(file_field)
+
+    def extract_spreadsheet_entries(self, file_field: str):
+        """Extract spreadsheet attachments from a BibTeX file field."""
+        return self.file_field_parser.extract_spreadsheet_entries(file_field)
+
+    def extract_readme_entries(self, file_field: str):
+        """Extract Markdown README attachments from a BibTeX file field."""
+        return self.file_field_parser.extract_readme_entries(file_field)
     
     def extract_slides_pdfs(self, file_field: str) -> List[str]:
         """Extract PDF files with 'slides' in filename or description."""

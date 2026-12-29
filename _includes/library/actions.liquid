@@ -12,7 +12,7 @@
 
   {% assign has_secondary = false %}
   {% for resource in page.resources %}
-    {% if resource.kind == 'landing' or resource.kind == 'video' or resource.kind == 'shop' %}
+    {% if resource.kind == 'landing' or resource.kind == 'video' or resource.kind == 'shop' or resource.kind == 'readme' %}
       {% assign skip = false %}
       {% if primary_resource and resource.url == primary_resource.url %}
         {% assign skip = true %}
@@ -38,6 +38,8 @@
         >
           {% if primary_resource.format == 'PDF' %}
             <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          {% elsif primary_resource.format == 'XLSX' or primary_resource.format == 'XLS' %}
+            <i class="fa-solid fa-file-excel" aria-hidden="true"></i>
           {% else %}
             <i class="fa-solid fa-file" aria-hidden="true"></i>
           {% endif %}
@@ -47,26 +49,34 @@
       {% endif %}
 
       {% for resource in page.resources %}
-        {% if resource.kind == 'video' or resource.kind == 'landing' or resource.kind == 'shop' %}
+        {% if resource.kind == 'video' or resource.kind == 'landing' or resource.kind == 'shop' or resource.kind == 'readme' %}
           {% assign skip = false %}
           {% if primary_resource and resource.url == primary_resource.url %}
             {% assign skip = true %}
           {% endif %}
           {% unless skip %}
             {% assign secondary_href = resource.url %}
-            {% unless secondary_href contains '://' %}
-              {% assign secondary_href = resource.url | relative_url %}
-            {% endunless %}
+            {% if resource.kind == 'readme' %}
+              {% assign secondary_href = '#readme' %}
+            {% else %}
+              {% unless secondary_href contains '://' %}
+                {% assign secondary_href = resource.url | relative_url %}
+              {% endunless %}
+            {% endif %}
             <a
               href="{{ secondary_href }}"
               class="library-btn library-btn-secondary"
-              target="_blank"
-              rel="noopener noreferrer"
+              {% unless resource.kind == 'readme' %}
+                target="_blank"
+                rel="noopener noreferrer"
+              {% endunless %}
             >
               {% if resource.kind == 'video' %}
                 <i class="fa-solid fa-play" aria-hidden="true"></i>
               {% elsif resource.kind == 'shop' %}
                 <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+              {% elsif resource.kind == 'readme' %}
+                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
               {% else %}
                 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               {% endif %}
@@ -76,7 +86,9 @@
                   <span aria-hidden="true">↗</span>
                 {%- endif -%}
               </span>
-              <span class="visually-hidden"> (opens in a new tab)</span>
+              {% unless resource.kind == 'readme' %}
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              {% endunless %}
             </a>
           {% endunless %}
         {% endif %}

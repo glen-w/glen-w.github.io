@@ -213,6 +213,8 @@ class TestEntryProcessor:
             mock_bibtex.extract_slides_pdfs.return_value = []
             mock_bibtex.extract_audio_files.return_value = []
             mock_bibtex.extract_video_files.return_value = []
+            mock_bibtex.extract_spreadsheet_entries.return_value = []
+            mock_bibtex.extract_readme_entries.return_value = []
             mock_pdfs.return_value = True
             mock_images.return_value = True
             mock_thumbnails.return_value = True

@@ -12,7 +12,7 @@ description: 'Potsdam Ocean Governance Workshop: The Ocean in 2030 - How to get 
 categories:
 - other
 location: Potsdam, Germany
-role: facilitator
+role: speaker
 preview: 2017_potsdam_ocean_governance_workshop_ocean_2030_how_get_future_want
 gallery:
 - potsdam_ocean_governance_workshop_ocean_2030_how_get_future_want_figure_01.jpg

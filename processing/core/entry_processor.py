@@ -46,6 +46,20 @@ class EntryProcessor:
             ('agenda', self.config.PDF_DIR),
             ('zip_archive', self.config.ZIP_DIR),
         ]
+        xlsx_val = fields.get('xlsx', '').strip()
+        if xlsx_val:
+            for part in xlsx_val.split(','):
+                fn = os.path.basename(part.strip().lstrip('/').replace('\\', '/'))
+                if fn and '://' not in fn:
+                    if not os.path.exists(os.path.join(self.config.XLSX_DIR, fn)):
+                        return False
+        readme_val = fields.get('readme', '').strip()
+        if readme_val:
+            for part in readme_val.split(','):
+                fn = os.path.basename(part.strip().lstrip('/').replace('\\', '/'))
+                if fn and '://' not in fn:
+                    if not os.path.exists(os.path.join(self.config.README_DIR, fn)):
+                        return False
         for fname, dir_path in field_to_dir:
             val = fields.get(fname, '').strip()
             if not val:
@@ -73,7 +87,13 @@ class EntryProcessor:
     def is_entry_processed(self, fields: Dict, incremental: bool = False) -> bool:
         """Check if entry already has required tags. When incremental=True, also require referenced output files exist on disk."""
         has_preview = 'preview' in fields and fields.get('preview', '').strip()
-        has_doc = bool(fields.get('pdf', '').strip() or fields.get('slides', '').strip() or fields.get('agenda', '').strip())
+        has_doc = bool(
+            fields.get('pdf', '').strip()
+            or fields.get('slides', '').strip()
+            or fields.get('agenda', '').strip()
+            or fields.get('xlsx', '').strip()
+            or fields.get('readme', '').strip()
+        )
         has_basic_processing = has_preview and has_doc
         if not has_basic_processing:
             return False
@@ -81,6 +101,12 @@ class EntryProcessor:
         has_unprocessed_images = any(f':image/{ext}' in file_field for ext in ['jpeg', 'jpg', 'png', 'gif'])
         if has_unprocessed_images:
             return False
+        if any(token in file_field.lower() for token in ('.xlsx', '.xls', 'spreadsheetml.sheet', 'ms-excel')):
+            if not fields.get('xlsx', '').strip():
+                return False
+        if any(token in file_field.lower() for token in ('.md', '.markdown', 'text/markdown')):
+            if not fields.get('readme', '').strip():
+                return False
         if incremental:
             return self._output_files_exist(fields)
         return True
@@ -163,6 +189,8 @@ class EntryProcessor:
         image_paths = self.bibtex_processor.extract_image_files(fields['file'])
         audio_paths = self.bibtex_processor.extract_audio_files(fields['file'])
         video_paths = self.bibtex_processor.extract_video_files(fields['file'])
+        spreadsheet_entries = self.bibtex_processor.extract_spreadsheet_entries(fields['file'])
+        readme_entries = self.bibtex_processor.extract_readme_entries(fields['file'])
         
         # Remove agenda and slides PDFs from regular PDF list to avoid double processing
         regular_pdf_paths = [p for p in all_pdf_paths if p not in agenda_paths and p not in slides_paths]
@@ -198,6 +226,14 @@ class EntryProcessor:
 
         if video_success and video_paths:
             fields['file'] = self.file_field_manager.remove_video(fields['file'])
+
+        spreadsheet_success = self._process_spreadsheet_files(
+            citation_key, fields, spreadsheet_entries, regenerate, force, verbose
+        )
+
+        readme_success = self._process_readme_files(
+            citation_key, fields, readme_entries, regenerate, force, verbose
+        )
         
         # Process thumbnails with priority logic
         thumbnail_success = self._process_thumbnails_with_priority(citation_key, fields,
@@ -207,7 +243,7 @@ class EntryProcessor:
         # Only keep the file field if there are unprocessed files
         if (
             pdf_success or agenda_success or slides_success or image_success
-            or audio_success or video_success or thumbnail_success
+            or audio_success or video_success or spreadsheet_success or readme_success or thumbnail_success
         ):
             fields['file'] = self.file_field_manager.replace_with_processed(fields['file'], fields)
         
@@ -216,7 +252,7 @@ class EntryProcessor:
         # Zip is only created when there are more than 3 attached PDFs/images/audio etc.
         has_files = (
             (pdf_success and ('pdf' in fields or 'slides' in fields))
-            or image_success or audio_success or video_success
+            or image_success or audio_success or video_success or spreadsheet_success or readme_success
         )
         if has_files:
             zip_metadata = self.zip_archive_generator.create_archive(citation_key, fields, skip_if_exists=not regenerate)
@@ -233,7 +269,7 @@ class EntryProcessor:
         
         return (
             pdf_success and agenda_success and slides_success and image_success
-            and audio_success and video_success and thumbnail_success
+            and audio_success and video_success and spreadsheet_success and readme_success and thumbnail_success
         )
     
     def _process_pdfs(self, citation_key: str, fields: Dict, pdf_paths: List[str],
@@ -522,6 +558,114 @@ class EntryProcessor:
             self._add_video_to_annote(fields, processed_video_paths)
 
         return True
+
+    def _process_spreadsheet_files(self, citation_key: str, fields: Dict, spreadsheet_entries,
+                                   regenerate: bool, force: bool, verbose: bool) -> bool:
+        """Copy Excel attachments to assets/xlsx/ and record them on the xlsx field."""
+        if not spreadsheet_entries:
+            return True
+
+        os.makedirs(self.config.XLSX_DIR, exist_ok=True)
+        session_filenames = set()
+        processed = []
+        labels = []
+        success = True
+
+        title_tokens = set(str(fields.get('title') or '').lower().split())
+
+        def _title_overlap(entry) -> int:
+            desc_tokens = set(str(entry.description or '').lower().split())
+            return len(title_tokens & desc_tokens)
+
+        spreadsheet_entries = sorted(spreadsheet_entries, key=_title_overlap, reverse=True)
+
+        for entry in spreadsheet_entries:
+            src_path = entry.path
+            if not os.path.exists(src_path):
+                print(f"  ❌ Spreadsheet not found: {src_path}")
+                success = False
+                continue
+
+            ext = os.path.splitext(src_path)[1].lower() or '.xlsx'
+            desc = (entry.description or '').strip() or fields.get('title', '')
+            slug = self.text_processor.slugify_title(desc, max_length=80, separator='_')
+            year = str(fields.get('year') or '').strip()
+            base = '_'.join(part for part in (year, slug) if part) or citation_key
+            filename = f"{base}{ext}"
+            suffix = 0
+            while filename in session_filenames:
+                suffix += 1
+                filename = f"{base}_{suffix}{ext}"
+            if not filename:
+                print(f"  ❌ Could not generate filename for spreadsheet")
+                success = False
+                continue
+
+            session_filenames.add(filename)
+            dest_path = os.path.join(self.config.XLSX_DIR, filename)
+            if not os.path.exists(dest_path) or force:
+                if not self.file_manager.copy_file(src_path, dest_path, force):
+                    success = False
+                    continue
+
+            processed.append(filename)
+            labels.append((entry.description or '').strip() or filename)
+            if verbose:
+                print(f"  ✅ Processed spreadsheet: {filename}")
+
+        if processed:
+            fields['xlsx'] = ', '.join(processed)
+            fields['xlsx_labels'] = ' | '.join(labels)
+
+        return success and bool(processed)
+
+    def _process_readme_files(self, citation_key: str, fields: Dict, readme_entries,
+                              regenerate: bool, force: bool, verbose: bool) -> bool:
+        """Copy Markdown README attachments to assets/readme/."""
+        if not readme_entries:
+            return True
+
+        os.makedirs(self.config.README_DIR, exist_ok=True)
+        session_filenames = set()
+        processed = []
+        labels = []
+        success = True
+
+        for entry in readme_entries:
+            src_path = entry.path
+            if not os.path.exists(src_path):
+                print(f"  ❌ README not found: {src_path}")
+                success = False
+                continue
+
+            ext = os.path.splitext(src_path)[1].lower() or '.md'
+            desc = (entry.description or '').strip() or fields.get('title', '') or 'README'
+            slug = self.text_processor.slugify_title(desc, max_length=80, separator='_')
+            year = str(fields.get('year') or '').strip()
+            base = '_'.join(part for part in (year, slug) if part) or citation_key
+            filename = f"{base}{ext}"
+            suffix = 0
+            while filename in session_filenames:
+                suffix += 1
+                filename = f"{base}_{suffix}{ext}"
+
+            session_filenames.add(filename)
+            dest_path = os.path.join(self.config.README_DIR, filename)
+            if not os.path.exists(dest_path) or force:
+                if not self.file_manager.copy_file(src_path, dest_path, force):
+                    success = False
+                    continue
+
+            processed.append(filename)
+            labels.append((entry.description or '').strip() or 'README')
+            if verbose:
+                print(f"  ✅ Processed README: {filename}")
+
+        if processed:
+            fields['readme'] = ', '.join(processed)
+            fields['readme_labels'] = ' | '.join(labels)
+
+        return success and bool(processed)
 
     def _add_video_to_annote(self, fields: Dict, video_paths: List[str]) -> None:
         """Add local video paths to annote [video], preserving existing remote URLs."""

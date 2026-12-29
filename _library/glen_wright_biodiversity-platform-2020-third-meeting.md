@@ -14,6 +14,7 @@ authors:
 location: Sciences Po, Paris, France
 publisher: IDDRI and Office Francais de la Biodiversite, with Sciences Po
 role: speaker
+preview: glen_wright_2020_biodiversity_platform_2020_third_meeting
 url: https://www.iddri.org/en/publications-and-events/conference/biodiversity-platform-2020-1
 resources:
 - kind: landing

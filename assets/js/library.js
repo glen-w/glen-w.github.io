@@ -469,6 +469,13 @@
     if (item.pdf) {
       links.appendChild(iconLink(item.pdf, "fa-file-pdf", "View PDF"));
     }
+    if (item.xlsx) {
+      links.appendChild(iconLink(item.xlsx, "fa-file-excel", "Download spreadsheet"));
+    }
+    if (item.readme) {
+      const readmeHref = item.info ? `${item.info}#readme` : item.readme;
+      links.appendChild(iconLink(readmeHref, "fa-book-open", "Read README", { internal: Boolean(item.info) }));
+    }
     if (item.shop) {
       links.appendChild(iconLink(item.shop, "fa-cart-shopping", "Buy"));
     }

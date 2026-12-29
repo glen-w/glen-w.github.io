@@ -27,6 +27,8 @@ SELF_FIRST_PREFIXES = ("Glen", "G.")
 THUMB_WIDTH = 480
 PREVIEW_PREFIX = "/assets/img/publication_preview/"
 PDF_PREFIX = "/assets/pdf/"
+XLSX_PREFIX = "/assets/xlsx/"
+README_PREFIX = "/assets/readme/"
 PHOTO_PREFIX = "/assets/img/publications/"
 
 
@@ -99,6 +101,12 @@ class CatalogGenerator:
 
         thumb = self._thumb_url(entry)
         pdf = self._asset_url(links.get("pdf"), PDF_PREFIX)
+        xlsx_raw = links.get("xlsx") or ""
+        xlsx_first = xlsx_raw.split(",")[0].strip() if xlsx_raw else ""
+        xlsx = self._asset_url(xlsx_first, XLSX_PREFIX)
+        readme_raw = links.get("readme") or ""
+        readme_first = readme_raw.split(",")[0].strip() if readme_raw else ""
+        readme = self._asset_url(readme_first, README_PREFIX)
         url = self._http_url(links.get("url"))
         doi = self._doi_url(links.get("doi") or entry.get("doi"))
         shop = self._http_url(self.content_generator.shop_url(entry))
@@ -176,6 +184,10 @@ class CatalogGenerator:
             item["thumb"] = thumb
         if pdf:
             item["pdf"] = pdf
+        if xlsx:
+            item["xlsx"] = xlsx
+        if readme:
+            item["readme"] = readme
         if url:
             item["url"] = url
         if shop:

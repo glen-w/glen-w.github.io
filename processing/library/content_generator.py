@@ -9,6 +9,7 @@ import html
 import os
 import re
 from datetime import datetime
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import yaml
@@ -47,13 +48,15 @@ class ContentGenerator:
         'slides': 60,
         'poster': 50,
         'pdf': 40,
+        'xlsx': 35,
+        'readme': 32,
         'video': 30,
         'shop': 25,
         'zip': 20,
         'landing': 10,
     }
 
-    KIND_ORDER = ('pdf', 'agenda', 'slides', 'poster', 'zip', 'video', 'shop', 'landing')
+    KIND_ORDER = ('pdf', 'agenda', 'slides', 'poster', 'xlsx', 'readme', 'zip', 'video', 'shop', 'landing')
 
     _HTTP_URL_RE = re.compile(r'https?://[^\s<>]+', re.IGNORECASE)
 
@@ -65,6 +68,8 @@ class ContentGenerator:
         '.docx': 'DOCX',
         '.xls': 'XLS',
         '.xlsx': 'XLSX',
+        '.md': 'MD',
+        '.markdown': 'MD',
         '.zip': 'ZIP',
         '.rar': 'RAR',
     }
@@ -161,7 +166,7 @@ class ContentGenerator:
             self._set_list(front_matter, 'gallery', self._dedupe_list(gallery))
 
         # Legacy top-level fields for index / compatibility
-        for key in ('pdf', 'agenda', 'slides', 'poster', 'video', 'url', 'doi'):
+        for key in ('pdf', 'agenda', 'slides', 'poster', 'xlsx', 'readme', 'video', 'url', 'doi'):
             value = self._strip_str(links.get(key))
             if value:
                 front_matter[key] = value
@@ -265,6 +270,50 @@ class ContentGenerator:
             )
             if resource:
                 candidates.append(resource)
+
+        xlsx_field = self._strip_str(links.get('xlsx') or entry.get('xlsx'))
+        if xlsx_field:
+            sheets = [part.strip() for part in xlsx_field.split(',') if part.strip()]
+            labels = [
+                part.strip()
+                for part in str(entry.get('xlsx_labels') or '').split('|')
+                if part.strip()
+            ]
+            has_pdf = bool(self._strip_str(links.get('pdf')))
+            for index, sheet in enumerate(sheets):
+                sheet_title = labels[index] if index < len(labels) else self._spreadsheet_title(sheet, title)
+                resource = self._local_file_resource(
+                    kind='xlsx',
+                    filename=sheet,
+                    directory=self.config.XLSX_DIR,
+                    url_prefix='/assets/xlsx/',
+                    title=sheet_title,
+                    label='Download spreadsheet',
+                    primary=(not has_pdf and index == 0),
+                )
+                if resource:
+                    candidates.append(resource)
+
+        readme_field = self._strip_str(links.get('readme') or entry.get('readme'))
+        if readme_field:
+            readmes = [part.strip() for part in readme_field.split(',') if part.strip()]
+            labels = [
+                part.strip()
+                for part in str(entry.get('readme_labels') or '').split('|')
+                if part.strip()
+            ]
+            for index, readme_name in enumerate(readmes):
+                readme_title = labels[index] if index < len(labels) else 'README'
+                resource = self._local_file_resource(
+                    kind='readme',
+                    filename=readme_name,
+                    directory=self.config.README_DIR,
+                    url_prefix='/assets/readme/',
+                    title=readme_title,
+                    label='Read README',
+                )
+                if resource:
+                    candidates.append(resource)
 
         # Zip packages stay local-only (assets/zips/ excluded from Pages).
         # zip_archive / zip_file_* are still written on the page for plumbing;
@@ -412,6 +461,11 @@ class ContentGenerator:
                 if resource.get('local') and resource.get('kind') == 'pdf':
                     resource['primary'] = True
                     break
+        if not any(resource.get('primary') for resource in ordered):
+            for resource in ordered:
+                if resource.get('local') and resource.get('kind') == 'xlsx':
+                    resource['primary'] = True
+                    break
 
         return ordered
 
@@ -433,6 +487,12 @@ class ContentGenerator:
     def _format_from_filename(self, filename: str) -> str:
         ext = os.path.splitext(filename)[1].lower()
         return self.FORMAT_BY_EXT.get(ext, ext.lstrip('.').upper() or 'File')
+
+    def _spreadsheet_title(self, filename: str, fallback: str) -> str:
+        stem = os.path.splitext(os.path.basename(filename))[0]
+        stem = re.sub(r'^\d{4}_', '', stem)
+        label = stem.replace('_', ' ').strip()
+        return label.title() if label else fallback
 
     @staticmethod
     def _normalize_url_key(url: str) -> str:
@@ -824,6 +884,20 @@ class ContentGenerator:
         Only emit Notes when present; skip redundant Publication Details / Links.
         """
         content_parts = []
+
+        readme_field = self._strip_str(entry.get('readme'))
+        if readme_field:
+            readme_name = readme_field.split(',')[0].strip()
+            readme_path = os.path.join(self.config.README_DIR, os.path.basename(readme_name))
+            if os.path.isfile(readme_path):
+                try:
+                    readme_text = Path(readme_path).read_text(encoding='utf-8').strip()
+                except OSError:
+                    readme_text = ''
+                if readme_text:
+                    content_parts.append("## README {#readme}\n")
+                    content_parts.append(readme_text)
+                    content_parts.append("")
 
         if entry.get('note'):
             note = entry['note']

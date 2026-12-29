@@ -28,7 +28,8 @@ class Configuration:
     # Fields safe to merge from existing in incremental mode (pipeline outputs / derived metadata only).
     # Do not include normal bibliographic fields (title, author, date, etc.); export always wins for those.
     PIPELINE_OUTPUT_FIELDS = (
-        'preview', 'pdf', 'slides', 'agenda',
+        'preview', 'pdf', 'slides', 'agenda', 'xlsx', 'xlsx_labels',
+        'readme', 'readme_labels',
         'zip_archive', 'zip_file_count', 'zip_file_size_mb',
         'figures', 'photos',
     )
@@ -39,6 +40,8 @@ class Configuration:
     IMAGES_DIR = str(_root / "assets" / "img" / "publications")
     AUDIO_DIR = str(_root / "assets" / "audio")
     VIDEO_DIR = str(_root / "assets" / "video")
+    XLSX_DIR = str(_root / "assets" / "xlsx")
+    README_DIR = str(_root / "assets" / "readme")
     ZIP_DIR = str(_root / "assets" / "zips")
     
     # File extensions
@@ -46,6 +49,8 @@ class Configuration:
     IMAGE_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.gif']
     PREVIEW_EXTENSIONS = ['.jpeg', '.jpg']
     VIDEO_EXTENSIONS = ['.mp4', '.webm', '.mov', '.m4v']
+    SPREADSHEET_EXTENSIONS = ['.xlsx', '.xls']
+    README_EXTENSIONS = ['.md', '.markdown']
     
     # API settings
     SEMANTIC_SCHOLAR_URL = "https://api.semanticscholar.org/graph/v1/paper/search"
@@ -161,7 +166,7 @@ class Configuration:
         """Ensure all required directories exist."""
         directories = [
             cls.PDF_DIR, cls.PREVIEW_DIR, cls.IMAGES_DIR,
-            cls.AUDIO_DIR, cls.VIDEO_DIR, cls.ZIP_DIR,
+            cls.AUDIO_DIR, cls.VIDEO_DIR, cls.XLSX_DIR, cls.README_DIR, cls.ZIP_DIR,
         ]
         for directory in directories:
             os.makedirs(directory, exist_ok=True)
