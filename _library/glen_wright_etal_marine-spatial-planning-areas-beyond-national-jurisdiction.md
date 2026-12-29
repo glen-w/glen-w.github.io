@@ -28,16 +28,16 @@ abstract: Pressure on marine areas beyond national jurisdiction (ABNJ) has incre
   MSP process.
 tags:
 - abnj
-- bbnj
-- marine spatial planning (msp)
-- areas beyond national jurisdiction (abnj)
-- law of the sea
 - area-based management tools (abmts)
+- areas beyond national jurisdiction (abnj)
+- bbnj
 - international ocean governance
+- law of the sea
+- marine spatial planning (msp)
 categories:
 - other
-- marine-policy
 - ocean-governance
+- marine-policy
 authors:
 - Glen Wright
 - Kristina M. Gjerde
@@ -48,7 +48,6 @@ authors:
 - Mariamalia Rodriguez Chaves
 - Anthony Grehan
 venue: Marine Policy
-publisher: Elsevier Ltd
 role: lead author
 preview: glen_wright_etal_2019_marine_spatial_planning_areas_beyond_national_jurisdiction
 pdf: glen_wright_etal_2019_marine_spatial_planning_areas_beyond_national_jurisdiction.pdf

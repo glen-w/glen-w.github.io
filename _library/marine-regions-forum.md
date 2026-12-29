@@ -10,7 +10,6 @@ description: Marine Regions Forum
 categories:
 - other
 location: Berlin, Germany
-publisher: ABC-CLIO, LLC
 role: organiser
 preview: 2019_marine_regions_forum
 gallery:

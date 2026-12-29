@@ -12,10 +12,9 @@ description: 'Marine Regions Forum 2019 Key Messages: Achieving a Healthy Ocean 
 categories:
 - other
 authors:
-- Institute for Advanced Sustainability Studies (IASS)
-- Institute for Sustainable Development
-- International Relations (IDDRI)
-- TMG - Think Tank for Sustainability (TMG)
+- IASS
+- IDDRI
+- TMG
 location: Berlin, Germany
 role: co-author
 preview: 2019_marine_regions_forum_2019_key_messages_achieving_healthy_ocean_regional_ocean_governance_beyond_2020

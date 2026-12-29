@@ -45,14 +45,31 @@ class TestFileManager:
         mock_copy.assert_called_once_with("/source/file.pdf", "/dest/file.pdf")
     
     @patch('os.makedirs')
+    @patch('shutil.copy2')
+    @patch('filecmp.cmp', return_value=True)
     @patch('os.path.exists')
-    def test_copy_file_already_exists(self, mock_exists, mock_makedirs, file_manager):
-        """Test copying file when destination already exists."""
+    def test_copy_file_already_exists(self, mock_exists, mock_cmp, mock_copy, mock_makedirs, file_manager):
+        """Test copying file when destination already exists with the same bytes."""
         mock_exists.return_value = True
         
         result = file_manager.copy_file("/source/file.pdf", "/dest/file.pdf", force=False)
         
         assert result is True  # Should return True even if file exists
+        mock_copy.assert_not_called()
+
+    @patch('os.makedirs')
+    @patch('shutil.copy2')
+    @patch('filecmp.cmp', return_value=False)
+    @patch('os.path.exists')
+    def test_copy_file_replaces_when_source_changed(self, mock_exists, mock_cmp, mock_copy, mock_makedirs, file_manager):
+        """Test recopying when the destination name exists but the source bytes changed."""
+        mock_exists.return_value = True
+        mock_copy.return_value = None
+
+        result = file_manager.copy_file("/source/file.jpg", "/dest/photo_03.jpg", force=False)
+
+        assert result is True
+        mock_copy.assert_called_once_with("/source/file.jpg", "/dest/photo_03.jpg")
     
     @patch('os.makedirs')
     @patch('shutil.copy2', side_effect=Exception("Permission denied"))

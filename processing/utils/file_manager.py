@@ -4,6 +4,7 @@ FileManager class for process_papers.py
 Handles all file operations including copying, directory creation, and file management.
 """
 
+import filecmp
 import os
 import re
 import shutil
@@ -32,14 +33,21 @@ class FileManager:
             # Create destination directory if it doesn't exist
             os.makedirs(os.path.dirname(destination_path), exist_ok=True)
             
-            # Copy the file if it doesn't exist or if forced
-            if not os.path.exists(destination_path) or force:
+            dest_exists = os.path.exists(destination_path)
+            same_bytes = (
+                dest_exists
+                and os.path.exists(source_path)
+                and filecmp.cmp(source_path, destination_path, shallow=False)
+            )
+            # Copy when missing, forced, or the source bytes changed (new Zotero
+            # attachments can reuse an existing numbered dest name).
+            if not dest_exists or force or not same_bytes:
                 shutil.copy2(source_path, destination_path)
-                print(f"  ✅ Copied: {os.path.basename(source_path)} -> {os.path.basename(destination_path)}")
+                action = "Updated" if dest_exists and not force else "Copied"
+                print(f"  ✅ {action}: {os.path.basename(source_path)} -> {os.path.basename(destination_path)}")
                 return True
-            else:
-                print(f"  ⏭️  File already exists: {os.path.basename(destination_path)}")
-                return True
+            print(f"  ⏭️  File already exists: {os.path.basename(destination_path)}")
+            return True
                 
         except Exception as e:
             print(f"  ❌ Error copying {source_path}: {e}")
