@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """
-Generate MD pages for collage images from template.
+Do not use this as the collage import path.
 
-Scans subfolders in the collage directory, copies images to assets,
-and generates MD pages with proper metadata.
+It writes flat markdown under _creative/ (not _creative/collage/) and can
+dump a whole series tree. Canonical import:
+
+  python3 scripts/import_collage_images.py --subfolders
+
+SOP: Untangle sops/lanes.md#collage-website
 """
 
 import argparse

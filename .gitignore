@@ -121,7 +121,6 @@ docs/processing/README_papers_processing.md
 docs/processing/README_process_papers.md
 scripts/analyze_citations.py
 scripts/generate_series_pages.py
-scripts/import_collage_images.py
 scripts/validate_creative.py
 processing/validation/__init__.py
 processing/utils/__init__.py
