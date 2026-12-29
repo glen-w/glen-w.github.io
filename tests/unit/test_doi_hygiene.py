@@ -28,6 +28,31 @@ def test_clear_pii_and_doi_duplicate_website():
     assert fields['website'] == ''
 
 
+def test_ensure_http_url_prefixes_scheme_less_hosts():
+    proc = BibTeXProcessor()
+    assert proc.ensure_http_url('www.dosi-project.org') == 'https://www.dosi-project.org'
+    assert (
+        proc.ensure_http_url('www.prog-ocean.org/our-work/strong-high-seas/')
+        == 'https://www.prog-ocean.org/our-work/strong-high-seas/'
+    )
+    assert proc.ensure_http_url('https://example.com') == 'https://example.com'
+    assert proc.ensure_http_url('/library/') == '/library/'
+
+
+def test_inject_prefixes_scheme_less_website():
+    proc = BibTeXProcessor()
+    content = """@techreport{Warner2018,
+	title = {SEA brief},
+	website = {www.dosi-project.org},
+	year = {2018}
+}
+"""
+    fields = {'website': 'www.dosi-project.org'}
+    updated = proc.inject_doi_hygiene_into_content(content, 'Warner2018', fields)
+    assert fields['website'] == 'https://www.dosi-project.org'
+    assert 'website = {https://www.dosi-project.org}' in updated
+
+
 def test_inject_adds_missing_doi_field():
     proc = BibTeXProcessor()
     content = """@article{gjerdeGettingYesFasttracking2022,

@@ -609,6 +609,38 @@ class BibTeXProcessor:
             )
         )
 
+    @staticmethod
+    def ensure_http_url(url: Optional[str]) -> Optional[str]:
+        """Prefix https:// on scheme-less host URLs such as www.example.org."""
+        if url is None:
+            return None
+        text = str(url).strip()
+        if not text:
+            return text
+        if re.match(r'^[a-z][a-z0-9+.-]*:', text, flags=re.IGNORECASE):
+            return text
+        if text.startswith('//'):
+            return 'https:' + text
+        if text.lower().startswith('www.') or re.match(
+            r'^[a-z0-9.-]+\.[a-z]{2,}([/:?#].*)?$', text, flags=re.IGNORECASE
+        ):
+            return 'https://' + text
+        return text
+
+    def apply_url_hygiene(self, fields: Dict[str, str]) -> bool:
+        """Ensure website/url fields are absolute http(s) URLs. Mutates fields."""
+        changed = False
+        for field_name in ('website', 'url'):
+            current = fields.get(field_name)
+            if not current:
+                continue
+            fixed = self.ensure_http_url(current)
+            if fixed != current:
+                fields[field_name] = fixed
+                changed = True
+                print(f"  🔗 URL scheme: {current} → {fixed}")
+        return changed
+
     def apply_doi_hygiene(self, citation_key: str, fields: Dict[str, str]) -> bool:
         """Fill known DOIs and prefer doi.org over publisher PII website URLs.
 
@@ -668,6 +700,15 @@ class BibTeXProcessor:
             pattern = rf'(?im)^\s*{field_name}\s*=\s*\{{[^}}]*\}},?\n?'
             if re.search(pattern, content):
                 content = re.sub(pattern, '', content, count=1)
+
+        self.apply_url_hygiene(fields)
+        for field_name in ('website', 'url'):
+            value = fields.get(field_name)
+            if not value:
+                continue
+            pattern = rf'(?im)^(\s*{field_name}\s*=\s*)\{{[^}}]*\}}'
+            if re.search(pattern, content):
+                content = re.sub(pattern, rf'\1{{{value}}}', content, count=1)
         return content
     
     def extract_file_paths(self, file_field: str) -> List[str]:

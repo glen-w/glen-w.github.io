@@ -320,7 +320,7 @@ class BibParser:
         if raw_url and doi_href and BibTeXProcessor.is_publisher_pii_url(raw_url):
             links['url'] = doi_href
         elif raw_url:
-            links['url'] = raw_url
+            links['url'] = BibTeXProcessor.ensure_http_url(raw_url)
         elif doi_href:
             links['url'] = doi_href
         if entry.get('arxiv'):

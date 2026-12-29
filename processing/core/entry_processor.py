@@ -139,6 +139,7 @@ class EntryProcessor:
             return False
 
         self.bibtex_processor.apply_doi_hygiene(citation_key, fields)
+        self.bibtex_processor.apply_url_hygiene(fields)
         
         print(f"\n📄 Processing: {citation_key}")
 
