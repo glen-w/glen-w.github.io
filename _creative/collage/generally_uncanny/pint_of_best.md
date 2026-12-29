@@ -5,6 +5,7 @@ img: assets/img/collage/generally_uncanny/pint_of_best.jpg
 description:
 category: collage
 importance: 7
+published: false
 ---
 
 {% if page.img %}

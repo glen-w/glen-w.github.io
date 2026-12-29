@@ -5,6 +5,7 @@ img: assets/img/collage/misc/disc_usa.jpg
 description:
 category: collage
 importance: 2
+published: false
 ---
 
 {% if page.img %}

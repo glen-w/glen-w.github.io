@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "commercial refrigerator"
-img: assets/img/collage/generally_uncanny/commercial_refrigerator.jpg
+img: assets/img/collage/good_news/commercial_refrigerator.jpg
 description:
 category: collage
-importance: 8
+importance: 7
 ---
 
 {% if page.img %}

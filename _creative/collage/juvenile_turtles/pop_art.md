@@ -5,6 +5,7 @@ img: assets/img/collage/juvenile_turtles/pop_art.jpg
 description:
 category: collage
 importance: 22
+published: false
 ---
 
 {% if page.img %}

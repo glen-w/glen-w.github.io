@@ -21,6 +21,14 @@ BACKUP_DIR = Path(__file__).parent.parent / "backups" / "collage_md"
 
 # Supported image extensions
 IMAGE_EXTENSIONS = {'.jpg', '.jpeg', '.png', '.gif', '.webp', '.bmp'}
+SKIP_SLUGS = {
+    'transcend_bullshit',
+    'tanks',
+    'pint_of_best',
+    'pop_art',
+    'pretty_airplane',
+    'disc_usa',
+}
 
 
 ORDER_PREFIX = re.compile(r'^\d+[._\-\s]*')
@@ -175,6 +183,10 @@ def process_collage_images(regenerate=False):
             
             if not normalized_name:
                 print(f"  Warning: Could not normalize filename: {image_file.name}")
+                skipped_count += 1
+                continue
+            if normalized_name in SKIP_SLUGS:
+                print(f"  Skipping unpublished: {image_file.name}")
                 skipped_count += 1
                 continue
             

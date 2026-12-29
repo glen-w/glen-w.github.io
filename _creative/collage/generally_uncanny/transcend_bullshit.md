@@ -5,6 +5,7 @@ img: assets/img/collage/generally_uncanny/transcend_bullshit.jpg
 description:
 category: collage
 importance: 12
+published: false
 ---
 
 {% if page.img %}

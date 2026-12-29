@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "fog lifting"
-img: assets/img/collage/generally_uncanny/fog_lifting.jpg
+img: assets/img/collage/good_news/fog_lifting.jpg
 description:
 category: collage
-importance: 9
+importance: 6
 ---
 
 {% if page.img %}

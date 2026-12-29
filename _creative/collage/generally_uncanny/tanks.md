@@ -5,6 +5,7 @@ img: assets/img/collage/generally_uncanny/tanks.jpg
 description:
 category: collage
 importance: 11
+published: false
 ---
 
 {% if page.img %}
