@@ -54,27 +54,34 @@
           });
         }, 50);
       })();
-    </script> <div class="library-gallery"> <h2>Gallery</h2> <div class="row library-gallery-grid"> <div class="col-md-4 col-sm-6 mb-3"> <img src="/assets/img/publications/towards_package_marine_biodiversity_beyond_national_jurisdiction_photo_01.jpg" alt="Towards a Package: Marine Biodiversity Beyond National Jurisdiction image 1" class="img-fluid rounded library-gallery-image" data-gallery-type="library-gallery" data-gallery-index="0" style="cursor: pointer;" onerror="this.onerror=null; this.src=this.src.replace('.jpg', '.jpeg'); this.onerror=function(){this.src=this.src.replace('.jpeg', '.png'); this.onerror=function(){this.style.display='none';};};"> </div> </div> </div> <script>
+    </script> <div class="library-gallery"> <h2>Gallery</h2> <div class="row library-gallery-grid"> <div class="col-md-4 col-sm-6 mb-3"> <a href="/assets/img/publications/towards_package_marine_biodiversity_beyond_national_jurisdiction_photo_01.jpg" class="library-gallery-original"> <img src="/assets/img/publications/towards_package_marine_biodiversity_beyond_national_jurisdiction_photo_01-800.webp" alt="Towards a Package: Marine Biodiversity Beyond National Jurisdiction image 1" class="img-fluid rounded library-gallery-image" data-gallery-type="library-gallery" data-gallery-index="0" data-original="/assets/img/publications/towards_package_marine_biodiversity_beyond_national_jurisdiction_photo_01.jpg" loading="lazy" decoding="async" style="cursor: pointer;" onerror="this.onerror=null; this.src=this.dataset.original;"> </a> </div> </div> </div> <script>
       (function () {
+        const galleryLinks = document.querySelectorAll('.library-gallery-original');
         const galleryImages = document.querySelectorAll('.library-gallery-image');
-        if (galleryImages.length > 0) {
-          galleryImages.forEach(function (img, index) {
-            img.addEventListener('click', function (e) {
+        if (galleryLinks.length > 0) {
+          galleryLinks.forEach(function (link, index) {
+            link.addEventListener('click', function (e) {
               e.preventDefault();
               e.stopPropagation();
 
               const galleryImagesList = [];
               galleryImages.forEach(function (galleryImg) {
                 galleryImagesList.push({
-                  src: galleryImg.src,
+                  src: galleryImg.dataset.original || galleryImg.src,
                   alt: galleryImg.alt || 'Towards a Package: Marine Biodiversity Beyond National Jurisdiction',
                 });
               });
 
+              const img = link.querySelector('.library-gallery-image');
               if (typeof openImageModal === 'function') {
-                openImageModal(img.src, img.alt || 'Towards a Package: Marine Biodiversity Beyond National Jurisdiction', galleryImagesList, index);
+                openImageModal(
+                  (img && (img.dataset.original || img.src)) || link.href,
+                  (img && img.alt) || 'Towards a Package: Marine Biodiversity Beyond National Jurisdiction',
+                  galleryImagesList,
+                  index
+                );
               } else {
-                console.error('openImageModal function not found. Make sure common.js is loaded.');
+                window.location.href = link.href;
               }
             });
           });
